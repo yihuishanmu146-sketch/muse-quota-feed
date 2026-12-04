@@ -11,7 +11,7 @@
    "names": [
     "PelmeniMan",
     "Ifman",
-    "rita",
+    "justin",
     "Shiten",
     "Mario",
     "Cheezi"
@@ -20,7 +20,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 00:24",
+ "updated": "2026-12-05 00:32",
  "history": [
   {
    "t": 1796383811,
@@ -86,6 +86,13 @@
   },
   {
    "t": 1796397886,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796398366,
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
