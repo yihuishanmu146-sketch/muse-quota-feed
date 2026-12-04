@@ -1,41 +1,32 @@
 {
- "players": 14,
- "players_dlc": 12,
+ "players": 15,
+ "players_dlc": 13,
  "players_nodlc": 2,
  "rooms": 3,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 9,
+   "players": 12,
    "max": 12,
    "names": [
+    "Garcez",
+    "Drew",
     "Kuja",
     "*M4R1O*",
     "badweatha!",
     "Gα",
+    "ChatGPT",
     "Smilo",
+    "Duarte",
     "Rita",
     "Lida",
-    "★R33C3ツ★",
     "0⑧⑨Ｕ"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 42605,
-   "players": 3,
-   "max": 12,
-   "names": [
-    "Drew",
-    "Lorku",
-    "ChatGPT"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 42613,
+   "gid": 42619,
    "players": 2,
    "max": 12,
    "names": [
@@ -44,9 +35,19 @@
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 42623,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Dali"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 07:32",
+ "updated": "2026-12-05 07:42",
  "history": [
   {
    "t": 1796383811,
@@ -409,6 +410,13 @@
    "players": 14,
    "rooms": 3,
    "players_dlc": 12,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1796424135,
+   "players": 15,
+   "rooms": 3,
+   "players_dlc": 13,
    "players_nodlc": 2
   }
  ]
