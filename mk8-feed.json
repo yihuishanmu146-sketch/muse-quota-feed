@@ -1,20 +1,8 @@
 {
- "players": 4,
- "rooms": 1,
- "rooms_detail": [
-  {
-   "gid": 42428,
-   "players": 4,
-   "max": 12,
-   "names": [
-    "PelmeniMan",
-    "Fiin",
-    "∬地獄型人間動物園∬",
-    "kazuchang"
-   ]
-  }
- ],
- "updated": "2026-12-04 20:32",
+ "players": 0,
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-04 20:55",
  "history": [
   {
    "t": 1796383811,
@@ -25,6 +13,11 @@
    "t": 1796383965,
    "players": 4,
    "rooms": 1
+  },
+  {
+   "t": 1796385339,
+   "players": 0,
+   "rooms": 0
   }
  ]
 }
