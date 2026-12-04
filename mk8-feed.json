@@ -9,17 +9,17 @@
    "players": 5,
    "max": 12,
    "names": [
+    "Bendr",
+    "Ocean_PS",
     "Cheezi",
     "alex_rf",
-    "Miburi",
-    "0⑧⑨Ｕ",
-    "Canelo90"
+    "0⑧⑨Ｕ"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 02:22",
+ "updated": "2026-12-05 02:32",
  "history": [
   {
    "t": 1796383811,
@@ -169,6 +169,13 @@
   },
   {
    "t": 1796404934,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796405534,
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
