@@ -9,11 +9,11 @@
    "players": 12,
    "max": 12,
    "names": [
-    "Garcez",
     "Drew",
     "Kuja",
     "*M4R1O*",
     "badweatha!",
+    "Brody",
     "Gα",
     "ChatGPT",
     "Smilo",
@@ -26,7 +26,7 @@
    "region": "Worldwide"
   },
   {
-   "gid": 42619,
+   "gid": 42625,
    "players": 2,
    "max": 12,
    "names": [
@@ -37,17 +37,17 @@
    "region": "Worldwide"
   },
   {
-   "gid": 42623,
+   "gid": 42627,
    "players": 1,
    "max": 12,
    "names": [
-    "Dali"
+    "Paer Loogi"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 07:42",
+ "updated": "2026-12-05 07:52",
  "history": [
   {
    "t": 1796383811,
@@ -414,6 +414,13 @@
   },
   {
    "t": 1796424135,
+   "players": 15,
+   "rooms": 3,
+   "players_dlc": 13,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1796424765,
    "players": 15,
    "rooms": 3,
    "players_dlc": 13,
