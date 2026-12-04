@@ -1,31 +1,29 @@
 {
- "players": 11,
- "players_dlc": 11,
+ "players": 9,
+ "players_dlc": 9,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 11,
+   "players": 9,
    "max": 12,
    "names": [
     "Drew",
     "Paer Loogi",
-    "Kuja",
-    "paletes",
-    "badweatha!",
+    "Mayorto",
     "Brody",
     "ChatGPT",
     "Smilo",
-    "Rita",
-    "Lida",
-    "0⑧⑨Ｕ"
+    "Xiong",
+    "0⑧⑨Ｕ",
+    "SCORPION"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 08:12",
+ "updated": "2026-12-05 08:22",
  "history": [
   {
    "t": 1796383811,
@@ -409,6 +407,13 @@
    "players": 11,
    "rooms": 1,
    "players_dlc": 11,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796426536,
+   "players": 9,
+   "rooms": 1,
+   "players_dlc": 9,
    "players_nodlc": 0
   }
  ]
