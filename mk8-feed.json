@@ -9,17 +9,17 @@
    "players": 5,
    "max": 12,
    "names": [
-    "PelmeniMan",
-    "Flin406",
     "Cheezi",
     "alex_rf",
+    "Miburi",
+    "0⑧⑨Ｕ",
     "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 02:12",
+ "updated": "2026-12-05 02:22",
  "history": [
   {
    "t": 1796383811,
@@ -162,6 +162,13 @@
   },
   {
    "t": 1796404334,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796404934,
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
