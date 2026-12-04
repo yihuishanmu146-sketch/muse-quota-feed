@@ -1,31 +1,28 @@
 {
- "players": 11,
- "players_dlc": 11,
+ "players": 8,
+ "players_dlc": 8,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 11,
+   "players": 8,
    "max": 12,
    "names": [
-    "Drew",
     "Zack",
     "Mayorto",
-    "Brody",
     "Alpontius",
-    "ChatGPT",
     "Yelland",
     "Smilo",
     "Xiong",
-    "0⑧⑨Ｕ",
+    "Babavos",
     "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 08:42",
+ "updated": "2026-12-05 08:52",
  "history": [
   {
    "t": 1796383811,
@@ -430,6 +427,13 @@
    "players": 11,
    "rooms": 1,
    "players_dlc": 11,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796428334,
+   "players": 8,
+   "rooms": 1,
+   "players_dlc": 8,
    "players_nodlc": 0
   }
  ]
