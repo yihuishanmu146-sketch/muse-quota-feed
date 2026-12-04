@@ -1,23 +1,26 @@
 {
- "players": 3,
- "players_dlc": 3,
+ "players": 6,
+ "players_dlc": 6,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42553,
-   "players": 3,
+   "players": 6,
    "max": 12,
    "names": [
+    "mudo1990",
     "Flin406",
     "Adriana",
-    "AdoFan1024"
+    "AdoFan1024",
+    "Jules",
+    "weenie"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 03:12",
+ "updated": "2026-12-05 03:22",
  "history": [
   {
    "t": 1796383811,
@@ -205,6 +208,13 @@
    "players": 3,
    "rooms": 1,
    "players_dlc": 3,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796408534,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
    "players_nodlc": 0
   }
  ]
