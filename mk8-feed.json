@@ -1,7 +1,7 @@
 {
- "players": 13,
+ "players": 12,
  "players_dlc": 11,
- "players_nodlc": 2,
+ "players_nodlc": 1,
  "rooms": 2,
  "rooms_detail": [
   {
@@ -13,12 +13,12 @@
     "Mayorto",
     "Gα",
     "ale",
-    "kriti",
+    "LPLeo",
     "Cheezi",
     "Adriana",
+    "Dima♪♂",
     "Rita",
-    "x_x",
-    "Rio Hazuk",
+    "Kepatza",
     "titan"
    ],
    "dlc": "DLC 1+2",
@@ -26,17 +26,16 @@
   },
   {
    "gid": 42565,
-   "players": 2,
+   "players": 1,
    "max": 12,
    "names": [
-    "jojo",
     "joe"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 04:52",
+ "updated": "2026-12-05 05:04",
  "history": [
   {
    "t": 1796383811,
@@ -288,6 +287,13 @@
    "rooms": 2,
    "players_dlc": 11,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796414655,
+   "players": 12,
+   "rooms": 2,
+   "players_dlc": 11,
+   "players_nodlc": 1
   }
  ]
 }
