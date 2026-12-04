@@ -1,19 +1,18 @@
 {
- "players": 17,
- "players_dlc": 15,
+ "players": 16,
+ "players_dlc": 14,
  "players_nodlc": 2,
  "rooms": 3,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 11,
+   "players": 10,
    "max": 12,
    "names": [
     "Kuja",
     "*M4R1O*",
     "badweatha!",
     "Gα",
-    "jesús",
     "ＥａｒｋＺ",
     "Smilo",
     "Rita",
@@ -22,17 +21,6 @@
     "0⑧⑨Ｕ"
    ],
    "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 42604,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Lucca",
-    "Papa"
-   ],
-   "dlc": "No DLC",
    "region": "Worldwide"
   },
   {
@@ -47,9 +35,20 @@
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 42613,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Lucca",
+    "Papa"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 07:12",
+ "updated": "2026-12-05 07:22",
  "history": [
   {
    "t": 1796383811,
@@ -398,6 +397,13 @@
    "players": 17,
    "rooms": 3,
    "players_dlc": 15,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1796422965,
+   "players": 16,
+   "rooms": 3,
+   "players_dlc": 14,
    "players_nodlc": 2
   }
  ]
