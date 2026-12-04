@@ -1,22 +1,26 @@
 {
- "players": 2,
- "players_dlc": 0,
- "players_nodlc": 2,
+ "players": 6,
+ "players_dlc": 6,
+ "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 42486,
-   "players": 2,
+   "gid": 42501,
+   "players": 6,
    "max": 12,
    "names": [
-    "le fantome",
-    "Harry"
+    "PelmeniMan",
+    "Fiin",
+    "Big X",
+    "Flin406",
+    "chired",
+    "Heri"
    ],
-   "dlc": "No DLC",
+   "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-04 22:57",
+ "updated": "2026-12-04 23:26",
  "history": [
   {
    "t": 1796383811,
@@ -65,6 +69,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796394370,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
+   "players_nodlc": 0
   }
  ]
 }
