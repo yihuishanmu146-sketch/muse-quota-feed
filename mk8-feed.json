@@ -1,37 +1,27 @@
 {
- "players": 14,
- "players_dlc": 8,
- "players_nodlc": 6,
+ "players": 17,
+ "players_dlc": 15,
+ "players_nodlc": 2,
  "rooms": 3,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 8,
+   "players": 11,
    "max": 12,
    "names": [
     "Kuja",
     "*M4R1O*",
     "badweatha!",
     "Gα",
+    "jesús",
+    "ＥａｒｋＺ",
     "Smilo",
     "Rita",
     "Lida",
+    "★R33C3ツ★",
     "0⑧⑨Ｕ"
    ],
    "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 42601,
-   "players": 4,
-   "max": 12,
-   "names": [
-    "Drew",
-    "MarioMan18",
-    "ChatGPT",
-    "GabRangel"
-   ],
-   "dlc": "No DLC",
    "region": "Worldwide"
   },
   {
@@ -44,9 +34,22 @@
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 42605,
+   "players": 4,
+   "max": 12,
+   "names": [
+    "Drew",
+    "Lorku",
+    "ChatGPT",
+    "Emilio"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 07:02",
+ "updated": "2026-12-05 07:12",
  "history": [
   {
    "t": 1796383811,
@@ -389,6 +392,13 @@
    "rooms": 3,
    "players_dlc": 8,
    "players_nodlc": 6
+  },
+  {
+   "t": 1796422365,
+   "players": 17,
+   "rooms": 3,
+   "players_dlc": 15,
+   "players_nodlc": 2
   }
  ]
 }
