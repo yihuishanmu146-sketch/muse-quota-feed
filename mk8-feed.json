@@ -1,53 +1,31 @@
 {
- "players": 15,
- "players_dlc": 13,
- "players_nodlc": 2,
- "rooms": 3,
+ "players": 11,
+ "players_dlc": 11,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 12,
+   "players": 11,
    "max": 12,
    "names": [
     "Drew",
+    "Paer Loogi",
     "Kuja",
-    "*M4R1O*",
+    "paletes",
     "badweatha!",
     "Brody",
-    "Gα",
     "ChatGPT",
     "Smilo",
-    "Duarte",
     "Rita",
     "Lida",
     "0⑧⑨Ｕ"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 42625,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Lucca",
-    "Papa"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 42627,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Paer Loogi"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 07:52",
+ "updated": "2026-12-05 08:12",
  "history": [
   {
    "t": 1796383811,
@@ -425,6 +403,13 @@
    "rooms": 3,
    "players_dlc": 13,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796425934,
+   "players": 11,
+   "rooms": 1,
+   "players_dlc": 11,
+   "players_nodlc": 0
   }
  ]
 }
