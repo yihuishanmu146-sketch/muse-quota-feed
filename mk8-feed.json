@@ -1,27 +1,26 @@
 {
- "players": 7,
- "players_dlc": 7,
+ "players": 6,
+ "players_dlc": 6,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42501,
-   "players": 7,
+   "players": 6,
    "max": 12,
    "names": [
     "PelmeniMan",
+    "Rós",
     "Flin406",
-    "psigule",
-    "Cheezi",
-    "Jetis",
     "alex_rf",
+    "fran",
     "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 01:52",
+ "updated": "2026-12-05 02:02",
  "history": [
   {
    "t": 1796383811,
@@ -153,6 +152,13 @@
    "players": 7,
    "rooms": 1,
    "players_dlc": 7,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796403734,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
    "players_nodlc": 0
   }
  ]
