@@ -1,8 +1,8 @@
 {
- "players": 4,
+ "players": 3,
  "players_dlc": 3,
- "players_nodlc": 1,
- "rooms": 2,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42501,
@@ -10,24 +10,14 @@
    "max": 12,
    "names": [
     "ひかる",
-    "Cheezi",
-    "Jules"
+    "Flin406",
+    "Cheezi"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 42543,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Bendr"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 02:42",
+ "updated": "2026-12-05 02:52",
  "history": [
   {
    "t": 1796383811,
@@ -195,6 +185,13 @@
    "rooms": 2,
    "players_dlc": 3,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796406734,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 3,
+   "players_nodlc": 0
   }
  ]
 }
