@@ -1,7 +1,7 @@
 {
- "players": 6,
+ "players": 7,
  "players_dlc": 5,
- "players_nodlc": 1,
+ "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
   {
@@ -9,27 +9,28 @@
    "players": 5,
    "max": 12,
    "names": [
-    "Bendr",
-    "Flin406",
-    "M4¡K€K£",
     "Adriana",
+    "Leon",
+    "ggybhmhvgj",
+    "x_x",
     "Jules"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 42555,
-   "players": 1,
+   "gid": 42556,
+   "players": 2,
    "max": 12,
    "names": [
-    "Waluigi"
+    "Flin406",
+    "David"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 03:32",
+ "updated": "2026-12-05 03:44",
  "history": [
   {
    "t": 1796383811,
@@ -232,6 +233,13 @@
    "rooms": 2,
    "players_dlc": 5,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796409856,
+   "players": 7,
+   "rooms": 2,
+   "players_dlc": 5,
+   "players_nodlc": 2
   }
  ]
 }
