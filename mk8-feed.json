@@ -1,10 +1,21 @@
 {
- "players": 0,
+ "players": 1,
  "players_dlc": 0,
- "players_nodlc": 0,
- "rooms": 0,
- "rooms_detail": [],
- "updated": "2026-12-05 20:52",
+ "players_nodlc": 1,
+ "rooms": 1,
+ "rooms_detail": [
+  {
+   "gid": 42780,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Guyis_573"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  }
+ ],
+ "updated": "2026-12-05 21:02",
  "history": [
   {
    "t": 1796383811,
@@ -879,6 +890,13 @@
    "rooms": 0,
    "players_dlc": 0,
    "players_nodlc": 0
+  },
+  {
+   "t": 1796472134,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 1
   }
  ]
 }
