@@ -9,18 +9,18 @@
    "players": 6,
    "max": 12,
    "names": [
-    "PelmeniMan",
     "Bad Dog",
-    "Adriana",
+    "Eivydas",
     "CUANCHO",
     "∬地獄型人間動物園∬",
-    "nolan"
+    "x_x",
+    "YUTO"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 19:02",
+ "updated": "2026-12-05 19:12",
  "history": [
   {
    "t": 1796383811,
@@ -821,6 +821,13 @@
   },
   {
    "t": 1796464934,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 6
+  },
+  {
+   "t": 1796465534,
    "players": 6,
    "rooms": 1,
    "players_dlc": 0,
