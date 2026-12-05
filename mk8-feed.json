@@ -1,32 +1,23 @@
 {
  "players": 3,
- "players_dlc": 2,
- "players_nodlc": 1,
- "rooms": 2,
+ "players_dlc": 3,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42861,
-   "players": 2,
+   "players": 3,
    "max": 12,
    "names": [
-    "fran",
-    "Canelo90"
+    "Adriana",
+    "Canelo90",
+    "kabil"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 42862,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Adriana"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 01:36",
+ "updated": "2026-12-06 01:47",
  "history": [
   {
    "t": 1796383811,
@@ -1097,6 +1088,13 @@
    "rooms": 2,
    "players_dlc": 2,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796489233,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 3,
+   "players_nodlc": 0
   }
  ]
 }
