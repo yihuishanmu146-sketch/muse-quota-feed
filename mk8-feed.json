@@ -1,24 +1,24 @@
 {
  "players": 18,
- "players_dlc": 13,
- "players_nodlc": 5,
- "rooms": 5,
+ "players_dlc": 16,
+ "players_nodlc": 2,
+ "rooms": 4,
  "rooms_detail": [
   {
    "gid": 42861,
    "players": 11,
    "max": 12,
    "names": [
-    "*M4R1O*",
     "MinasBruh",
+    "badweatha!",
     "Mayorto",
     "1x04",
     "PM",
     "Fabio",
     "Wesley",
     "ＥａｒｋＺ",
-    "Lonk",
-    "Gear",
+    "psigule",
+    "Рома Джи",
     "Canelo90"
    ],
    "dlc": "DLC 1+2",
@@ -36,39 +36,30 @@
    "region": "Worldwide"
   },
   {
-   "gid": 42940,
+   "gid": 42941,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Maurice",
+    "WuZumii"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 42943,
    "players": 3,
    "max": 12,
    "names": [
-    "Frosty",
-    "Рома Джи",
-    "Evan"
+    "blaster",
+    "★PS3Gamer★",
+    "carestvill"
    ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 42941,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Maurice"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 42942,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "z"
-   ],
-   "dlc": "No DLC",
+   "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 05:37",
+ "updated": "2026-12-06 05:46",
  "history": [
   {
    "t": 1796383811,
@@ -1300,6 +1291,13 @@
    "rooms": 5,
    "players_dlc": 13,
    "players_nodlc": 5
+  },
+  {
+   "t": 1796503603,
+   "players": 18,
+   "rooms": 4,
+   "players_dlc": 16,
+   "players_nodlc": 2
   }
  ]
 }
