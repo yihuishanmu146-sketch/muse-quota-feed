@@ -1,22 +1,21 @@
 {
- "players": 18,
- "players_dlc": 16,
- "players_nodlc": 2,
- "rooms": 4,
+ "players": 19,
+ "players_dlc": 15,
+ "players_nodlc": 4,
+ "rooms": 5,
  "rooms_detail": [
   {
    "gid": 42861,
-   "players": 8,
+   "players": 7,
    "max": 12,
    "names": [
-    "ρσηzσ",
     "MinasBruh",
     "NinAJZPreN",
     "1x04",
     "Wesley",
     "tom",
-    "ＥａｒｋＺ",
-    "bertie"
+    "Ale :D",
+    "LK"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -48,7 +47,7 @@
    "region": "Worldwide"
   },
   {
-   "gid": 42952,
+   "gid": 42954,
    "players": 2,
    "max": 12,
    "names": [
@@ -57,9 +56,20 @@
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 42955,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "ＥａｒｋＺ",
+    "¸        "
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 06:16",
+ "updated": "2026-12-06 06:27",
  "history": [
   {
    "t": 1796383811,
@@ -1319,6 +1329,13 @@
    "rooms": 4,
    "players_dlc": 16,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796506033,
+   "players": 19,
+   "rooms": 5,
+   "players_dlc": 15,
+   "players_nodlc": 4
   }
  ]
 }
