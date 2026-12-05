@@ -1,24 +1,23 @@
 {
- "players": 4,
+ "players": 3,
  "players_dlc": 0,
- "players_nodlc": 4,
+ "players_nodlc": 3,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42732,
-   "players": 4,
+   "players": 3,
    "max": 12,
    "names": [
     "Bad Dog",
-    "ffhgcghiih",
-    "∬地獄型人間動物園∬",
-    "YUTO"
+    "Adriana",
+    "∬地獄型人間動物園∬"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 18:04",
+ "updated": "2026-12-05 18:12",
  "history": [
   {
    "t": 1796383811,
@@ -781,6 +780,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 4
+  },
+  {
+   "t": 1796461934,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 3
   }
  ]
 }
