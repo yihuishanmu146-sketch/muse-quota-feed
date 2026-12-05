@@ -11,16 +11,16 @@
    "names": [
     "Alpontius",
     "stephen",
-    "Xiong",
-    "Martinez27",
+    "Alyssa",
     "Babavos",
-    "Canelo90"
+    "Canelo90",
+    "Emily"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 09:12",
+ "updated": "2026-12-05 09:32",
  "history": [
   {
    "t": 1796383811,
@@ -443,6 +443,13 @@
   },
   {
    "t": 1796429534,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796430734,
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
