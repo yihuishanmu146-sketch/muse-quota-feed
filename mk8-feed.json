@@ -6,20 +6,17 @@
  "rooms_detail": [
   {
    "gid": 42861,
-   "players": 11,
+   "players": 8,
    "max": 12,
    "names": [
+    "ρσηzσ",
     "MinasBruh",
-    "badweatha!",
-    "Mayorto",
     "1x04",
-    "PM",
-    "Fabio",
     "Wesley",
     "ＥａｒｋＺ",
+    "zeezee",
     "Ethan",
-    "Рома Джи",
-    "Canelo90"
+    "Рома Джи"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -37,19 +34,22 @@
   },
   {
    "gid": 42943,
-   "players": 4,
+   "players": 7,
    "max": 12,
    "names": [
+    "badweatha!",
+    "Mayorto",
+    "Sv ☆ xD™",
     "blaster",
     "psigule",
     "Smilo",
-    "carestvill"
+    "Xiong"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 42946,
+   "gid": 42950,
    "players": 2,
    "max": 12,
    "names": [
@@ -60,7 +60,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 05:56",
+ "updated": "2026-12-06 06:06",
  "history": [
   {
    "t": 1796383811,
@@ -1302,6 +1302,13 @@
   },
   {
    "t": 1796504202,
+   "players": 19,
+   "rooms": 4,
+   "players_dlc": 17,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1796504802,
    "players": 19,
    "rooms": 4,
    "players_dlc": 17,
