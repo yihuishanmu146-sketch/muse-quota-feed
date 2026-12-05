@@ -1,25 +1,10 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 0,
+ "players_dlc": 0,
  "players_nodlc": 0,
- "rooms": 1,
- "rooms_detail": [
-  {
-   "gid": 42773,
-   "players": 5,
-   "max": 12,
-   "names": [
-    "れな　",
-    "Ville",
-    "Rom",
-    "Koshix",
-    "SonkeyS"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-05 20:32",
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-05 20:42",
  "history": [
   {
    "t": 1796383811,
@@ -879,6 +864,13 @@
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796470967,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
    "players_nodlc": 0
   }
  ]
