@@ -1,54 +1,42 @@
 {
- "players": 19,
- "players_dlc": 11,
- "players_nodlc": 8,
- "rooms": 5,
+ "players": 16,
+ "players_dlc": 7,
+ "players_nodlc": 9,
+ "rooms": 4,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 10,
+   "players": 7,
    "max": 12,
    "names": [
-    "Big X",
-    "go",
-    "Jesell",
+    "Jermaine",
     "stephen",
-    "Dmi",
-    "Peter",
-    "lzk7891",
+    "Sebas",
     "∬地獄型人間動物園∬",
+    "DamecioJon",
     "Canelo90",
-    "Metalvain"
+    "Mimmy"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
    "gid": 42688,
-   "players": 5,
+   "players": 6,
    "max": 12,
    "names": [
-    "Pip",
+    "★Fontana♪",
+    "Big X",
+    "Dmi",
     "Sqdsd fan°",
-    "FelinoPro",
-    "KeegoClone",
-    "andrew"
+    "Victor J.",
+    "キラーマシンガ"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   },
   {
-   "gid": 42694,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "chuy"
-   ],
-   "dlc": "No DLC",
-   "region": "America"
-  },
-  {
-   "gid": 42695,
+   "gid": 42698,
    "players": 2,
    "max": 12,
    "names": [
@@ -59,17 +47,17 @@
    "region": "Worldwide"
   },
   {
-   "gid": 42697,
+   "gid": 42701,
    "players": 1,
    "max": 12,
    "names": [
-    "Zoey"
+    "KeegoClone"
    ],
-   "dlc": "DLC 1+2",
+   "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 11:42",
+ "updated": "2026-12-05 11:52",
  "history": [
   {
    "t": 1796383811,
@@ -580,6 +568,13 @@
    "rooms": 5,
    "players_dlc": 11,
    "players_nodlc": 8
+  },
+  {
+   "t": 1796439134,
+   "players": 16,
+   "rooms": 4,
+   "players_dlc": 7,
+   "players_nodlc": 9
   }
  ]
 }
