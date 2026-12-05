@@ -1,7 +1,7 @@
 {
- "players": 13,
- "players_dlc": 11,
- "players_nodlc": 2,
+ "players": 12,
+ "players_dlc": 12,
+ "players_nodlc": 0,
  "rooms": 2,
  "rooms_detail": [
   {
@@ -14,10 +14,10 @@
     "stephen",
     "Dmi",
     "tinez",
+    "psigule",
     "alex_rf",
     "∬地獄型人間動物園∬",
-    "carestvill",
-    "Mat",
+    "Xxmayki",
     "x_x",
     "Papulince"
    ],
@@ -25,18 +25,17 @@
    "region": "Worldwide"
   },
   {
-   "gid": 42824,
-   "players": 2,
+   "gid": 42830,
+   "players": 1,
    "max": 12,
    "names": [
-    "doggfotwty",
-    "Evan"
+    "Elena"
    ],
-   "dlc": "No DLC",
+   "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 23:46",
+ "updated": "2026-12-05 23:56",
  "history": [
   {
    "t": 1796383811,
@@ -1037,6 +1036,13 @@
    "rooms": 2,
    "players_dlc": 11,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796482603,
+   "players": 12,
+   "rooms": 2,
+   "players_dlc": 12,
+   "players_nodlc": 0
   }
  ]
 }
