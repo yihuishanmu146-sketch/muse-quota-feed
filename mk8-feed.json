@@ -1,23 +1,24 @@
 {
- "players": 3,
- "players_dlc": 3,
+ "players": 4,
+ "players_dlc": 4,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42809,
-   "players": 3,
+   "players": 4,
    "max": 12,
    "names": [
+    "badweatha!",
     "go",
-    "Cadira",
+    "psigule",
     "liga bbva"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 22:46",
+ "updated": "2026-12-05 22:57",
  "history": [
   {
    "t": 1796383811,
@@ -975,6 +976,13 @@
    "players": 3,
    "rooms": 1,
    "players_dlc": 3,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796479032,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 4,
    "players_nodlc": 0
   }
  ]
