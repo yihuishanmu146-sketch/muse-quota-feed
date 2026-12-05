@@ -1,25 +1,18 @@
 {
- "players": 19,
- "players_dlc": 11,
+ "players": 12,
+ "players_dlc": 4,
  "players_nodlc": 8,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 11,
+   "players": 4,
    "max": 12,
    "names": [
-    "★",
     "[RS]★Jumo★",
-    "wut",
-    "Mayorto",
-    "go",
-    "Dmi",
     "*mogs u*",
-    "∬地獄型人間動物園∬",
-    "kazuchang",
-    "x_x",
-    "Canelo90"
+    "Lonk",
+    "Shorty"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -32,17 +25,17 @@
     "«»",
     "★Fontana♪",
     "рзкфжагзт",
-    "Pip",
     "tristan",
     "Sqdsd fan°",
     "Victor J.",
+    "∬地獄型人間動物園∬",
     "Jacob R"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 13:52",
+ "updated": "2026-12-05 14:02",
  "history": [
   {
    "t": 1796383811,
@@ -636,6 +629,13 @@
    "players": 19,
    "rooms": 2,
    "players_dlc": 11,
+   "players_nodlc": 8
+  },
+  {
+   "t": 1796446934,
+   "players": 12,
+   "rooms": 2,
+   "players_dlc": 4,
    "players_nodlc": 8
   }
  ]
