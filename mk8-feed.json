@@ -2,48 +2,39 @@
  "players": 11,
  "players_dlc": 8,
  "players_nodlc": 3,
- "rooms": 3,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 6,
+   "players": 8,
    "max": 12,
    "names": [
+    "Lissy",
+    "go",
     "Alpontius",
     "Jesell",
     "Beyonce",
     "Greengoons",
-    "Babavos",
-    "Canelo90"
+    "Canelo90",
+    "Lokina"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 42661,
+   "gid": 42664,
    "players": 3,
    "max": 12,
    "names": [
     "こうきんぐ",
     "∬地獄型人間動物園∬",
-    "Wakyubi"
+    "andrew"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
-  },
-  {
-   "gid": 42663,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "★JoeyYT★",
-    "GoGreat4R"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "America"
   }
  ],
- "updated": "2026-12-05 10:02",
+ "updated": "2026-12-05 10:12",
  "history": [
   {
    "t": 1796383811,
@@ -496,6 +487,13 @@
    "t": 1796432534,
    "players": 11,
    "rooms": 3,
+   "players_dlc": 8,
+   "players_nodlc": 3
+  },
+  {
+   "t": 1796433165,
+   "players": 11,
+   "rooms": 2,
    "players_dlc": 8,
    "players_nodlc": 3
   }
