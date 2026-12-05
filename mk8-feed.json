@@ -1,22 +1,10 @@
 {
- "players": 2,
+ "players": 0,
  "players_dlc": 0,
- "players_nodlc": 2,
- "rooms": 1,
- "rooms_detail": [
-  {
-   "gid": 42780,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Setsuna",
-    "Guyis_573"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-05 21:14",
+ "players_nodlc": 0,
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-05 21:22",
  "history": [
   {
    "t": 1796383811,
@@ -905,6 +893,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796473364,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
+   "players_nodlc": 0
   }
  ]
 }
