@@ -1,18 +1,19 @@
 {
- "players": 12,
- "players_dlc": 4,
- "players_nodlc": 8,
+ "players": 14,
+ "players_dlc": 5,
+ "players_nodlc": 9,
  "rooms": 3,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 4,
+   "players": 5,
    "max": 12,
    "names": [
+    "[RS]★Jumo★",
+    "Mayorto",
     "go",
     "Dmi",
-    "Canelo90",
-    "Yaliksin"
+    "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -30,7 +31,7 @@
   },
   {
    "gid": 42717,
-   "players": 6,
+   "players": 7,
    "max": 12,
    "names": [
     "«»",
@@ -38,13 +39,14 @@
     "рзкфжагзт",
     "tristan",
     "Victor J.",
+    "　",
     "∬地獄型人間動物園∬"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 12:42",
+ "updated": "2026-12-05 12:52",
  "history": [
   {
    "t": 1796383811,
@@ -597,6 +599,13 @@
    "rooms": 3,
    "players_dlc": 4,
    "players_nodlc": 8
+  },
+  {
+   "t": 1796442765,
+   "players": 14,
+   "rooms": 3,
+   "players_dlc": 5,
+   "players_nodlc": 9
   }
  ]
 }
