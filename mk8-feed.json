@@ -1,17 +1,20 @@
 {
- "players": 6,
- "players_dlc": 3,
+ "players": 9,
+ "players_dlc": 6,
  "players_nodlc": 3,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 3,
+   "players": 6,
    "max": 12,
    "names": [
+    "$ÍÁH",
     "blaster",
     "*mogs u*",
-    "∬地獄型人間動物園∬"
+    "∬地獄型人間動物園∬",
+    "Gear",
+    "★R33C3ツ★"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -23,13 +26,13 @@
    "names": [
     "Fiin",
     "Pip",
-    "wander"
+    "Miguel"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 14:42",
+ "updated": "2026-12-05 14:52",
  "history": [
   {
    "t": 1796383811,
@@ -651,6 +654,13 @@
    "players": 6,
    "rooms": 2,
    "players_dlc": 3,
+   "players_nodlc": 3
+  },
+  {
+   "t": 1796449934,
+   "players": 9,
+   "rooms": 2,
+   "players_dlc": 6,
    "players_nodlc": 3
   }
  ]
