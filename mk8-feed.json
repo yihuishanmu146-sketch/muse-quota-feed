@@ -9,27 +9,16 @@
    "players": 8,
    "max": 12,
    "names": [
+    "Big X",
     "go",
     "Jesell",
-    "stephen",
     "Dmi",
-    " bnfyubyjs",
-    "∬地獄型人間動物園∬",
+    "Peter",
+    "lzk7891",
     "x_x",
     "Canelo90"
    ],
    "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 42687,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Ernestowii",
-    "User"
-   ],
-   "dlc": "No DLC",
    "region": "Worldwide"
   },
   {
@@ -39,13 +28,24 @@
    "names": [
     "Pip",
     "Sqdsd fan°",
-    "lzk7891"
+    "KeegoClone"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 42693,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Ernestowii",
+    "User"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 11:22",
+ "updated": "2026-12-05 11:32",
  "history": [
   {
    "t": 1796383811,
@@ -538,6 +538,13 @@
   },
   {
    "t": 1796437334,
+   "players": 13,
+   "rooms": 3,
+   "players_dlc": 8,
+   "players_nodlc": 5
+  },
+  {
+   "t": 1796437934,
    "players": 13,
    "rooms": 3,
    "players_dlc": 8,
