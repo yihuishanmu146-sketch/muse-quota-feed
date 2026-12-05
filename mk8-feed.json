@@ -1,28 +1,25 @@
 {
- "players": 8,
- "players_dlc": 8,
+ "players": 5,
+ "players_dlc": 5,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 8,
+   "players": 5,
    "max": 12,
    "names": [
     "$ÍÁH",
-    "Rós",
     "doggfotwty",
     "alex2000",
-    "Gokash",
     "*mogs u*",
-    "Gear",
-    "★R33C3ツ★"
+    "Gear"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 15:32",
+ "updated": "2026-12-05 15:42",
  "history": [
   {
    "t": 1796383811,
@@ -679,6 +676,13 @@
    "players": 8,
    "rooms": 1,
    "players_dlc": 8,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796452934,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 5,
    "players_nodlc": 0
   }
  ]
