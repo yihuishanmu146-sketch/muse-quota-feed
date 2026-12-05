@@ -1,25 +1,39 @@
 {
- "players": 5,
- "players_dlc": 5,
- "players_nodlc": 0,
- "rooms": 1,
+ "players": 10,
+ "players_dlc": 7,
+ "players_nodlc": 3,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 42861,
-   "players": 5,
+   "players": 7,
    "max": 12,
    "names": [
     "Malotru™",
-    "WesleyRibe",
+    "Dennis",
+    "1x04",
+    "heatta",
     "Adriana",
-    "Ralsei",
+    "david",
     "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 42879,
+   "players": 3,
+   "max": 12,
+   "names": [
+    "jb",
+    "KeegoClone",
+    "Icedcave"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 02:27",
+ "updated": "2026-12-06 02:37",
  "history": [
   {
    "t": 1796383811,
@@ -1125,6 +1139,13 @@
    "rooms": 1,
    "players_dlc": 5,
    "players_nodlc": 0
+  },
+  {
+   "t": 1796492233,
+   "players": 10,
+   "rooms": 2,
+   "players_dlc": 7,
+   "players_nodlc": 3
   }
  ]
 }
