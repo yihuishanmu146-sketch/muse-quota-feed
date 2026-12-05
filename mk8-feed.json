@@ -1,23 +1,19 @@
 {
- "players": 13,
- "players_dlc": 10,
- "players_nodlc": 3,
+ "players": 8,
+ "players_dlc": 6,
+ "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 10,
+   "players": 6,
    "max": 12,
    "names": [
     "$ÍÁH",
     "Rós",
     "doggfotwty",
-    "Johan",
     "justin",
     "*mogs u*",
-    ":)",
-    "∬地獄型人間動物園∬",
-    "AlexBernal",
     "Gear"
    ],
    "dlc": "DLC 1+2",
@@ -25,10 +21,9 @@
   },
   {
    "gid": 42688,
-   "players": 3,
+   "players": 2,
    "max": 12,
    "names": [
-    "Fiin",
     "Pip",
     "Sqdsd fan°"
    ],
@@ -36,7 +31,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 15:12",
+ "updated": "2026-12-05 15:22",
  "history": [
   {
    "t": 1796383811,
@@ -680,6 +675,13 @@
    "rooms": 2,
    "players_dlc": 10,
    "players_nodlc": 3
+  },
+  {
+   "t": 1796451734,
+   "players": 8,
+   "rooms": 2,
+   "players_dlc": 6,
+   "players_nodlc": 2
   }
  ]
 }
