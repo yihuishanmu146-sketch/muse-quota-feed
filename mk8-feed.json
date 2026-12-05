@@ -1,49 +1,61 @@
 {
- "players": 11,
- "players_dlc": 10,
+ "players": 14,
+ "players_dlc": 13,
  "players_nodlc": 1,
- "rooms": 3,
+ "rooms": 4,
  "rooms_detail": [
   {
    "gid": 42861,
-   "players": 9,
+   "players": 10,
    "max": 12,
    "names": [
-    "$ÍÁH",
+    "(^_^)",
     "Handy863",
     "Dennis",
     "Ifman",
     "napi",
     "1x04",
-    "Mario",
-    "Nono",
+    "Alpontius",
+    "carestvill",
+    "Piter",
     "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 42896,
-   "players": 1,
+   "gid": 42901,
+   "players": 2,
    "max": 12,
    "names": [
-    "carestvill"
+    "Boys",
+    "Tynamite"
    ],
    "dlc": "DLC 1+2",
-   "region": "Worldwide"
+   "region": "America"
   },
   {
-   "gid": 42897,
+   "gid": 42906,
    "players": 1,
    "max": 12,
    "names": [
-    "Clöidu"
+    "Bendr"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 42907,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "DamecioJon"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 03:26",
+ "updated": "2026-12-06 03:36",
  "history": [
   {
    "t": 1796383811,
@@ -1190,6 +1202,13 @@
    "players": 11,
    "rooms": 3,
    "players_dlc": 10,
+   "players_nodlc": 1
+  },
+  {
+   "t": 1796495802,
+   "players": 14,
+   "rooms": 4,
+   "players_dlc": 13,
    "players_nodlc": 1
   }
  ]
