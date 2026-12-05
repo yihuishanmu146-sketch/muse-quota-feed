@@ -1,25 +1,26 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 6,
+ "players_dlc": 6,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 5,
+   "players": 6,
    "max": 12,
    "names": [
-    "PelmeniMan",
+    "Gavin",
     "Yelland",
     "*mogs u*",
     "Adriana",
-    "Lida"
+    "Lida",
+    "★R33C3ツ★"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 16:32",
+ "updated": "2026-12-05 16:42",
  "history": [
   {
    "t": 1796383811,
@@ -718,6 +719,13 @@
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796456534,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
    "players_nodlc": 0
   }
  ]
