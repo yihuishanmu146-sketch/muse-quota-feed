@@ -1,17 +1,18 @@
 {
- "players": 6,
- "players_dlc": 4,
+ "players": 7,
+ "players_dlc": 5,
  "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 42943,
-   "players": 4,
+   "players": 5,
    "max": 12,
    "names": [
-    "TechShardU",
     "blaster",
+    "Battronic",
     "Adriana",
+    "orlanndih",
     "PEDRONE"
    ],
    "dlc": "DLC 1+2",
@@ -29,7 +30,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 08:36",
+ "updated": "2026-12-06 08:46",
  "history": [
   {
    "t": 1796383811,
@@ -1386,6 +1387,13 @@
    "players": 6,
    "rooms": 2,
    "players_dlc": 4,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1796514402,
+   "players": 7,
+   "rooms": 2,
+   "players_dlc": 5,
    "players_nodlc": 2
   }
  ]
