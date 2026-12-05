@@ -1,26 +1,25 @@
 {
- "players": 6,
+ "players": 5,
  "players_dlc": 0,
- "players_nodlc": 6,
+ "players_nodlc": 5,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42732,
-   "players": 6,
+   "players": 5,
    "max": 12,
    "names": [
     "Bad Dog",
     "Eivydas",
-    "CUANCHO",
-    "∬地獄型人間動物園∬",
-    "x_x",
+    "Ville",
+    "★R33C3ツ★",
     "YUTO"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 19:12",
+ "updated": "2026-12-05 19:22",
  "history": [
   {
    "t": 1796383811,
@@ -832,6 +831,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 6
+  },
+  {
+   "t": 1796466134,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 5
   }
  ]
 }
