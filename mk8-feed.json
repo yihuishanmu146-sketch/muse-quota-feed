@@ -1,40 +1,30 @@
 {
- "players": 11,
- "players_dlc": 9,
- "players_nodlc": 2,
- "rooms": 2,
+ "players": 10,
+ "players_dlc": 10,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42943,
-   "players": 9,
+   "players": 10,
    "max": 12,
    "names": [
     "TechShardU",
-    "NinAJZPreN",
     "Lucas",
-    "1x04",
     "stephen",
+    "ChatGPT",
     "blaster",
     "pai",
+    "Oc",
+    "Ethan",
     "★R33C3ツ★",
     "Papulince"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 43002,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "FelinoPro",
-    "papa4231"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 08:08",
+ "updated": "2026-12-06 08:16",
  "history": [
   {
    "t": 1796383811,
@@ -1371,6 +1361,13 @@
    "rooms": 2,
    "players_dlc": 9,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796512602,
+   "players": 10,
+   "rooms": 1,
+   "players_dlc": 10,
+   "players_nodlc": 0
   }
  ]
 }
