@@ -1,38 +1,52 @@
 {
- "players": 9,
- "players_dlc": 7,
- "players_nodlc": 2,
- "rooms": 2,
+ "players": 14,
+ "players_dlc": 10,
+ "players_nodlc": 4,
+ "rooms": 3,
  "rooms_detail": [
   {
    "gid": 42809,
-   "players": 7,
+   "players": 9,
    "max": 12,
    "names": [
     "badweatha!",
     "go",
     "psigule",
+    "Mario",
     "alex_rf",
     "∬地獄型人間動物園∬",
     "nico ssj4",
-    "Papulince"
+    "Papulince",
+    "SonkeyS"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
    "gid": 42841,
-   "players": 2,
+   "players": 4,
    "max": 12,
    "names": [
+    "MarioMan18",
+    "Sqdsd fan°",
     "papa4231",
     "Marcus"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 42843,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Sfere"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Europe"
   }
  ],
- "updated": "2026-12-06 00:16",
+ "updated": "2026-12-06 00:26",
  "history": [
   {
    "t": 1796383811,
@@ -1047,6 +1061,13 @@
    "rooms": 2,
    "players_dlc": 7,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796484402,
+   "players": 14,
+   "rooms": 3,
+   "players_dlc": 10,
+   "players_nodlc": 4
   }
  ]
 }
