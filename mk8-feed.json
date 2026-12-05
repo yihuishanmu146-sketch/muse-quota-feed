@@ -1,7 +1,7 @@
 {
- "players": 17,
+ "players": 16,
  "players_dlc": 11,
- "players_nodlc": 6,
+ "players_nodlc": 5,
  "rooms": 3,
  "rooms_detail": [
   {
@@ -13,11 +13,11 @@
     "Mayorto",
     "go",
     "Dmi",
+    "Yelland",
+    "Cruno¹",
     "∬地獄型人間動物園∬",
-    "DevilHater",
     "Ethan",
     "x_x",
-    "Speedy",
     "ENZzzO",
     "Canelo90"
    ],
@@ -38,10 +38,9 @@
   },
   {
    "gid": 42717,
-   "players": 3,
+   "players": 2,
    "max": 12,
    "names": [
-    "«»",
     "Poe",
     "　"
    ],
@@ -49,7 +48,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 13:12",
+ "updated": "2026-12-05 13:22",
  "history": [
   {
    "t": 1796383811,
@@ -616,6 +615,13 @@
    "rooms": 3,
    "players_dlc": 11,
    "players_nodlc": 6
+  },
+  {
+   "t": 1796444534,
+   "players": 16,
+   "rooms": 3,
+   "players_dlc": 11,
+   "players_nodlc": 5
   }
  ]
 }
