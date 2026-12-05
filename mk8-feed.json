@@ -1,41 +1,38 @@
 {
- "players": 12,
- "players_dlc": 12,
- "players_nodlc": 0,
+ "players": 9,
+ "players_dlc": 7,
+ "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 42809,
-   "players": 11,
+   "players": 7,
    "max": 12,
    "names": [
     "badweatha!",
     "go",
-    "stephen",
-    "Dmi",
-    "tinez",
     "psigule",
     "alex_rf",
     "∬地獄型人間動物園∬",
-    "Xxmayki",
-    "x_x",
+    "nico ssj4",
     "Papulince"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 42830,
-   "players": 1,
+   "gid": 42841,
+   "players": 2,
    "max": 12,
    "names": [
-    "Elena"
+    "papa4231",
+    "Marcus"
    ],
-   "dlc": "DLC 1+2",
+   "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 23:56",
+ "updated": "2026-12-06 00:16",
  "history": [
   {
    "t": 1796383811,
@@ -1043,6 +1040,13 @@
    "rooms": 2,
    "players_dlc": 12,
    "players_nodlc": 0
+  },
+  {
+   "t": 1796483802,
+   "players": 9,
+   "rooms": 2,
+   "players_dlc": 7,
+   "players_nodlc": 2
   }
  ]
 }
