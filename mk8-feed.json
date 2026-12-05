@@ -1,25 +1,23 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 3,
+ "players_dlc": 3,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42809,
-   "players": 5,
+   "players": 3,
    "max": 12,
    "names": [
-    "PelmeniMan",
     "Jacob",
-    "Heath,Jr.",
-    "Alexander",
-    "Lace♀•"
+    "Mayorto",
+    "Alexander"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 01:06",
+ "updated": "2026-12-06 01:18",
  "history": [
   {
    "t": 1796383811,
@@ -1068,6 +1066,13 @@
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796487523,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 3,
    "players_nodlc": 0
   }
  ]
