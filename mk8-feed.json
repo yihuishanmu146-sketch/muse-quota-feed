@@ -1,51 +1,28 @@
 {
- "players": 13,
- "players_dlc": 12,
- "players_nodlc": 1,
- "rooms": 3,
+ "players": 8,
+ "players_dlc": 8,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42861,
-   "players": 9,
+   "players": 8,
    "max": 12,
    "names": [
     "$ÍÁH",
     "StoneyHawk",
     "Handy863",
+    "Dennis",
     "1x04",
-    "blaster",
-    "Esteban",
     "Nono",
     "Adriana",
     "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 42887,
-   "players": 3,
-   "max": 12,
-   "names": [
-    "Raine",
-    "Dennis",
-    "Kilertensh"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 42888,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "KeegoClone"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 02:57",
+ "updated": "2026-12-06 03:06",
  "history": [
   {
    "t": 1796383811,
@@ -1172,6 +1149,13 @@
    "rooms": 3,
    "players_dlc": 12,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796494002,
+   "players": 8,
+   "rooms": 1,
+   "players_dlc": 8,
+   "players_nodlc": 0
   }
  ]
 }
