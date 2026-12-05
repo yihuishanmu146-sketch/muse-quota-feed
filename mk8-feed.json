@@ -1,32 +1,24 @@
 {
- "players": 3,
- "players_dlc": 3,
+ "players": 4,
+ "players_dlc": 4,
  "players_nodlc": 0,
- "rooms": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 2,
+   "players": 4,
    "max": 12,
    "names": [
     "PelmeniMan",
-    "*mogs u*"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 42729,
-   "players": 1,
-   "max": 12,
-   "names": [
+    "*mogs u*",
+    "Adriana",
     "Ethan"
    ],
    "dlc": "DLC 1+2",
-   "region": "Europe"
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 16:02",
+ "updated": "2026-12-05 16:12",
  "history": [
   {
    "t": 1796383811,
@@ -704,6 +696,13 @@
    "players": 3,
    "rooms": 2,
    "players_dlc": 3,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796454735,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 4,
    "players_nodlc": 0
   }
  ]
