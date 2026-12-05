@@ -1,30 +1,31 @@
 {
- "players": 10,
- "players_dlc": 9,
- "players_nodlc": 1,
+ "players": 11,
+ "players_dlc": 8,
+ "players_nodlc": 3,
  "rooms": 3,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 7,
+   "players": 6,
    "max": 12,
    "names": [
-    "Mr.cuyardo",
-    "Bendr",
     "Alpontius",
-    "Yelland",
+    "Jesell",
     "Beyonce",
-    "∬地獄型人間動物園∬",
-    "Babavos"
+    "Greengoons",
+    "Babavos",
+    "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
    "gid": 42661,
-   "players": 1,
+   "players": 3,
    "max": 12,
    "names": [
+    "こうきんぐ",
+    "∬地獄型人間動物園∬",
     "Wakyubi"
    ],
    "dlc": "No DLC",
@@ -42,7 +43,7 @@
    "region": "America"
   }
  ],
- "updated": "2026-12-05 09:52",
+ "updated": "2026-12-05 10:02",
  "history": [
   {
    "t": 1796383811,
@@ -490,6 +491,13 @@
    "rooms": 3,
    "players_dlc": 9,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796432534,
+   "players": 11,
+   "rooms": 3,
+   "players_dlc": 8,
+   "players_nodlc": 3
   }
  ]
 }
