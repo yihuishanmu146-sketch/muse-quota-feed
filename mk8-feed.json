@@ -1,18 +1,20 @@
 {
- "players": 11,
- "players_dlc": 8,
- "players_nodlc": 3,
- "rooms": 2,
+ "players": 13,
+ "players_dlc": 12,
+ "players_nodlc": 1,
+ "rooms": 3,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 8,
+   "players": 10,
    "max": 12,
    "names": [
+    "Enrique",
     "Lissy",
     "go",
     "Alpontius",
     "Jesell",
+    "Jas",
     "Beyonce",
     "Greengoons",
     "Canelo90",
@@ -22,19 +24,28 @@
    "region": "Worldwide"
   },
   {
-   "gid": 42664,
-   "players": 3,
+   "gid": 42674,
+   "players": 1,
    "max": 12,
    "names": [
-    "こうきんぐ",
-    "∬地獄型人間動物園∬",
     "andrew"
    ],
    "dlc": "No DLC",
+   "region": "America"
+  },
+  {
+   "gid": 42675,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "∬地獄型人間動物園∬",
+    "Ethan"
+   ],
+   "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 10:12",
+ "updated": "2026-12-05 10:32",
  "history": [
   {
    "t": 1796383811,
@@ -496,6 +507,13 @@
    "rooms": 2,
    "players_dlc": 8,
    "players_nodlc": 3
+  },
+  {
+   "t": 1796434334,
+   "players": 13,
+   "rooms": 3,
+   "players_dlc": 12,
+   "players_nodlc": 1
   }
  ]
 }
