@@ -1,14 +1,15 @@
 {
- "players": 2,
- "players_dlc": 2,
+ "players": 3,
+ "players_dlc": 3,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42773,
-   "players": 2,
+   "players": 3,
    "max": 12,
    "names": [
+    "れな　",
     "Ville",
     "Koshix"
    ],
@@ -16,7 +17,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 20:02",
+ "updated": "2026-12-05 20:22",
  "history": [
   {
    "t": 1796383811,
@@ -862,6 +863,13 @@
    "players": 2,
    "rooms": 1,
    "players_dlc": 2,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796469764,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 3,
    "players_nodlc": 0
   }
  ]
