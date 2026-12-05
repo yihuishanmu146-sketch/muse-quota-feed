@@ -1,20 +1,22 @@
 {
- "players": 8,
- "players_dlc": 8,
+ "players": 10,
+ "players_dlc": 10,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 8,
+   "players": 10,
    "max": 12,
    "names": [
     "Zack",
     "Mayorto",
     "Alpontius",
+    "stephen",
     "Yelland",
     "Smilo",
     "Xiong",
+    "Martinez27",
     "Babavos",
     "Canelo90"
    ],
@@ -22,7 +24,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 08:52",
+ "updated": "2026-12-05 09:02",
  "history": [
   {
    "t": 1796383811,
@@ -434,6 +436,13 @@
    "players": 8,
    "rooms": 1,
    "players_dlc": 8,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796428934,
+   "players": 10,
+   "rooms": 1,
+   "players_dlc": 10,
    "players_nodlc": 0
   }
  ]
