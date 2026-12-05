@@ -1,18 +1,20 @@
 {
- "players": 16,
- "players_dlc": 7,
+ "players": 18,
+ "players_dlc": 9,
  "players_nodlc": 9,
- "rooms": 4,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 42573,
-   "players": 7,
+   "players": 9,
    "max": 12,
    "names": [
+    "$ÍÁH",
+    "Vitor",
     "Jermaine",
+    "DBY",
     "stephen",
     "Sebas",
-    "∬地獄型人間動物園∬",
     "DamecioJon",
     "Canelo90",
     "Mimmy"
@@ -22,42 +24,24 @@
   },
   {
    "gid": 42688,
-   "players": 6,
+   "players": 9,
    "max": 12,
    "names": [
+    "«»",
     "★Fontana♪",
+    "рзкфжагзт",
     "Big X",
     "Dmi",
     "Sqdsd fan°",
     "Victor J.",
+    "∬地獄型人間動物園∬",
     "キラーマシンガ"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 42698,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Ernestowii",
-    "User"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 42701,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "KeegoClone"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 11:52",
+ "updated": "2026-12-05 12:02",
  "history": [
   {
    "t": 1796383811,
@@ -574,6 +558,13 @@
    "players": 16,
    "rooms": 4,
    "players_dlc": 7,
+   "players_nodlc": 9
+  },
+  {
+   "t": 1796439734,
+   "players": 18,
+   "rooms": 2,
+   "players_dlc": 9,
    "players_nodlc": 9
   }
  ]
