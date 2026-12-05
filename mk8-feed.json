@@ -1,19 +1,22 @@
 {
- "players": 19,
+ "players": 18,
  "players_dlc": 15,
- "players_nodlc": 4,
- "rooms": 5,
+ "players_nodlc": 3,
+ "rooms": 4,
  "rooms_detail": [
   {
    "gid": 42861,
-   "players": 7,
+   "players": 10,
    "max": 12,
    "names": [
+    "kubucha112",
     "MinasBruh",
+    "(^_^)",
     "NinAJZPreN",
     "1x04",
-    "Wesley",
     "tom",
+    "Peter",
+    "Kepatza",
     "Ale :D",
     "LK"
    ],
@@ -21,33 +24,21 @@
    "region": "Worldwide"
   },
   {
-   "gid": 42929,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Csita",
-    "HokiGeza"
-   ],
-   "dlc": "DLC 2",
-   "region": "Worldwide"
-  },
-  {
    "gid": 42943,
-   "players": 6,
+   "players": 5,
    "max": 12,
    "names": [
     "badweatha!",
-    "Mayorto",
-    "Sv ☆ xD™",
     "blaster",
     "psigule",
-    "Smilo"
+    "Smilo",
+    "Fa E"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 42954,
+   "gid": 42960,
    "players": 2,
    "max": 12,
    "names": [
@@ -58,18 +49,17 @@
    "region": "Worldwide"
   },
   {
-   "gid": 42955,
-   "players": 2,
+   "gid": 42961,
+   "players": 1,
    "max": 12,
    "names": [
-    "ＥａｒｋＺ",
     "¸        "
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 06:27",
+ "updated": "2026-12-06 06:36",
  "history": [
   {
    "t": 1796383811,
@@ -1336,6 +1326,13 @@
    "rooms": 5,
    "players_dlc": 15,
    "players_nodlc": 4
+  },
+  {
+   "t": 1796506602,
+   "players": 18,
+   "rooms": 4,
+   "players_dlc": 15,
+   "players_nodlc": 3
   }
  ]
 }
