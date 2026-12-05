@@ -1,20 +1,22 @@
 {
- "players": 12,
- "players_dlc": 11,
- "players_nodlc": 1,
- "rooms": 3,
+ "players": 18,
+ "players_dlc": 13,
+ "players_nodlc": 5,
+ "rooms": 5,
  "rooms_detail": [
   {
    "gid": 42861,
-   "players": 9,
+   "players": 11,
    "max": 12,
    "names": [
     "*M4R1O*",
-    "badweatha!",
+    "MinasBruh",
     "Mayorto",
     "1x04",
     "PM",
     "Fabio",
+    "Wesley",
+    "ＥａｒｋＺ",
     "Lonk",
     "Gear",
     "Canelo90"
@@ -34,7 +36,19 @@
    "region": "Worldwide"
   },
   {
-   "gid": 42930,
+   "gid": 42940,
+   "players": 3,
+   "max": 12,
+   "names": [
+    "Frosty",
+    "Рома Джи",
+    "Evan"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 42941,
    "players": 1,
    "max": 12,
    "names": [
@@ -42,9 +56,19 @@
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 42942,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "z"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 05:28",
+ "updated": "2026-12-06 05:37",
  "history": [
   {
    "t": 1796383811,
@@ -1269,6 +1293,13 @@
    "rooms": 3,
    "players_dlc": 11,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796503033,
+   "players": 18,
+   "rooms": 5,
+   "players_dlc": 13,
+   "players_nodlc": 5
   }
  ]
 }
