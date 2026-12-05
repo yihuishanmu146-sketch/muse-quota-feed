@@ -1,30 +1,31 @@
 {
- "players": 10,
- "players_dlc": 10,
+ "players": 11,
+ "players_dlc": 11,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42809,
-   "players": 10,
+   "players": 11,
    "max": 12,
    "names": [
     "badweatha!",
     "go",
     "Flin406",
-    "Henry",
+    "Dmi",
     "psigule",
     "alex_rf",
+    "∬地獄型人間動物園∬",
     "carestvill",
+    "Mat",
     "liga bbva",
-    "x_x",
-    "LK"
+    "0⑧⑨Ｕ"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-05 23:07",
+ "updated": "2026-12-05 23:17",
  "history": [
   {
    "t": 1796383811,
@@ -996,6 +997,13 @@
    "players": 10,
    "rooms": 1,
    "players_dlc": 10,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796480233,
+   "players": 11,
+   "rooms": 1,
+   "players_dlc": 11,
    "players_nodlc": 0
   }
  ]
