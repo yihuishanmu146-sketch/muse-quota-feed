@@ -1,21 +1,24 @@
 {
- "players": 13,
- "players_dlc": 8,
- "players_nodlc": 5,
+ "players": 14,
+ "players_dlc": 11,
+ "players_nodlc": 3,
  "rooms": 4,
  "rooms_detail": [
   {
    "gid": 42943,
-   "players": 7,
+   "players": 10,
    "max": 12,
    "names": [
     "Lissy",
     "dece",
+    "Vic",
+    "Mario",
     "Beyonce",
     "Adriana",
+    "Luca",
     "Gear",
-    "Ethan",
-    "Canelo90"
+    "Canelo90",
+    "Papulince"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -32,13 +35,11 @@
   },
   {
    "gid": 43036,
-   "players": 4,
+   "players": 2,
    "max": 12,
    "names": [
-    "EvDog",
     "Poe",
-    "ともきんぐ",
-    "DamecioJon"
+    "ともきんぐ"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
@@ -54,7 +55,7 @@
    "region": "America"
   }
  ],
- "updated": "2026-12-06 10:27",
+ "updated": "2026-12-06 10:37",
  "history": [
   {
    "t": 1796383811,
@@ -1489,6 +1490,13 @@
    "rooms": 4,
    "players_dlc": 8,
    "players_nodlc": 5
+  },
+  {
+   "t": 1796521033,
+   "players": 14,
+   "rooms": 4,
+   "players_dlc": 11,
+   "players_nodlc": 3
   }
  ]
 }
