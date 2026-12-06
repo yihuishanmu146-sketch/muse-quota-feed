@@ -1,10 +1,32 @@
 {
- "players": 0,
- "players_dlc": 0,
- "players_nodlc": 0,
- "rooms": 0,
- "rooms_detail": [],
- "updated": "2026-12-06 14:47",
+ "players": 3,
+ "players_dlc": 2,
+ "players_nodlc": 1,
+ "rooms": 2,
+ "rooms_detail": [
+  {
+   "gid": 43149,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Poe"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 43151,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "ςhάηηøη",
+    "★R33C3ツ★"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  }
+ ],
+ "updated": "2026-12-06 14:56",
  "history": [
   {
    "t": 1796383811,
@@ -1600,6 +1622,13 @@
    "rooms": 0,
    "players_dlc": 0,
    "players_nodlc": 0
+  },
+  {
+   "t": 1796536602,
+   "players": 3,
+   "rooms": 2,
+   "players_dlc": 2,
+   "players_nodlc": 1
   }
  ]
 }
