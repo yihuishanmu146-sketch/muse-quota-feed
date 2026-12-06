@@ -10,7 +10,7 @@
    "max": 12,
    "names": [
     "Douglas",
-    "Iceman^2",
+    "Galo",
     "SCORPION"
    ],
    "dlc": "DLC 1+2",
@@ -21,18 +21,18 @@
    "players": 6,
    "max": 12,
    "names": [
-    "«»",
     "★Fontana♪",
     "рзкфжагзт",
-    "tristan",
     "Poe",
-    "Victor J."
+    "Victor J.",
+    "ともきんぐ",
+    "mikan☆β！"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 13:06",
+ "updated": "2026-12-06 13:18",
  "history": [
   {
    "t": 1796383811,
@@ -1561,6 +1561,13 @@
   },
   {
    "t": 1796530002,
+   "players": 9,
+   "rooms": 2,
+   "players_dlc": 3,
+   "players_nodlc": 6
+  },
+  {
+   "t": 1796530723,
    "players": 9,
    "rooms": 2,
    "players_dlc": 3,
