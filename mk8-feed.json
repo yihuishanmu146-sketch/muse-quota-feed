@@ -1,26 +1,28 @@
 {
- "players": 6,
- "players_dlc": 6,
+ "players": 8,
+ "players_dlc": 8,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43273,
-   "players": 6,
+   "players": 8,
    "max": 12,
    "names": [
     "Achim",
     "badweatha!",
+    "Mayorto",
     "egohops",
     "psigule",
     "*mogs u*",
-    "juanjo"
+    "juanjo",
+    "Ferality"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 22:46",
+ "updated": "2026-12-06 22:57",
  "history": [
   {
    "t": 1796383811,
@@ -1881,6 +1883,13 @@
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796565433,
+   "players": 8,
+   "rooms": 1,
+   "players_dlc": 8,
    "players_nodlc": 0
   }
  ]
