@@ -1,21 +1,34 @@
 {
- "players": 1,
- "players_dlc": 1,
- "players_nodlc": 0,
- "rooms": 1,
+ "players": 5,
+ "players_dlc": 4,
+ "players_nodlc": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 43273,
-   "players": 1,
+   "players": 4,
    "max": 12,
    "names": [
-    "*mogs u*"
+    "miqou",
+    "*mogs u*",
+    "Рома Джи",
+    "Neblue"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 43280,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Setsuna"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 19:08",
+ "updated": "2026-12-06 19:16",
  "history": [
   {
    "t": 1796383811,
@@ -1758,6 +1771,13 @@
    "rooms": 1,
    "players_dlc": 1,
    "players_nodlc": 0
+  },
+  {
+   "t": 1796552202,
+   "players": 5,
+   "rooms": 2,
+   "players_dlc": 4,
+   "players_nodlc": 1
   }
  ]
 }
