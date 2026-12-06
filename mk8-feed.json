@@ -1,24 +1,28 @@
 {
- "players": 4,
- "players_dlc": 4,
+ "players": 8,
+ "players_dlc": 8,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43273,
-   "players": 4,
+   "players": 8,
    "max": 12,
    "names": [
-    "miqou",
+    "tom",
     "*mogs u*",
     "Sick",
-    "★R33C3ツ★"
+    "0⑧⑨Ｕ",
+    "neverswitc",
+    "trxmhamout",
+    "PEDRONE",
+    "Neblue"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 19:57",
+ "updated": "2026-12-06 20:16",
  "history": [
   {
    "t": 1796383811,
@@ -1788,6 +1792,13 @@
    "players": 4,
    "rooms": 1,
    "players_dlc": 4,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796555802,
+   "players": 8,
+   "rooms": 1,
+   "players_dlc": 8,
    "players_nodlc": 0
   }
  ]
