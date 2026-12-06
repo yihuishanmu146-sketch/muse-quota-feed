@@ -1,7 +1,7 @@
 {
- "players": 10,
+ "players": 9,
  "players_dlc": 7,
- "players_nodlc": 3,
+ "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
   {
@@ -10,7 +10,7 @@
    "max": 12,
    "names": [
     "Douglas",
-    "Rojas",
+    "Estrellita",
     "RAMB0VA",
     "JOJO",
     "sylvester",
@@ -22,10 +22,9 @@
   },
   {
    "gid": 43101,
-   "players": 3,
+   "players": 2,
    "max": 12,
    "names": [
-    "Estrellita",
     "Poe",
     "mikan☆β！"
    ],
@@ -33,7 +32,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 13:28",
+ "updated": "2026-12-06 13:37",
  "history": [
   {
    "t": 1796383811,
@@ -1580,6 +1579,13 @@
    "rooms": 2,
    "players_dlc": 7,
    "players_nodlc": 3
+  },
+  {
+   "t": 1796531833,
+   "players": 9,
+   "rooms": 2,
+   "players_dlc": 7,
+   "players_nodlc": 2
   }
  ]
 }
