@@ -1,7 +1,7 @@
 {
- "players": 15,
+ "players": 16,
  "players_dlc": 7,
- "players_nodlc": 8,
+ "players_nodlc": 9,
  "rooms": 4,
  "rooms_detail": [
   {
@@ -9,11 +9,11 @@
    "players": 7,
    "max": 12,
    "names": [
-    "$ÍÁH",
-    "heatta",
-    "Adriana",
-    "Lonk",
+    "Mario",
+    "Iron Man",
     "Babavos",
+    "EMA",
+    "Eduardo",
     "Papulince",
     "PEDRONE"
    ],
@@ -22,24 +22,25 @@
   },
   {
    "gid": 43020,
-   "players": 2,
+   "players": 1,
    "max": 12,
    "names": [
-    "Lucca",
-    "Papa"
+    "Lucca"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   },
   {
    "gid": 43036,
-   "players": 5,
+   "players": 7,
    "max": 12,
    "names": [
     "Pip",
     "Bendr",
     "Samantha",
     "Frosty",
+    "EhMazing20",
+    "Poe",
     "camilo"
    ],
    "dlc": "No DLC",
@@ -56,7 +57,7 @@
    "region": "America"
   }
  ],
- "updated": "2026-12-06 09:26",
+ "updated": "2026-12-06 09:36",
  "history": [
   {
    "t": 1796383811,
@@ -1449,6 +1450,13 @@
    "rooms": 4,
    "players_dlc": 7,
    "players_nodlc": 8
+  },
+  {
+   "t": 1796517402,
+   "players": 16,
+   "rooms": 4,
+   "players_dlc": 7,
+   "players_nodlc": 9
   }
  ]
 }
