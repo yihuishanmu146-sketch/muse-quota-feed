@@ -1,32 +1,10 @@
 {
- "players": 3,
- "players_dlc": 1,
- "players_nodlc": 2,
- "rooms": 2,
- "rooms_detail": [
-  {
-   "gid": 43209,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Fiin",
-    "lzk7891"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 43211,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "cc"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-06 17:06",
+ "players": 0,
+ "players_dlc": 0,
+ "players_nodlc": 0,
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-06 17:17",
  "history": [
   {
    "t": 1796383811,
@@ -1699,6 +1677,13 @@
    "rooms": 2,
    "players_dlc": 1,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796545032,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
+   "players_nodlc": 0
   }
  ]
 }
