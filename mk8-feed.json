@@ -1,33 +1,26 @@
 {
- "players": 21,
- "players_dlc": 11,
+ "players": 23,
+ "players_dlc": 13,
  "players_nodlc": 10,
- "rooms": 6,
+ "rooms": 4,
  "rooms_detail": [
   {
    "gid": 42943,
-   "players": 7,
+   "players": 10,
    "max": 12,
    "names": [
+    "MAR8",
+    "Estrellita",
     "dece",
     "Seri 2009",
     "go",
     "　",
     "Erickgamer",
     "Alexander",
-    "Canelo90"
+    "Canelo90",
+    "MerryStuf"
    ],
    "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 43020,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Lucca"
-   ],
-   "dlc": "No DLC",
    "region": "Worldwide"
   },
   {
@@ -48,39 +41,30 @@
    "region": "Worldwide"
   },
   {
-   "gid": 43083,
-   "players": 2,
+   "gid": 43091,
+   "players": 3,
    "max": 12,
    "names": [
-    "MAR8",
-    "Drew"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 43084,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Kaydn"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 43085,
-   "players": 2,
-   "max": 12,
-   "names": [
+    "Cruno¹",
     "happy :3",
     "jeffery"
    ],
    "dlc": "DLC 1+2",
+   "region": "America"
+  },
+  {
+   "gid": 43092,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Drew",
+    "Kaydn"
+   ],
+   "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 11:48",
+ "updated": "2026-12-06 11:56",
  "history": [
   {
    "t": 1796383811,
@@ -1563,6 +1547,13 @@
    "players": 21,
    "rooms": 6,
    "players_dlc": 11,
+   "players_nodlc": 10
+  },
+  {
+   "t": 1796525802,
+   "players": 23,
+   "rooms": 4,
+   "players_dlc": 13,
    "players_nodlc": 10
   }
  ]
