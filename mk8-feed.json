@@ -39,9 +39,9 @@
    "players": 3,
    "max": 12,
    "names": [
-    "Samantha",
-    "Eli",
-    "JPN☆れんた"
+    "Erickgamer",
+    "JPN☆れんた",
+    "かかし"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
@@ -57,7 +57,7 @@
    "region": "America"
   }
  ],
- "updated": "2026-12-06 10:56",
+ "updated": "2026-12-06 11:06",
  "history": [
   {
    "t": 1796383811,
@@ -1509,6 +1509,13 @@
   },
   {
    "t": 1796522202,
+   "players": 16,
+   "rooms": 4,
+   "players_dlc": 12,
+   "players_nodlc": 4
+  },
+  {
+   "t": 1796522803,
    "players": 16,
    "rooms": 4,
    "players_dlc": 12,
