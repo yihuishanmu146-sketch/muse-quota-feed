@@ -1,32 +1,21 @@
 {
- "players": 3,
- "players_dlc": 3,
+ "players": 1,
+ "players_dlc": 1,
  "players_nodlc": 0,
- "rooms": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 43232,
-   "players": 2,
+   "gid": 43273,
+   "players": 1,
    "max": 12,
    "names": [
-    "doggfotwty",
     "*mogs u*"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 43270,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Ye"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "America"
   }
  ],
- "updated": "2026-12-06 18:56",
+ "updated": "2026-12-06 19:08",
  "history": [
   {
    "t": 1796383811,
@@ -1761,6 +1750,13 @@
    "players": 3,
    "rooms": 2,
    "players_dlc": 3,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796551724,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 1,
    "players_nodlc": 0
   }
  ]
