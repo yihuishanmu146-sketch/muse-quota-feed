@@ -1,19 +1,18 @@
 {
- "players": 9,
- "players_dlc": 9,
+ "players": 8,
+ "players_dlc": 8,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 42943,
-   "players": 9,
+   "players": 8,
    "max": 12,
    "names": [
     "Douglas",
     "Ardess",
     "wut",
     "RAMB0VA",
-    "Empanada",
     "Gear",
     "lil pun",
     "Flathharp",
@@ -23,7 +22,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 13:56",
+ "updated": "2026-12-06 14:07",
  "history": [
   {
    "t": 1796383811,
@@ -1590,6 +1589,13 @@
    "players": 9,
    "rooms": 1,
    "players_dlc": 9,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796533633,
+   "players": 8,
+   "rooms": 1,
+   "players_dlc": 8,
    "players_nodlc": 0
   }
  ]
