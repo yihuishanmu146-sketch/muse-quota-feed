@@ -1,25 +1,24 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 4,
+ "players_dlc": 4,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43273,
-   "players": 5,
+   "players": 4,
    "max": 12,
    "names": [
-    "Moonn",
     "miqou",
     "*mogs u*",
-    "Adriana",
+    "Sick",
     "★R33C3ツ★"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 19:46",
+ "updated": "2026-12-06 19:57",
  "history": [
   {
    "t": 1796383811,
@@ -1782,6 +1781,13 @@
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796554633,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 4,
    "players_nodlc": 0
   }
  ]
