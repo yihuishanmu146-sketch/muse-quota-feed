@@ -1,40 +1,25 @@
 {
- "players": 11,
- "players_dlc": 7,
- "players_nodlc": 4,
- "rooms": 2,
+ "players": 5,
+ "players_dlc": 5,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43273,
-   "players": 7,
-   "max": 12,
-   "names": [
-    "　",
-    "Fabio",
-    "*mogs u*",
-    "juanjo",
-    "0⑧⑨Ｕ",
-    "PEDRONE",
-    "へへ"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 43295,
-   "players": 4,
+   "players": 5,
    "max": 12,
    "names": [
     "doggfotwty",
-    "Joshua",
-    "rafael",
-    "チョコ"
+    "Fabio",
+    "*mogs u*",
+    "Adriana",
+    "chired"
    ],
-   "dlc": "No DLC",
+   "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 20:56",
+ "updated": "2026-12-06 21:31",
  "history": [
   {
    "t": 1796383811,
@@ -1833,6 +1818,13 @@
    "rooms": 2,
    "players_dlc": 7,
    "players_nodlc": 4
+  },
+  {
+   "t": 1796560273,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 5,
+   "players_nodlc": 0
   }
  ]
 }
