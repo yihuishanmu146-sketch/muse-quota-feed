@@ -1,17 +1,18 @@
 {
- "players": 14,
- "players_dlc": 7,
+ "players": 15,
+ "players_dlc": 8,
  "players_nodlc": 7,
  "rooms": 3,
  "rooms_detail": [
   {
    "gid": 42943,
-   "players": 7,
+   "players": 8,
    "max": 12,
    "names": [
+    "$ÍÁH",
     "heatta",
     "blaster",
-    "Bebesito",
+    "Battronic",
     "Adriana",
     "AJ4mmed",
     "Papulince",
@@ -37,16 +38,16 @@
    "max": 12,
    "names": [
     "とうほうすき",
-    "Sqdsd fan°",
     "ともきんぐ",
-    "elias",
+    "FelinoPro",
+    "chuy",
     "Maekuss"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 08:58",
+ "updated": "2026-12-06 09:08",
  "history": [
   {
    "t": 1796383811,
@@ -1417,6 +1418,13 @@
    "players": 14,
    "rooms": 3,
    "players_dlc": 7,
+   "players_nodlc": 7
+  },
+  {
+   "t": 1796515723,
+   "players": 15,
+   "rooms": 3,
+   "players_dlc": 8,
    "players_nodlc": 7
   }
  ]
