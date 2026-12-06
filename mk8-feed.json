@@ -1,10 +1,22 @@
 {
- "players": 0,
- "players_dlc": 0,
+ "players": 2,
+ "players_dlc": 2,
  "players_nodlc": 0,
- "rooms": 0,
- "rooms_detail": [],
- "updated": "2026-12-06 17:46",
+ "rooms": 1,
+ "rooms_detail": [
+  {
+   "gid": 43232,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Jhyyz",
+    "★R33C3ツ★"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  }
+ ],
+ "updated": "2026-12-06 18:07",
  "history": [
   {
    "t": 1796383811,
@@ -1704,6 +1716,13 @@
    "players": 0,
    "rooms": 0,
    "players_dlc": 0,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796548033,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 2,
    "players_nodlc": 0
   }
  ]
