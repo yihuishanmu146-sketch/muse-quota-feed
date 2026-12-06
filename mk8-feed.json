@@ -1,11 +1,23 @@
 {
- "players": 3,
- "players_dlc": 2,
+ "players": 4,
+ "players_dlc": 3,
  "players_nodlc": 1,
  "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 43149,
+   "gid": 43151,
+   "players": 3,
+   "max": 12,
+   "names": [
+    "ςhάηηøη",
+    "Futaki",
+    "★R33C3ツ★"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 43152,
    "players": 1,
    "max": 12,
    "names": [
@@ -13,20 +25,9 @@
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
-  },
-  {
-   "gid": 43151,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "ςhάηηøη",
-    "★R33C3ツ★"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 14:56",
+ "updated": "2026-12-06 15:06",
  "history": [
   {
    "t": 1796383811,
@@ -1628,6 +1629,13 @@
    "players": 3,
    "rooms": 2,
    "players_dlc": 2,
+   "players_nodlc": 1
+  },
+  {
+   "t": 1796537202,
+   "players": 4,
+   "rooms": 2,
+   "players_dlc": 3,
    "players_nodlc": 1
   }
  ]
