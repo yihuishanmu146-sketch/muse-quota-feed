@@ -1,24 +1,22 @@
 {
- "players": 15,
- "players_dlc": 13,
- "players_nodlc": 2,
- "rooms": 3,
+ "players": 16,
+ "players_dlc": 9,
+ "players_nodlc": 7,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 43273,
-   "players": 11,
+   "players": 9,
    "max": 12,
    "names": [
     "★Georgie★",
     "PelmeniMan",
-    "Ale",
     "badweatha!",
-    "Cuervo",
     "1x04",
     "Mario",
     "egohops",
     "psigule",
-    "Ferality",
+    "Koshix",
     "Angel"
    ],
    "dlc": "DLC 1+2",
@@ -26,28 +24,22 @@
   },
   {
    "gid": 43317,
-   "players": 2,
+   "players": 7,
    "max": 12,
    "names": [
+    "スーパーどしろうと",
     "AndeGER",
+    "Frosty",
+    "EhMazing20",
+    "biel",
+    "papa4231",
     ".,marilou★"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
-  },
-  {
-   "gid": 43320,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Beef Boss",
-    "neverswitc"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 23:37",
+ "updated": "2026-12-06 23:46",
  "history": [
   {
    "t": 1796383811,
@@ -1937,6 +1929,13 @@
    "rooms": 3,
    "players_dlc": 13,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796568403,
+   "players": 16,
+   "rooms": 2,
+   "players_dlc": 9,
+   "players_nodlc": 7
   }
  ]
 }
