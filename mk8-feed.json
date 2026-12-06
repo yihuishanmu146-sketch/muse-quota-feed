@@ -1,25 +1,27 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 7,
+ "players_dlc": 7,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43273,
-   "players": 5,
+   "players": 7,
    "max": 12,
    "names": [
+    "Achim",
     "Fabio",
-    "Jorge",
+    "Cadira",
     "*mogs u*",
     "Adriana",
+    "Tom",
     "Beni"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 21:47",
+ "updated": "2026-12-06 21:56",
  "history": [
   {
    "t": 1796383811,
@@ -1838,6 +1840,13 @@
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796561802,
+   "players": 7,
+   "rooms": 1,
+   "players_dlc": 7,
    "players_nodlc": 0
   }
  ]
