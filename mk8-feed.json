@@ -1,16 +1,15 @@
 {
- "players": 11,
- "players_dlc": 5,
- "players_nodlc": 6,
+ "players": 9,
+ "players_dlc": 4,
+ "players_nodlc": 5,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 42943,
-   "players": 5,
+   "players": 4,
    "max": 12,
    "names": [
     "go",
-    "Iron Man",
     "Iceman^2",
     "Canelo90",
     "MerryStuf"
@@ -20,21 +19,20 @@
   },
   {
    "gid": 43101,
-   "players": 6,
+   "players": 5,
    "max": 12,
    "names": [
     "«»",
     "★Fontana♪",
     "рзкфжагзт",
     "tristan",
-    "Victor J.",
-    "かかし"
+    "Victor J."
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-06 12:46",
+ "updated": "2026-12-06 12:58",
  "history": [
   {
    "t": 1796383811,
@@ -1553,6 +1551,13 @@
    "rooms": 2,
    "players_dlc": 5,
    "players_nodlc": 6
+  },
+  {
+   "t": 1796529524,
+   "players": 9,
+   "rooms": 2,
+   "players_dlc": 4,
+   "players_nodlc": 5
   }
  ]
 }
