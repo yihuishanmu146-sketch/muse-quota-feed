@@ -10,9 +10,9 @@
    "max": 12,
    "names": [
     "PelmeniMan",
-    "doggfotwty",
-    "Flin406",
+    "tom",
     "Adriana",
+    "doofus",
     "∬地獄型人間動物園∬",
     "Cooljazz"
    ],
@@ -20,7 +20,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 21:49",
+ "updated": "2026-12-07 21:59",
  "history": [
   {
    "t": 1796383811,
@@ -2277,6 +2277,13 @@
   },
   {
    "t": 1796647783,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796648384,
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
