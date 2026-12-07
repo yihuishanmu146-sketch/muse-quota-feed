@@ -1,16 +1,15 @@
 {
- "players": 6,
- "players_dlc": 6,
+ "players": 5,
+ "players_dlc": 5,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43766,
-   "players": 6,
+   "players": 5,
    "max": 12,
    "names": [
     "Moonn",
-    "Achim",
     "RAMB0VA",
     "Cadira",
     "tom",
@@ -20,7 +19,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-08 03:39",
+ "updated": "2026-12-08 03:49",
  "history": [
   {
    "t": 1796383811,
@@ -2518,6 +2517,13 @@
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796669385,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 5,
    "players_nodlc": 0
   }
  ]
