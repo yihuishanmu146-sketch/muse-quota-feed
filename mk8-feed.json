@@ -1,34 +1,44 @@
 {
- "players": 5,
+ "players": 6,
  "players_dlc": 4,
- "players_nodlc": 1,
- "rooms": 2,
+ "players_nodlc": 2,
+ "rooms": 3,
  "rooms_detail": [
-  {
-   "gid": 43571,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Pip"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
   {
    "gid": 43573,
    "players": 4,
    "max": 12,
    "names": [
-    "[RS]★Jumo★",
     "Yuko",
-    "Yelland",
-    "Dandyo007"
+    "Raven",
+    "Lonk",
+    "x_x"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 43575,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Bad Dog"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 43576,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Lucky85"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 13:49",
+ "updated": "2026-12-07 14:09",
  "history": [
   {
    "t": 1796383811,
@@ -2016,6 +2026,13 @@
    "rooms": 2,
    "players_dlc": 4,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796620185,
+   "players": 6,
+   "rooms": 3,
+   "players_dlc": 4,
+   "players_nodlc": 2
   }
  ]
 }
