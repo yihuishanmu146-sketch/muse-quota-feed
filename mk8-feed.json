@@ -1,10 +1,22 @@
 {
- "players": 0,
- "players_dlc": 0,
+ "players": 2,
+ "players_dlc": 2,
  "players_nodlc": 0,
- "rooms": 0,
- "rooms_detail": [],
- "updated": "2026-12-07 23:49",
+ "rooms": 1,
+ "rooms_detail": [
+  {
+   "gid": 43766,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Flin406",
+    "67"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  }
+ ],
+ "updated": "2026-12-07 23:59",
  "history": [
   {
    "t": 1796383811,
@@ -2348,6 +2360,13 @@
    "players": 0,
    "rooms": 0,
    "players_dlc": 0,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796655583,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 2,
    "players_nodlc": 0
   }
  ]
