@@ -1,10 +1,31 @@
 {
- "players": 0,
- "players_dlc": 0,
+ "players": 2,
+ "players_dlc": 2,
  "players_nodlc": 0,
- "rooms": 0,
- "rooms_detail": [],
- "updated": "2026-12-07 20:50",
+ "rooms": 2,
+ "rooms_detail": [
+  {
+   "gid": 43706,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "moppol"
+   ],
+   "dlc": "DLC 1",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 43707,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Flin406"
+   ],
+   "dlc": "DLC 1",
+   "region": "Worldwide"
+  }
+ ],
+ "updated": "2026-12-07 20:59",
  "history": [
   {
    "t": 1796383811,
@@ -2222,6 +2243,13 @@
    "players": 0,
    "rooms": 0,
    "players_dlc": 0,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796644783,
+   "players": 2,
+   "rooms": 2,
+   "players_dlc": 2,
    "players_nodlc": 0
   }
  ]
