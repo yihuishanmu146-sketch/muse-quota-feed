@@ -1,10 +1,32 @@
 {
- "players": 0,
- "players_dlc": 0,
- "players_nodlc": 0,
- "rooms": 0,
- "rooms_detail": [],
- "updated": "2026-12-07 23:00",
+ "players": 3,
+ "players_dlc": 2,
+ "players_nodlc": 1,
+ "rooms": 2,
+ "rooms_detail": [
+  {
+   "gid": 43751,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "lucaas",
+    "ああ"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 43752,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "∬地獄型人間動物園∬"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  }
+ ],
+ "updated": "2026-12-07 23:19",
  "history": [
   {
    "t": 1796383811,
@@ -2314,6 +2336,20 @@
    "rooms": 0,
    "players_dlc": 0,
    "players_nodlc": 0
+  },
+  {
+   "t": 1796652584,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 3,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796653185,
+   "players": 3,
+   "rooms": 2,
+   "players_dlc": 2,
+   "players_nodlc": 1
   }
  ]
 }
