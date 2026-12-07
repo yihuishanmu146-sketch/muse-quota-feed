@@ -1,6 +1,6 @@
 {
- "players": 3,
- "players_dlc": 2,
+ "players": 5,
+ "players_dlc": 4,
  "players_nodlc": 1,
  "rooms": 2,
  "rooms_detail": [
@@ -15,18 +15,20 @@
    "region": "Worldwide"
   },
   {
-   "gid": 43572,
-   "players": 2,
+   "gid": 43573,
+   "players": 4,
    "max": 12,
    "names": [
     "[RS]★Jumo★",
+    "Yuko",
+    "Yelland",
     "Dandyo007"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 13:41",
+ "updated": "2026-12-07 13:49",
  "history": [
   {
    "t": 1796383811,
@@ -2006,6 +2008,13 @@
    "players": 3,
    "rooms": 2,
    "players_dlc": 2,
+   "players_nodlc": 1
+  },
+  {
+   "t": 1796618984,
+   "players": 5,
+   "rooms": 2,
+   "players_dlc": 4,
    "players_nodlc": 1
   }
  ]
