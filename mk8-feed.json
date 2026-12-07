@@ -11,16 +11,16 @@
    "names": [
     "2.7KHofMK8",
     "Estrellita",
-    "Alpontius",
     "Greg",
-    "thragg",
+    "Sherlock S",
+    "fran",
     "ああ"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 11:02",
+ "updated": "2026-12-07 11:27",
  "history": [
   {
    "t": 1796383811,
@@ -1941,6 +1941,13 @@
   },
   {
    "t": 1796608953,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796610472,
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
