@@ -1,34 +1,10 @@
 {
- "players": 5,
- "players_dlc": 2,
- "players_nodlc": 3,
- "rooms": 2,
- "rooms_detail": [
-  {
-   "gid": 43592,
-   "players": 3,
-   "max": 12,
-   "names": [
-    "Bad Dog",
-    "Pip",
-    "イカ けんきゅうじょ"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 43608,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "★R33C3ツ★",
-    "Carlos"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-07 15:49",
+ "players": 0,
+ "players_dlc": 0,
+ "players_nodlc": 0,
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-07 15:59",
  "history": [
   {
    "t": 1796383811,
@@ -2086,6 +2062,13 @@
    "rooms": 2,
    "players_dlc": 2,
    "players_nodlc": 3
+  },
+  {
+   "t": 1796626784,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
+   "players_nodlc": 0
   }
  ]
 }
