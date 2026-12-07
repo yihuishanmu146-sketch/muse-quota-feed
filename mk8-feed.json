@@ -1,21 +1,31 @@
 {
- "players": 1,
+ "players": 2,
  "players_dlc": 1,
- "players_nodlc": 0,
- "rooms": 1,
+ "players_nodlc": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 43548,
+   "gid": 43550,
    "players": 1,
    "max": 12,
    "names": [
-    "Bob"
+    "Pip"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 43559,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "ChatGPT"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 12:49",
+ "updated": "2026-12-07 12:59",
  "history": [
   {
    "t": 1796383811,
@@ -1975,6 +1985,13 @@
    "rooms": 1,
    "players_dlc": 1,
    "players_nodlc": 0
+  },
+  {
+   "t": 1796615984,
+   "players": 2,
+   "rooms": 2,
+   "players_dlc": 1,
+   "players_nodlc": 1
   }
  ]
 }
