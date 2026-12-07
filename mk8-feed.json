@@ -1,39 +1,28 @@
 {
- "players": 10,
- "players_dlc": 10,
+ "players": 8,
+ "players_dlc": 8,
  "players_nodlc": 0,
- "rooms": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43766,
-   "players": 9,
+   "players": 8,
    "max": 12,
    "names": [
     "$ÍÁH",
+    "pastel",
     "TechShardU",
     "Lissy",
     "hangie",
-    "Shrek",
     "LL881",
-    "Kepatza",
     "Crist02",
     "João Vitor"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 43863,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "home"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "America"
   }
  ],
- "updated": "2026-12-08 08:38",
+ "updated": "2026-12-08 08:48",
  "history": [
   {
    "t": 1796383811,
@@ -2580,6 +2569,13 @@
    "players": 10,
    "rooms": 2,
    "players_dlc": 10,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796687298,
+   "players": 8,
+   "rooms": 1,
+   "players_dlc": 8,
    "players_nodlc": 0
   }
  ]
