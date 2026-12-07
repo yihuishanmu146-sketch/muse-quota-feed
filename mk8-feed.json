@@ -1,21 +1,10 @@
 {
- "players": 1,
+ "players": 0,
  "players_dlc": 0,
- "players_nodlc": 1,
- "rooms": 1,
- "rooms_detail": [
-  {
-   "gid": 43738,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "∬地獄型人間動物園∬"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-07 22:49",
+ "players_nodlc": 0,
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-07 23:00",
  "history": [
   {
    "t": 1796383811,
@@ -2318,6 +2307,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796652015,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
+   "players_nodlc": 0
   }
  ]
 }
