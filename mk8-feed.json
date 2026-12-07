@@ -1,16 +1,17 @@
 {
- "players": 6,
- "players_dlc": 6,
+ "players": 7,
+ "players_dlc": 7,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43720,
-   "players": 6,
+   "players": 7,
    "max": 12,
    "names": [
-    "PelmeniMan",
+    "Niall1985",
     "tom",
+    "mario",
     "Adriana",
     "doofus",
     "∬地獄型人間動物園∬",
@@ -20,7 +21,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 21:59",
+ "updated": "2026-12-07 22:09",
  "history": [
   {
    "t": 1796383811,
@@ -2287,6 +2288,13 @@
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796648984,
+   "players": 7,
+   "rooms": 1,
+   "players_dlc": 7,
    "players_nodlc": 0
   }
  ]
