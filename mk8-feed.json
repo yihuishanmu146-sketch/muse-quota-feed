@@ -1,24 +1,23 @@
 {
- "players": 4,
+ "players": 3,
  "players_dlc": 0,
- "players_nodlc": 4,
+ "players_nodlc": 3,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43592,
-   "players": 4,
+   "players": 3,
    "max": 12,
    "names": [
     "Bad Dog",
     "Pip",
-    "イカ けんきゅうじょ",
-    "YUTO"
+    "イカ けんきゅうじょ"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 15:29",
+ "updated": "2026-12-07 15:40",
  "history": [
   {
    "t": 1796383811,
@@ -2062,6 +2061,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 4
+  },
+  {
+   "t": 1796625616,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 3
   }
  ]
 }
