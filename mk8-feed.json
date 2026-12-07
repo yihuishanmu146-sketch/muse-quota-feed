@@ -5,18 +5,18 @@
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 43759,
+   "gid": 43761,
    "players": 2,
    "max": 12,
    "names": [
-    "ああ",
-    "heryckson"
+    "Javier.U",
+    "piñera"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 23:29",
+ "updated": "2026-12-07 23:39",
  "history": [
   {
    "t": 1796383811,
@@ -2343,6 +2343,13 @@
   },
   {
    "t": 1796653784,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 2,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796654384,
    "players": 2,
    "rooms": 1,
    "players_dlc": 2,
