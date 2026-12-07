@@ -1,24 +1,21 @@
 {
- "players": 4,
- "players_dlc": 4,
+ "players": 1,
+ "players_dlc": 1,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 43524,
-   "players": 4,
+   "gid": 43543,
+   "players": 1,
    "max": 12,
    "names": [
-    "$ÍÁH",
-    "Alpontius",
-    "Canelo90",
-    "Razor"
+    "Dylann"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 11:58",
+ "updated": "2026-12-07 12:08",
  "history": [
   {
    "t": 1796383811,
@@ -1956,6 +1953,13 @@
    "players": 4,
    "rooms": 1,
    "players_dlc": 4,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796612903,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 1,
    "players_nodlc": 0
   }
  ]
