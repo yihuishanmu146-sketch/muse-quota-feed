@@ -1,25 +1,21 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 1,
+ "players_dlc": 1,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 43543,
-   "players": 5,
+   "gid": 43548,
+   "players": 1,
    "max": 12,
    "names": [
-    "[RS]★Jumo★",
-    "ChatGPT",
-    "This",
-    "carestvill",
-    "Von"
+    "Bob"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 12:39",
+ "updated": "2026-12-07 12:49",
  "history": [
   {
    "t": 1796383811,
@@ -1971,6 +1967,13 @@
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796615385,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 1,
    "players_nodlc": 0
   }
  ]
