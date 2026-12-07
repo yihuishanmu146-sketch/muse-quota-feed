@@ -1,18 +1,21 @@
 {
- "players": 8,
- "players_dlc": 8,
+ "players": 11,
+ "players_dlc": 11,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43766,
-   "players": 8,
+   "players": 11,
    "max": 12,
    "names": [
     "Fabio",
     "RAMB0VA",
-    "Ryan Gosli",
+    "Olavo",
+    "julio",
     "Erickgamer",
+    "Xxmayki",
+    "carestvill",
     "Canelo90",
     "pwnr",
     "67",
@@ -22,7 +25,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-08 02:09",
+ "updated": "2026-12-08 02:20",
  "history": [
   {
    "t": 1796383811,
@@ -2457,6 +2460,13 @@
    "players": 8,
    "rooms": 1,
    "players_dlc": 8,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796664016,
+   "players": 11,
+   "rooms": 1,
+   "players_dlc": 11,
    "players_nodlc": 0
   }
  ]
