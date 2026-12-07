@@ -1,23 +1,35 @@
 {
- "players": 3,
- "players_dlc": 0,
- "players_nodlc": 3,
- "rooms": 1,
+ "players": 6,
+ "players_dlc": 2,
+ "players_nodlc": 4,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 43592,
-   "players": 3,
+   "players": 4,
    "max": 12,
    "names": [
     "Bad Dog",
     "Pip",
-    "イカ けんきゅうじょ"
+    "イカ けんきゅうじょ",
+    "YUTO"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 43605,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Gavin",
+    "mii"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 15:10",
+ "updated": "2026-12-07 15:19",
  "history": [
   {
    "t": 1796383811,
@@ -2047,6 +2059,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 3
+  },
+  {
+   "t": 1796624384,
+   "players": 6,
+   "rooms": 2,
+   "players_dlc": 2,
+   "players_nodlc": 4
   }
  ]
 }
