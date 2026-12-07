@@ -1,8 +1,8 @@
 {
- "players": 5,
- "players_dlc": 1,
+ "players": 4,
+ "players_dlc": 0,
  "players_nodlc": 4,
- "rooms": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43592,
@@ -16,19 +16,9 @@
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
-  },
-  {
-   "gid": 43594,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Lucky85"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 14:39",
+ "updated": "2026-12-07 14:49",
  "history": [
   {
    "t": 1796383811,
@@ -2036,6 +2026,13 @@
    "players": 5,
    "rooms": 2,
    "players_dlc": 1,
+   "players_nodlc": 4
+  },
+  {
+   "t": 1796622584,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 0,
    "players_nodlc": 4
   }
  ]
