@@ -1,11 +1,11 @@
 {
- "players": 2,
- "players_dlc": 1,
+ "players": 5,
+ "players_dlc": 4,
  "players_nodlc": 1,
  "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 43550,
+   "gid": 43567,
    "players": 1,
    "max": 12,
    "names": [
@@ -15,17 +15,20 @@
    "region": "Worldwide"
   },
   {
-   "gid": 43559,
-   "players": 1,
+   "gid": 43568,
+   "players": 4,
    "max": 12,
    "names": [
-    "ChatGPT"
+    "[RS]★Jumo★",
+    "Dandyo007",
+    "ninja",
+    "pwnr"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-07 12:59",
+ "updated": "2026-12-07 13:30",
  "history": [
   {
    "t": 1796383811,
@@ -1991,6 +1994,13 @@
    "players": 2,
    "rooms": 2,
    "players_dlc": 1,
+   "players_nodlc": 1
+  },
+  {
+   "t": 1796617814,
+   "players": 5,
+   "rooms": 2,
+   "players_dlc": 4,
    "players_nodlc": 1
   }
  ]
