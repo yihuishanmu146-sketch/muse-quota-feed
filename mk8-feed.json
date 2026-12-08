@@ -1,33 +1,45 @@
 {
- "players": 4,
- "players_dlc": 2,
+ "players": 7,
+ "players_dlc": 5,
  "players_nodlc": 2,
- "rooms": 2,
+ "rooms": 3,
  "rooms_detail": [
   {
    "gid": 44144,
-   "players": 2,
+   "players": 5,
    "max": 12,
    "names": [
     "vƒ◆mee-",
-    "RAMB0VA"
+    "PM",
+    "RAMB0VA",
+    "Maddie",
+    "Tuka"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 44194,
-   "players": 2,
+   "gid": 44198,
+   "players": 1,
    "max": 12,
    "names": [
-    "Pablo",
-    "Connor"
+    "ＶＮＩＫＳ"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 44201,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Fiin"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 03:36",
+ "updated": "2026-12-09 03:46",
  "history": [
   {
    "t": 1796383811,
@@ -3008,6 +3020,13 @@
    "players": 4,
    "rooms": 2,
    "players_dlc": 2,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1796755615,
+   "players": 7,
+   "rooms": 3,
+   "players_dlc": 5,
    "players_nodlc": 2
   }
  ]
