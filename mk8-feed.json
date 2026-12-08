@@ -1,10 +1,34 @@
 {
- "players": 0,
- "players_dlc": 0,
- "players_nodlc": 0,
- "rooms": 0,
- "rooms_detail": [],
- "updated": "2026-12-08 20:58",
+ "players": 5,
+ "players_dlc": 3,
+ "players_nodlc": 2,
+ "rooms": 2,
+ "rooms_detail": [
+  {
+   "gid": 44078,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "bill",
+    "levelx"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 44080,
+   "players": 3,
+   "max": 12,
+   "names": [
+    "JO",
+    "Cooljazz",
+    "gangu"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  }
+ ],
+ "updated": "2026-12-08 21:08",
  "history": [
   {
    "t": 1796383811,
@@ -2839,6 +2863,13 @@
    "rooms": 0,
    "players_dlc": 0,
    "players_nodlc": 0
+  },
+  {
+   "t": 1796731723,
+   "players": 5,
+   "rooms": 2,
+   "players_dlc": 3,
+   "players_nodlc": 2
   }
  ]
 }
