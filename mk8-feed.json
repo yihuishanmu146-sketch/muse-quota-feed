@@ -1,12 +1,12 @@
 {
- "players": 8,
- "players_dlc": 8,
+ "players": 13,
+ "players_dlc": 13,
  "players_nodlc": 0,
- "rooms": 1,
+ "rooms": 3,
  "rooms_detail": [
   {
    "gid": 44144,
-   "players": 8,
+   "players": 11,
    "max": 12,
    "names": [
     "★Georgie★",
@@ -14,15 +14,38 @@
     "Juanchi",
     "PM",
     "RAMB0VA",
+    "Adriana",
     "alex_rf",
+    "Nyxora",
     "Cooljazz",
-    "Papulince"
+    "Papulince",
+    "camargojf"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 44159,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "gangu"
+   ],
+   "dlc": "DLC 2",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 44160,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "ren"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 01:46",
+ "updated": "2026-12-09 01:56",
  "history": [
   {
    "t": 1796383811,
@@ -2940,6 +2963,13 @@
    "players": 8,
    "rooms": 1,
    "players_dlc": 8,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796748982,
+   "players": 13,
+   "rooms": 3,
+   "players_dlc": 13,
    "players_nodlc": 0
   }
  ]
