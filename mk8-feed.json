@@ -1,8 +1,8 @@
 {
- "players": 5,
- "players_dlc": 2,
+ "players": 3,
+ "players_dlc": 0,
  "players_nodlc": 3,
- "rooms": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 43873,
@@ -10,25 +10,14 @@
    "max": 12,
    "names": [
     "Bad Dog",
-    "ＶＮＩＫＳ",
-    "Poe"
+    "Poe",
+    "papa4231"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
-  },
-  {
-   "gid": 43877,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Noah",
-    "LL881"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-08 09:21",
+ "updated": "2026-12-08 09:31",
  "history": [
   {
    "t": 1796383811,
@@ -2603,6 +2592,13 @@
    "players": 5,
    "rooms": 2,
    "players_dlc": 2,
+   "players_nodlc": 3
+  },
+  {
+   "t": 1796689894,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 0,
    "players_nodlc": 3
   }
  ]
