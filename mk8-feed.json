@@ -1,23 +1,10 @@
 {
- "players": 3,
+ "players": 0,
  "players_dlc": 0,
- "players_nodlc": 3,
- "rooms": 1,
- "rooms_detail": [
-  {
-   "gid": 44009,
-   "players": 3,
-   "max": 12,
-   "names": [
-    "Setsuna",
-    "あ",
-    "levelx"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-08 16:45",
+ "players_nodlc": 0,
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-08 16:56",
  "history": [
   {
    "t": 1796383811,
@@ -2754,6 +2741,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 3
+  },
+  {
+   "t": 1796716561,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
+   "players_nodlc": 0
   }
  ]
 }
