@@ -1,26 +1,28 @@
 {
- "players": 6,
- "players_dlc": 6,
+ "players": 8,
+ "players_dlc": 8,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 44144,
-   "players": 6,
+   "players": 8,
    "max": 12,
    "names": [
+    "★Georgie★",
+    "Avoral",
     "Juanchi",
     "PM",
+    "RAMB0VA",
     "alex_rf",
     "Cooljazz",
-    "Papulince",
-    "Razor"
+    "Papulince"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 01:40",
+ "updated": "2026-12-09 01:46",
  "history": [
   {
    "t": 1796383811,
@@ -2931,6 +2933,13 @@
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796748413,
+   "players": 8,
+   "rooms": 1,
+   "players_dlc": 8,
    "players_nodlc": 0
   }
  ]
