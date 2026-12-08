@@ -1,6 +1,6 @@
 {
- "players": 5,
- "players_dlc": 3,
+ "players": 3,
+ "players_dlc": 1,
  "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
@@ -9,26 +9,24 @@
    "players": 2,
    "max": 12,
    "names": [
-    "bill",
-    "levelx"
+    "YUTO",
+    "bill"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   },
   {
-   "gid": 44080,
-   "players": 3,
+   "gid": 44081,
+   "players": 1,
    "max": 12,
    "names": [
-    "JO",
-    "Cooljazz",
-    "gangu"
+    "Cooljazz"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-08 21:08",
+ "updated": "2026-12-08 21:18",
  "history": [
   {
    "t": 1796383811,
@@ -2869,6 +2867,13 @@
    "players": 5,
    "rooms": 2,
    "players_dlc": 3,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1796732294,
+   "players": 3,
+   "rooms": 2,
+   "players_dlc": 1,
    "players_nodlc": 2
   }
  ]
