@@ -1,35 +1,28 @@
 {
- "players": 6,
- "players_dlc": 5,
- "players_nodlc": 1,
- "rooms": 2,
+ "players": 8,
+ "players_dlc": 8,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 44144,
-   "players": 5,
+   "players": 8,
    "max": 12,
    "names": [
-    "vƒ◆mee-",
+    "Rojito",
+    "badweatha!",
+    "1x04",
+    "Bendr",
     "PM",
-    "RAMB0VA",
-    "BeTheLight",
-    "psigule"
+    "tinez",
+    "0⑧⑨Ｕ",
+    "henrique"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 44206,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "ＶＮＩＫＳ"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 04:06",
+ "updated": "2026-12-09 04:39",
  "history": [
   {
    "t": 1796383811,
@@ -3025,6 +3018,13 @@
    "rooms": 2,
    "players_dlc": 5,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796758792,
+   "players": 8,
+   "rooms": 1,
+   "players_dlc": 8,
+   "players_nodlc": 0
   }
  ]
 }
