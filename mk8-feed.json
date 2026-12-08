@@ -1,32 +1,23 @@
 {
  "players": 3,
- "players_dlc": 1,
- "players_nodlc": 2,
- "rooms": 2,
+ "players_dlc": 0,
+ "players_nodlc": 3,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 44009,
-   "players": 2,
+   "players": 3,
    "max": 12,
    "names": [
+    "Setsuna",
     "あ",
     "levelx"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
-  },
-  {
-   "gid": 44012,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "azorin11"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-08 16:35",
+ "updated": "2026-12-08 16:45",
  "history": [
   {
    "t": 1796383811,
@@ -2756,6 +2747,13 @@
    "rooms": 2,
    "players_dlc": 1,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796715931,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 3
   }
  ]
 }
