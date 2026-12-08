@@ -10,13 +10,13 @@
    "max": 12,
    "names": [
     "Alpontius",
-    "Razor"
+    "Jesell"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-08 10:12",
+ "updated": "2026-12-08 10:30",
  "history": [
   {
    "t": 1796383811,
@@ -2616,6 +2616,13 @@
   },
   {
    "t": 1796692322,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 2,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796693422,
    "players": 2,
    "rooms": 1,
    "players_dlc": 2,
