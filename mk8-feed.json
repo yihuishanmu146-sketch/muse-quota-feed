@@ -1,28 +1,22 @@
 {
- "players": 8,
- "players_dlc": 8,
+ "players": 2,
+ "players_dlc": 2,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 44144,
-   "players": 8,
+   "gid": 44245,
+   "players": 2,
    "max": 12,
    "names": [
-    "Rojito",
-    "badweatha!",
-    "1x04",
-    "Bendr",
-    "PM",
-    "tinez",
-    "0⑧⑨Ｕ",
-    "henrique"
+    "Estrellita",
+    "Teverde"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 04:39",
+ "updated": "2026-12-09 06:39",
  "history": [
   {
    "t": 1796383811,
@@ -3024,6 +3018,13 @@
    "players": 8,
    "rooms": 1,
    "players_dlc": 8,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796765992,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 2,
    "players_nodlc": 0
   }
  ]
