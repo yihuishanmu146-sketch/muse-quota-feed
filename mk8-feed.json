@@ -1,21 +1,22 @@
 {
- "players": 1,
- "players_dlc": 0,
- "players_nodlc": 1,
+ "players": 2,
+ "players_dlc": 2,
+ "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 44027,
-   "players": 1,
+   "gid": 44029,
+   "players": 2,
    "max": 12,
    "names": [
-    "YUTO"
+    "Mario",
+    "Adriana"
    ],
-   "dlc": "No DLC",
+   "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-08 18:04",
+ "updated": "2026-12-08 18:40",
  "history": [
   {
    "t": 1796383811,
@@ -2794,6 +2795,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796722822,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 2,
+   "players_nodlc": 0
   }
  ]
 }
