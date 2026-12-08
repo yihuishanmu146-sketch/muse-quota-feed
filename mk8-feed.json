@@ -1,31 +1,10 @@
 {
- "players": 2,
- "players_dlc": 1,
- "players_nodlc": 1,
- "rooms": 2,
- "rooms_detail": [
-  {
-   "gid": 43996,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "あ"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 44002,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "TomoTakino"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-08 16:05",
+ "players": 0,
+ "players_dlc": 0,
+ "players_nodlc": 0,
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-08 16:15",
  "history": [
   {
    "t": 1796383811,
@@ -2734,6 +2713,13 @@
    "rooms": 2,
    "players_dlc": 1,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796714124,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
+   "players_nodlc": 0
   }
  ]
 }
