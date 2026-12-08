@@ -1,37 +1,28 @@
 {
  "players": 8,
- "players_dlc": 7,
- "players_nodlc": 1,
- "rooms": 2,
+ "players_dlc": 8,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 44081,
-   "players": 7,
+   "players": 8,
    "max": 12,
    "names": [
     "Dr.Wily",
     "doggfotwty",
     "□",
     "Flin406",
+    "john2",
     "Cooljazz",
     "67",
     "TomoTakino"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 44093,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "levelx"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-08 22:01",
+ "updated": "2026-12-08 22:11",
  "history": [
   {
    "t": 1796383811,
@@ -2901,6 +2892,13 @@
    "rooms": 2,
    "players_dlc": 7,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796735472,
+   "players": 8,
+   "rooms": 1,
+   "players_dlc": 8,
+   "players_nodlc": 0
   }
  ]
 }
