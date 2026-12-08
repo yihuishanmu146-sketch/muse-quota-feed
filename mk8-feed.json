@@ -1,6 +1,6 @@
 {
- "players": 6,
- "players_dlc": 4,
+ "players": 7,
+ "players_dlc": 5,
  "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
@@ -17,19 +17,20 @@
   },
   {
    "gid": 43981,
-   "players": 4,
+   "players": 5,
    "max": 12,
    "names": [
-    "Vit_Kraka",
-    "★",
+    "Gavin",
     "leasiM",
-    "León"
+    "León",
+    "EMA",
+    "Juanka69i"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-08 14:39",
+ "updated": "2026-12-08 14:57",
  "history": [
   {
    "t": 1796383811,
@@ -2716,6 +2717,13 @@
    "players": 6,
    "rooms": 2,
    "players_dlc": 4,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1796709426,
+   "players": 7,
+   "rooms": 2,
+   "players_dlc": 5,
    "players_nodlc": 2
   }
  ]
