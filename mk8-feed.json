@@ -1,8 +1,8 @@
 {
- "players": 7,
+ "players": 6,
  "players_dlc": 5,
- "players_nodlc": 2,
- "rooms": 3,
+ "players_nodlc": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 44144,
@@ -12,14 +12,14 @@
     "vƒ◆mee-",
     "PM",
     "RAMB0VA",
-    "Maddie",
-    "Tuka"
+    "BeTheLight",
+    "psigule"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 44198,
+   "gid": 44206,
    "players": 1,
    "max": 12,
    "names": [
@@ -27,19 +27,9 @@
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
-  },
-  {
-   "gid": 44201,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Fiin"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 03:46",
+ "updated": "2026-12-09 04:06",
  "history": [
   {
    "t": 1796383811,
@@ -3028,6 +3018,13 @@
    "rooms": 3,
    "players_dlc": 5,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796756783,
+   "players": 6,
+   "rooms": 2,
+   "players_dlc": 5,
+   "players_nodlc": 1
   }
  ]
 }
