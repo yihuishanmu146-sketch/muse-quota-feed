@@ -1,21 +1,34 @@
 {
- "players": 1,
- "players_dlc": 1,
- "players_nodlc": 0,
- "rooms": 1,
+ "players": 5,
+ "players_dlc": 4,
+ "players_nodlc": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 44507,
-   "players": 1,
+   "gid": 44541,
+   "players": 4,
    "max": 12,
    "names": [
-    "HarryMania"
+    "BeTheLight",
+    "felo",
+    "DamecioJon",
+    "ismaa"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 44555,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "dani"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 22:39",
+ "updated": "2026-12-10 00:39",
  "history": [
   {
    "t": 1796383811,
@@ -3368,6 +3381,13 @@
    "rooms": 1,
    "players_dlc": 1,
    "players_nodlc": 0
+  },
+  {
+   "t": 1796830794,
+   "players": 5,
+   "rooms": 2,
+   "players_dlc": 4,
+   "players_nodlc": 1
   }
  ]
 }
