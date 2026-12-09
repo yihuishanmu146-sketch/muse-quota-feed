@@ -4,7 +4,7 @@
  "players_nodlc": 0,
  "rooms": 0,
  "rooms_detail": [],
- "updated": "2026-12-09 18:41",
+ "updated": "2026-12-09 18:49",
  "history": [
   {
    "t": 1796383811,
@@ -3283,6 +3283,13 @@
   },
   {
    "t": 1796809313,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796809785,
    "players": 0,
    "rooms": 0,
    "players_dlc": 0,
