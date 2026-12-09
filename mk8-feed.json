@@ -11,7 +11,7 @@
    "names": [
     "Fiin",
     "Yuko",
-    "Bendr",
+    "BeTheLight",
     "Alpontius",
     "Canelo90"
    ],
@@ -19,7 +19,7 @@
    "region": "Worldwide"
   },
   {
-   "gid": 44288,
+   "gid": 44289,
    "players": 1,
    "max": 12,
    "names": [
@@ -29,7 +29,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 09:19",
+ "updated": "2026-12-09 09:29",
  "history": [
   {
    "t": 1796383811,
@@ -3105,6 +3105,13 @@
   },
   {
    "t": 1796775585,
+   "players": 6,
+   "rooms": 2,
+   "players_dlc": 5,
+   "players_nodlc": 1
+  },
+  {
+   "t": 1796776185,
    "players": 6,
    "rooms": 2,
    "players_dlc": 5,
