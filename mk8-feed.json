@@ -1,34 +1,39 @@
 {
- "players": 5,
- "players_dlc": 4,
- "players_nodlc": 1,
+ "players": 10,
+ "players_dlc": 7,
+ "players_nodlc": 3,
  "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 44541,
-   "players": 4,
+   "gid": 44579,
+   "players": 7,
    "max": 12,
    "names": [
-    "BeTheLight",
-    "felo",
-    "DamecioJon",
-    "ismaa"
+    "Oskar",
+    "Stponme©®™",
+    "Alpontius",
+    "Alucard",
+    "Felipe",
+    "0⑧⑨Ｕ",
+    "Nyxora"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 44555,
-   "players": 1,
+   "gid": 44580,
+   "players": 3,
    "max": 12,
    "names": [
-    "dani"
+    "Bad Dog",
+    "DamecioJon",
+    "louis"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-10 00:39",
+ "updated": "2026-12-10 02:39",
  "history": [
   {
    "t": 1796383811,
@@ -3388,6 +3393,13 @@
    "rooms": 2,
    "players_dlc": 4,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796837994,
+   "players": 10,
+   "rooms": 2,
+   "players_dlc": 7,
+   "players_nodlc": 3
   }
  ]
 }
