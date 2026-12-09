@@ -1,24 +1,26 @@
 {
- "players": 4,
- "players_dlc": 4,
+ "players": 6,
+ "players_dlc": 6,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 44324,
-   "players": 4,
+   "players": 6,
    "max": 12,
    "names": [
+    "Insano",
     "Erick",
     "Bazzterous",
     "Benson",
-    "Happeuelo"
+    "Happeuelo",
+    "Razor"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 12:38",
+ "updated": "2026-12-09 12:46",
  "history": [
   {
    "t": 1796383811,
@@ -3153,6 +3155,13 @@
    "players": 4,
    "rooms": 1,
    "players_dlc": 4,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796788017,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
    "players_nodlc": 0
   }
  ]
