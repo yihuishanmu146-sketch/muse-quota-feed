@@ -1,7 +1,7 @@
 {
- "players": 7,
+ "players": 8,
  "players_dlc": 6,
- "players_nodlc": 1,
+ "players_nodlc": 2,
  "rooms": 3,
  "rooms_detail": [
   {
@@ -19,16 +19,6 @@
    "region": "Worldwide"
   },
   {
-   "gid": 44281,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Bad Dog"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
    "gid": 44282,
    "players": 1,
    "max": 12,
@@ -37,9 +27,20 @@
    ],
    "dlc": "DLC 2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 44283,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Bad Dog",
+    "Joe"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 09:01",
+ "updated": "2026-12-09 09:09",
  "history": [
   {
    "t": 1796383811,
@@ -3105,6 +3106,13 @@
    "rooms": 3,
    "players_dlc": 6,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796774988,
+   "players": 8,
+   "rooms": 3,
+   "players_dlc": 6,
+   "players_nodlc": 2
   }
  ]
 }
