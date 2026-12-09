@@ -1,33 +1,35 @@
 {
- "players": 4,
- "players_dlc": 3,
- "players_nodlc": 1,
+ "players": 6,
+ "players_dlc": 4,
+ "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 44340,
-   "players": 3,
+   "players": 4,
    "max": 12,
    "names": [
     "★ GΘмΙтØ ★",
     "Brian",
-    "Flathharp"
+    "Flathharp",
+    "Ironleyend"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
    "gid": 44341,
-   "players": 1,
+   "players": 2,
    "max": 12,
    "names": [
-    "Pip"
+    "Pip",
+    "Solltice"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 13:26",
+ "updated": "2026-12-09 13:36",
  "history": [
   {
    "t": 1796383811,
@@ -3191,6 +3193,13 @@
    "rooms": 2,
    "players_dlc": 3,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796791017,
+   "players": 6,
+   "rooms": 2,
+   "players_dlc": 4,
+   "players_nodlc": 2
   }
  ]
 }
