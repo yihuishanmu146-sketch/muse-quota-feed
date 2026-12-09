@@ -1,20 +1,9 @@
 {
- "players": 5,
+ "players": 4,
  "players_dlc": 3,
- "players_nodlc": 2,
+ "players_nodlc": 1,
  "rooms": 2,
  "rooms_detail": [
-  {
-   "gid": 44327,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Pip",
-    "あrまんど"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
   {
    "gid": 44340,
    "players": 3,
@@ -22,13 +11,23 @@
    "names": [
     "★ GΘмΙтØ ★",
     "Brian",
-    "Akira"
+    "Flathharp"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 44341,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Pip"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 13:16",
+ "updated": "2026-12-09 13:26",
  "history": [
   {
    "t": 1796383811,
@@ -3185,6 +3184,13 @@
    "rooms": 2,
    "players_dlc": 3,
    "players_nodlc": 2
+  },
+  {
+   "t": 1796790417,
+   "players": 4,
+   "rooms": 2,
+   "players_dlc": 3,
+   "players_nodlc": 1
   }
  ]
 }
