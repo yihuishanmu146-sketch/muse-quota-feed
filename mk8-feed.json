@@ -1,37 +1,38 @@
 {
- "players": 8,
- "players_dlc": 4,
- "players_nodlc": 4,
+ "players": 9,
+ "players_dlc": 7,
+ "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 44263,
-   "players": 4,
+   "players": 7,
    "max": 12,
    "names": [
     "$ÍÁH",
+    "wut",
     "Cloud",
     "carestvill",
-    "Canelo90"
+    "★R33C3ツ★",
+    "Canelo90",
+    "Papulince"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
    "gid": 44308,
-   "players": 4,
+   "players": 2,
    "max": 12,
    "names": [
-    "Bad Dog",
-    "RandyMarsh",
-    "Jacob R",
-    "Avuoluthy"
+    "Poe",
+    "Jacob R"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 10:39",
+ "updated": "2026-12-09 11:03",
  "history": [
   {
    "t": 1796383811,
@@ -3139,6 +3140,13 @@
    "rooms": 2,
    "players_dlc": 4,
    "players_nodlc": 4
+  },
+  {
+   "t": 1796781793,
+   "players": 9,
+   "rooms": 2,
+   "players_dlc": 7,
+   "players_nodlc": 2
   }
  ]
 }
