@@ -1,24 +1,21 @@
 {
- "players": 4,
- "players_dlc": 4,
+ "players": 1,
+ "players_dlc": 1,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 44487,
-   "players": 4,
+   "gid": 44507,
+   "players": 1,
    "max": 12,
    "names": [
-    "□",
-    "x_x",
-    "Isaac",
-    "SonkeyS"
+    "HarryMania"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 21:50",
+ "updated": "2026-12-09 22:39",
  "history": [
   {
    "t": 1796383811,
@@ -3363,6 +3360,13 @@
    "players": 4,
    "rooms": 1,
    "players_dlc": 4,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796823592,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 1,
    "players_nodlc": 0
   }
  ]
