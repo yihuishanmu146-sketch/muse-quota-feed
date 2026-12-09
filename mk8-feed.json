@@ -1,22 +1,24 @@
 {
- "players": 2,
- "players_dlc": 2,
+ "players": 4,
+ "players_dlc": 4,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 44487,
-   "players": 2,
+   "players": 4,
    "max": 12,
    "names": [
     "□",
+    "x_x",
+    "Isaac",
     "SonkeyS"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-09 21:36",
+ "updated": "2026-12-09 21:50",
  "history": [
   {
    "t": 1796383811,
@@ -3354,6 +3356,13 @@
    "players": 2,
    "rooms": 1,
    "players_dlc": 2,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796820632,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 4,
    "players_nodlc": 0
   }
  ]
