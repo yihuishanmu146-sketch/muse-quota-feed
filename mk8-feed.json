@@ -1,18 +1,20 @@
 {
- "players": 8,
+ "players": 10,
  "players_dlc": 4,
- "players_nodlc": 4,
+ "players_nodlc": 6,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 44704,
-   "players": 4,
+   "players": 6,
    "max": 12,
    "names": [
-    "Pip",
-    "Luis",
-    "YUTO",
-    "Solltice"
+    "«»",
+    "★Fontana♪",
+    "рзкфжагзт",
+    "Victor J.",
+    "Smltzer",
+    "YUTO"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
@@ -22,16 +24,16 @@
    "players": 4,
    "max": 12,
    "names": [
-    "Nero",
-    "._.",
-    "David",
-    "Flathharp"
+    "LokUpHaarp",
+    "pez1991",
+    "aierwen",
+    "ああ"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-10 13:41",
+ "updated": "2026-12-10 14:19",
  "history": [
   {
    "t": 1796383811,
@@ -3517,6 +3519,13 @@
    "rooms": 2,
    "players_dlc": 4,
    "players_nodlc": 4
+  },
+  {
+   "t": 1796879965,
+   "players": 10,
+   "rooms": 2,
+   "players_dlc": 4,
+   "players_nodlc": 6
   }
  ]
 }
