@@ -14,14 +14,14 @@
     "Adriana",
     "@089U☃",
     "x_x",
-    "Kyri",
+    "Gabe",
     "Dre"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-11 03:06",
+ "updated": "2026-12-11 03:16",
  "history": [
   {
    "t": 1796383811,
@@ -3755,6 +3755,13 @@
   },
   {
    "t": 1796925984,
+   "players": 7,
+   "rooms": 1,
+   "players_dlc": 7,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796926584,
    "players": 7,
    "rooms": 1,
    "players_dlc": 7,
