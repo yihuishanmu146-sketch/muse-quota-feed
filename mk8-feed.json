@@ -1,21 +1,10 @@
 {
- "players": 1,
- "players_dlc": 1,
+ "players": 0,
+ "players_dlc": 0,
  "players_nodlc": 0,
- "rooms": 1,
- "rooms_detail": [
-  {
-   "gid": 44768,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Cristyan"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-10 17:39",
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-10 17:50",
  "history": [
   {
    "t": 1796383811,
@@ -3577,6 +3566,13 @@
    "players": 1,
    "rooms": 1,
    "players_dlc": 1,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796892636,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
    "players_nodlc": 0
   }
  ]
