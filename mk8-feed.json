@@ -1,22 +1,24 @@
 {
- "players": 2,
- "players_dlc": 2,
+ "players": 4,
+ "players_dlc": 4,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 44888,
-   "players": 2,
+   "players": 4,
    "max": 12,
    "names": [
     "Vanessa",
-    "Yali"
+    "Olavo",
+    "Yali",
+    "Aero"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-11 01:58",
+ "updated": "2026-12-11 02:06",
  "history": [
   {
    "t": 1796383811,
@@ -3711,6 +3713,13 @@
    "players": 2,
    "rooms": 1,
    "players_dlc": 2,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796922415,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 4,
    "players_nodlc": 0
   }
  ]
