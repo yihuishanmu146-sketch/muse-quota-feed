@@ -1,24 +1,28 @@
 {
- "players": 4,
- "players_dlc": 4,
+ "players": 8,
+ "players_dlc": 8,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 44888,
-   "players": 4,
+   "players": 8,
    "max": 12,
    "names": [
     "Vanessa",
+    "Radlenek",
+    "Bendr",
     "egohops",
     "Adriana",
-    "@089U☃"
+    "@089U☃",
+    "trxmhamout",
+    "Dre"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-11 02:46",
+ "updated": "2026-12-11 02:56",
  "history": [
   {
    "t": 1796383811,
@@ -3741,6 +3745,13 @@
    "players": 4,
    "rooms": 1,
    "players_dlc": 4,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796925384,
+   "players": 8,
+   "rooms": 1,
+   "players_dlc": 8,
    "players_nodlc": 0
   }
  ]
