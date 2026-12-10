@@ -1,21 +1,20 @@
 {
- "players": 9,
- "players_dlc": 7,
+ "players": 8,
+ "players_dlc": 6,
  "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 44672,
-   "players": 7,
+   "players": 6,
    "max": 12,
    "names": [
+    "[RS]KirbyC",
+    "Estrellita",
+    "ん",
     "[RS] Emi:D",
-    "martin0412",
-    "Bendr",
-    "Jesell",
     "Cloud",
-    "fran",
-    "Bosk12"
+    "fran"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -32,7 +31,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-10 10:24",
+ "updated": "2026-12-10 10:45",
  "history": [
   {
    "t": 1796383811,
@@ -3447,6 +3446,13 @@
    "players": 9,
    "rooms": 2,
    "players_dlc": 7,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1796867119,
+   "players": 8,
+   "rooms": 2,
+   "players_dlc": 6,
    "players_nodlc": 2
   }
  ]
