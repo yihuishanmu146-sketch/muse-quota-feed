@@ -1,15 +1,17 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 7,
+ "players_dlc": 7,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 44888,
-   "players": 5,
+   "players": 7,
    "max": 12,
    "names": [
     "Marcus san",
+    "Tilian",
+    "MCD78",
     "Adriana",
     "@089U☃",
     "x_x",
@@ -19,7 +21,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-11 03:38",
+ "updated": "2026-12-11 03:48",
  "history": [
   {
    "t": 1796383811,
@@ -3777,6 +3779,13 @@
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796928505,
+   "players": 7,
+   "rooms": 1,
+   "players_dlc": 7,
    "players_nodlc": 0
   }
  ]
