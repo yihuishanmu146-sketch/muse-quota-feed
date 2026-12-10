@@ -1,43 +1,38 @@
 {
- "players": 5,
- "players_dlc": 3,
+ "players": 9,
+ "players_dlc": 7,
  "players_nodlc": 2,
- "rooms": 3,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 44672,
-   "players": 3,
+   "players": 7,
    "max": 12,
    "names": [
+    "[RS] Emi:D",
+    "martin0412",
+    "Bendr",
     "Jesell",
     "Cloud",
+    "fran",
     "Bosk12"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 44674,
-   "players": 1,
+   "gid": 44678,
+   "players": 2,
    "max": 12,
    "names": [
-    "Bad Dog"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 44675,
-   "players": 1,
-   "max": 12,
-   "names": [
+    "Caleb.",
     "♪★~FlaW~★♪"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-10 10:14",
+ "updated": "2026-12-10 10:24",
  "history": [
   {
    "t": 1796383811,
@@ -3445,6 +3440,13 @@
    "players": 5,
    "rooms": 3,
    "players_dlc": 3,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1796865888,
+   "players": 9,
+   "rooms": 2,
+   "players_dlc": 7,
    "players_nodlc": 2
   }
  ]
