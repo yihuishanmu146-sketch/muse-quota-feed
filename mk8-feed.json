@@ -12,13 +12,13 @@
     "Estrellita",
     "BOB Meyan",
     "Ethan",
-    "Von"
+    "Bradlathy"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-10 11:54",
+ "updated": "2026-12-10 12:02",
  "history": [
   {
    "t": 1796383811,
@@ -3458,6 +3458,13 @@
   },
   {
    "t": 1796871271,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 4,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796871775,
    "players": 4,
    "rooms": 1,
    "players_dlc": 4,
