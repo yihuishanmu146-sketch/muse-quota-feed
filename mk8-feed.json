@@ -1,29 +1,23 @@
 {
- "players": 10,
- "players_dlc": 9,
- "players_nodlc": 1,
- "rooms": 2,
+ "players": 5,
+ "players_dlc": 3,
+ "players_nodlc": 2,
+ "rooms": 3,
  "rooms_detail": [
   {
-   "gid": 44643,
-   "players": 9,
+   "gid": 44672,
+   "players": 3,
    "max": 12,
    "names": [
-    "*M4R1O*",
-    "badweatha!",
-    "sayasayabt",
-    "psigule",
-    "Smilo",
-    "Beyonce",
-    "Flixl",
-    "Nydaniel",
-    "Razor"
+    "Jesell",
+    "Cloud",
+    "Bosk12"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 44656,
+   "gid": 44674,
    "players": 1,
    "max": 12,
    "names": [
@@ -31,9 +25,19 @@
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 44675,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "♪★~FlaW~★♪"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-10 08:39",
+ "updated": "2026-12-10 10:14",
  "history": [
   {
    "t": 1796383811,
@@ -3435,6 +3439,13 @@
    "rooms": 2,
    "players_dlc": 9,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796865293,
+   "players": 5,
+   "rooms": 3,
+   "players_dlc": 3,
+   "players_nodlc": 2
   }
  ]
 }
