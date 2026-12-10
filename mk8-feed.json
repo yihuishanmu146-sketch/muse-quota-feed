@@ -1,12 +1,12 @@
 {
- "players": 8,
+ "players": 7,
  "players_dlc": 0,
- "players_nodlc": 8,
+ "players_nodlc": 7,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 44704,
-   "players": 8,
+   "players": 7,
    "max": 12,
    "names": [
     "«»",
@@ -14,15 +14,14 @@
     "рзкфжагзт",
     "tristan",
     "Victor J.",
-    "卍\n半\n蔵\n卍　　　",
-    "x_x",
-    "EGOR"
+    "Adum",
+    "YUTO"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-10 15:08",
+ "updated": "2026-12-10 15:18",
  "history": [
   {
    "t": 1796383811,
@@ -3529,6 +3528,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 8
+  },
+  {
+   "t": 1796883534,
+   "players": 7,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 7
   }
  ]
 }
