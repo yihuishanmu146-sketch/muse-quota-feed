@@ -1,50 +1,31 @@
 {
- "players": 12,
+ "players": 11,
  "players_dlc": 11,
- "players_nodlc": 1,
- "rooms": 3,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 44929,
-   "players": 10,
+   "players": 11,
    "max": 12,
    "names": [
+    "Sion",
     "Kuja",
     "*M4R1O*",
+    "          ",
     "badweatha!",
-    "Mayorto",
-    "Brody",
+    "1x04",
     "Gα",
+    "tinez",
     "Smilo",
-    "Umar",
-    "@089U☃",
+    "Kepatza",
     "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 44952,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Patrick50"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 44953,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Grant"
-   ],
-   "dlc": "DLC 1",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-11 06:39",
+ "updated": "2026-12-11 07:14",
  "history": [
   {
    "t": 1796383811,
@@ -3824,6 +3805,13 @@
    "rooms": 3,
    "players_dlc": 11,
    "players_nodlc": 1
+  },
+  {
+   "t": 1796940860,
+   "players": 11,
+   "rooms": 1,
+   "players_dlc": 11,
+   "players_nodlc": 0
   }
  ]
 }
