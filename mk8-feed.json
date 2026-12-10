@@ -1,21 +1,24 @@
 {
- "players": 1,
- "players_dlc": 1,
+ "players": 4,
+ "players_dlc": 4,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 44830,
-   "players": 1,
+   "gid": 44831,
+   "players": 4,
    "max": 12,
    "names": [
+    "Xavi ",
+    "¤Ale★Cito¤",
+    "□",
     "julio"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-10 22:21",
+ "updated": "2026-12-10 22:34",
  "history": [
   {
    "t": 1796383811,
@@ -3654,6 +3657,13 @@
    "players": 1,
    "rooms": 1,
    "players_dlc": 1,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796909698,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 4,
    "players_nodlc": 0
   }
  ]
