@@ -1,22 +1,20 @@
 {
- "players": 13,
- "players_dlc": 8,
+ "players": 11,
+ "players_dlc": 6,
  "players_nodlc": 5,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 45039,
-   "players": 8,
+   "players": 6,
    "max": 12,
    "names": [
-    "AlphSoup95",
+    "Mike2021",
     "★ GΘмΙтØ ★",
-    "NV",
     "ad ta reke",
+    "Diana",
     "Erickgamer",
-    "Ethan",
-    "Canelo90",
-    "AnomalyVR"
+    "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -26,17 +24,17 @@
    "players": 5,
    "max": 12,
    "names": [
-    "«»",
     "★Fontana♪",
     "рзкфжагзт",
-    "tristan",
-    "Victor J."
+    "Victor J.",
+    "YUTO",
+    "Jacob R"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-11 12:56",
+ "updated": "2026-12-11 13:23",
  "history": [
   {
    "t": 1796383811,
@@ -3913,6 +3911,13 @@
    "players": 13,
    "rooms": 2,
    "players_dlc": 8,
+   "players_nodlc": 5
+  },
+  {
+   "t": 1796963032,
+   "players": 11,
+   "rooms": 2,
+   "players_dlc": 6,
    "players_nodlc": 5
   }
  ]
