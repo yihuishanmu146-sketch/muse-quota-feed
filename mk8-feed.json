@@ -1,23 +1,21 @@
 {
- "players": 3,
- "players_dlc": 3,
+ "players": 1,
+ "players_dlc": 1,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 45039,
-   "players": 3,
+   "gid": 45062,
+   "players": 1,
    "max": 12,
    "names": [
-    "ad ta reke",
-    "Erickgamer",
-    "Diegopro"
+    "ad ta reke"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-11 14:28",
+ "updated": "2026-12-11 14:38",
  "history": [
   {
    "t": 1796383811,
@@ -3915,6 +3913,13 @@
    "players": 3,
    "rooms": 1,
    "players_dlc": 3,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796967507,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 1,
    "players_nodlc": 0
   }
  ]
