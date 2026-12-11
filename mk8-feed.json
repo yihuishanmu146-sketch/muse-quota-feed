@@ -1,27 +1,10 @@
 {
- "players": 7,
- "players_dlc": 7,
+ "players": 0,
+ "players_dlc": 0,
  "players_nodlc": 0,
- "rooms": 1,
- "rooms_detail": [
-  {
-   "gid": 45247,
-   "players": 7,
-   "max": 12,
-   "names": [
-    "Stponme©®™",
-    "petsto",
-    "Cadira",
-    "Emy",
-    "Adriana",
-    "john2",
-    "Canelo90"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-12 03:10",
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-12 04:39",
  "history": [
   {
    "t": 1796383811,
@@ -4136,6 +4119,13 @@
    "players": 7,
    "rooms": 1,
    "players_dlc": 7,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797017993,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
    "players_nodlc": 0
   }
  ]
