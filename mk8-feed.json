@@ -1,51 +1,24 @@
 {
- "players": 13,
- "players_dlc": 12,
- "players_nodlc": 1,
- "rooms": 3,
+ "players": 4,
+ "players_dlc": 0,
+ "players_nodlc": 4,
+ "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 45296,
-   "players": 10,
+   "gid": 45338,
+   "players": 4,
    "max": 12,
    "names": [
-    "Jan",
+    "2.7KHofMK8",
+    "dc:ytk78fr",
     "          ",
-    "Lucas",
-    "Human",
-    "1x04",
-    "LokUpHaarp",
-    "Jesell",
-    "pai",
-    "paul",
-    "Visual2"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 45325,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Bad Dog"
+    "Jorge"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
-  },
-  {
-   "gid": 45328,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "VT1992",
-    "Ethan"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 06:39",
+ "updated": "2026-12-12 07:36",
  "history": [
   {
    "t": 1796383811,
@@ -4175,6 +4148,20 @@
    "rooms": 3,
    "players_dlc": 12,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797027260,
+   "players": 15,
+   "rooms": 3,
+   "players_dlc": 13,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1797028598,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 4
   }
  ]
 }
