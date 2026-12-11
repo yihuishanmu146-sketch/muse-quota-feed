@@ -5,17 +5,17 @@
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 45184,
+   "gid": 45186,
    "players": 1,
    "max": 12,
    "names": [
-    "lzk7891"
+    "Malotru™"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-11 22:14",
+ "updated": "2026-12-11 22:33",
  "history": [
   {
    "t": 1796383811,
@@ -4050,6 +4050,13 @@
   },
   {
    "t": 1796994855,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 1,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1796995983,
    "players": 1,
    "rooms": 1,
    "players_dlc": 1,
