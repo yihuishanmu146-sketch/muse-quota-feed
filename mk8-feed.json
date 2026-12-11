@@ -1,19 +1,22 @@
 {
- "players": 11,
- "players_dlc": 6,
- "players_nodlc": 5,
- "rooms": 4,
+ "players": 13,
+ "players_dlc": 9,
+ "players_nodlc": 4,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 44929,
-   "players": 6,
+   "players": 9,
    "max": 12,
    "names": [
     "2.7KHofMK8",
-    "$ÍÁH",
-    "Dargtx",
+    "ku$h kil$",
+    "Ferality",
+    "ag",
+    "fran",
+    "Ethan",
     "Canelo90",
-    "GabRangel",
+    "Duffy",
     "Antoine"
    ],
    "dlc": "DLC 1+2",
@@ -21,38 +24,19 @@
   },
   {
    "gid": 44990,
-   "players": 3,
+   "players": 4,
    "max": 12,
    "names": [
     "Bad Dog",
+    "VM",
     "Levi",
     "JR"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
-  },
-  {
-   "gid": 44993,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Lucca"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 44994,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "jesús"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-11 09:04",
+ "updated": "2026-12-11 09:14",
  "history": [
   {
    "t": 1796383811,
@@ -3867,6 +3851,13 @@
    "rooms": 4,
    "players_dlc": 6,
    "players_nodlc": 5
+  },
+  {
+   "t": 1796948068,
+   "players": 13,
+   "rooms": 2,
+   "players_dlc": 9,
+   "players_nodlc": 4
   }
  ]
 }
