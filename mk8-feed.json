@@ -1,26 +1,27 @@
 {
- "players": 6,
- "players_dlc": 6,
+ "players": 7,
+ "players_dlc": 7,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 45247,
-   "players": 6,
+   "players": 7,
    "max": 12,
    "names": [
-    "Jan",
-    "AlphSoup95",
-    "dc:ytk78fr",
-    "Burnasse",
-    "Canelo90",
-    "SonkeyS"
+    "Stponme©®™",
+    "petsto",
+    "Cadira",
+    "Emy",
+    "Adriana",
+    "john2",
+    "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 02:41",
+ "updated": "2026-12-12 03:10",
  "history": [
   {
    "t": 1796383811,
@@ -4128,6 +4129,13 @@
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797012623,
+   "players": 7,
+   "rooms": 1,
+   "players_dlc": 7,
    "players_nodlc": 0
   }
  ]
