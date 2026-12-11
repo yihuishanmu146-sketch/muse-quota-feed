@@ -1,32 +1,10 @@
 {
- "players": 3,
- "players_dlc": 2,
- "players_nodlc": 1,
- "rooms": 2,
- "rooms_detail": [
-  {
-   "gid": 45207,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Cadira",
-    "★R33C3ツ★"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 45210,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "bill"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-11 23:48",
+ "players": 0,
+ "players_dlc": 0,
+ "players_nodlc": 0,
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-12 00:41",
  "history": [
   {
    "t": 1796383811,
@@ -4121,6 +4099,13 @@
    "rooms": 2,
    "players_dlc": 2,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797003713,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
+   "players_nodlc": 0
   }
  ]
 }
