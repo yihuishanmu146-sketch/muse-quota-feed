@@ -1,38 +1,50 @@
 {
- "players": 9,
- "players_dlc": 6,
- "players_nodlc": 3,
- "rooms": 2,
+ "players": 12,
+ "players_dlc": 10,
+ "players_nodlc": 2,
+ "rooms": 3,
  "rooms_detail": [
   {
    "gid": 45341,
-   "players": 6,
+   "players": 10,
    "max": 12,
    "names": [
     "dc:ytk78fr",
     "Piggreen",
-    "Santis",
+    "Yuko",
+    "1x04",
     "ad ta reke",
-    "Brian",
-    "Ethan"
+    "Yelland",
+    "Kepatza",
+    "Ethan",
+    "x_x",
+    "Weynormal"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 45363,
-   "players": 3,
+   "gid": 45370,
+   "players": 1,
    "max": 12,
    "names": [
-    "CUANCHO",
-    "Lemonade",
-    "lucky"
+    "Bad Dog"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 45371,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Goombario"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 08:54",
+ "updated": "2026-12-12 09:24",
  "history": [
   {
    "t": 1796383811,
@@ -4190,6 +4202,13 @@
    "rooms": 2,
    "players_dlc": 6,
    "players_nodlc": 3
+  },
+  {
+   "t": 1797035060,
+   "players": 12,
+   "rooms": 3,
+   "players_dlc": 10,
+   "players_nodlc": 2
   }
  ]
 }
