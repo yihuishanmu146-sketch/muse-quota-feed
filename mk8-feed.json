@@ -1,25 +1,27 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 7,
+ "players_dlc": 7,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 45341,
-   "players": 5,
+   "players": 7,
    "max": 12,
    "names": [
     "Ifman",
     "go",
     "ad ta reke",
     "*mogs u*",
+    "Smilo",
+    "nathali",
     "∬地獄型人間動物園∬"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 16:23",
+ "updated": "2026-12-12 16:39",
  "history": [
   {
    "t": 1796383811,
@@ -4309,6 +4311,13 @@
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797061192,
+   "players": 7,
+   "rooms": 1,
+   "players_dlc": 7,
    "players_nodlc": 0
   }
  ]
