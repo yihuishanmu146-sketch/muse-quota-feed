@@ -1,22 +1,21 @@
 {
- "players": 19,
- "players_dlc": 8,
+ "players": 18,
+ "players_dlc": 7,
  "players_nodlc": 11,
  "rooms": 3,
  "rooms_detail": [
   {
    "gid": 45341,
-   "players": 8,
+   "players": 7,
    "max": 12,
    "names": [
     "MARINA",
-    "Karl",
-    "j.meza",
-    "go",
-    "Bendr",
+    "",
+    "Jesell",
     "Alizee",
-    "Hatsune",
-    "kazuchang"
+    "MarianoUSC",
+    "Miyamoto",
+    "ENZzzO"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -26,7 +25,7 @@
    "players": 6,
    "max": 12,
    "names": [
-    "Bad Dog",
+    "FunkyGamer",
     "Fiin",
     "Poe",
     "JPN☆れんた",
@@ -51,7 +50,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 11:53",
+ "updated": "2026-12-12 12:29",
  "history": [
   {
    "t": 1796383811,
@@ -4264,6 +4263,13 @@
    "players": 19,
    "rooms": 3,
    "players_dlc": 8,
+   "players_nodlc": 11
+  },
+  {
+   "t": 1797046147,
+   "players": 18,
+   "rooms": 3,
+   "players_dlc": 7,
    "players_nodlc": 11
   }
  ]
