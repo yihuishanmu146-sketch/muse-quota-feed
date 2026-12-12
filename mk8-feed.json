@@ -1,24 +1,25 @@
 {
- "players": 4,
- "players_dlc": 4,
- "players_nodlc": 0,
+ "players": 5,
+ "players_dlc": 0,
+ "players_nodlc": 5,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 45341,
-   "players": 4,
+   "gid": 45473,
+   "players": 5,
    "max": 12,
    "names": [
-    "PelmeniMan",
-    "*mogs u*",
-    "Adriana",
-    "∬地獄型人間動物園∬"
+    "antwan0421",
+    "ともきんぐ",
+    "vlntlyhapy",
+    "∬地獄型人間動物園∬",
+    "ミナト"
    ],
-   "dlc": "DLC 1+2",
+   "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 18:40",
+ "updated": "2026-12-12 19:10",
  "history": [
   {
    "t": 1796383811,
@@ -4344,6 +4345,13 @@
    "rooms": 1,
    "players_dlc": 4,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797070232,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 5
   }
  ]
 }
