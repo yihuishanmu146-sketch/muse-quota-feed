@@ -1,35 +1,33 @@
 {
- "players": 17,
- "players_dlc": 3,
- "players_nodlc": 14,
- "rooms": 3,
+ "players": 18,
+ "players_dlc": 7,
+ "players_nodlc": 11,
+ "rooms": 5,
  "rooms_detail": [
   {
    "gid": 45341,
-   "players": 3,
+   "players": 6,
    "max": 12,
    "names": [
-    "MARINA",
     "Alizee",
-    "lil pun"
+    "ad ta reke",
+    "Yelland",
+    "VIN_WINS",
+    "lil pun",
+    "andrew"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
    "gid": 45375,
-   "players": 9,
+   "players": 4,
    "max": 12,
    "names": [
-    "FunkyGamer",
     "★ GΘмΙтØ ★",
-    "[RS] Jean",
-    "",
     "Poe",
-    "JPN☆れんた",
-    "Sofi",
-    "Ivanchillo",
-    "Cesar"
+    "Luis",
+    "JPN☆れんた"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
@@ -47,9 +45,30 @@
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 45404,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "[RS] Jean"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 45405,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Orange4488",
+    "Sujeto"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 12:50",
+ "updated": "2026-12-12 13:07",
  "history": [
   {
    "t": 1796383811,
@@ -4284,6 +4303,13 @@
    "rooms": 3,
    "players_dlc": 3,
    "players_nodlc": 14
+  },
+  {
+   "t": 1797048465,
+   "players": 18,
+   "rooms": 5,
+   "players_dlc": 7,
+   "players_nodlc": 11
   }
  ]
 }
