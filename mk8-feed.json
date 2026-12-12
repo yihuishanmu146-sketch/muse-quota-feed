@@ -1,25 +1,23 @@
 {
- "players": 5,
+ "players": 3,
  "players_dlc": 0,
- "players_nodlc": 5,
+ "players_nodlc": 3,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 45495,
-   "players": 5,
+   "players": 3,
    "max": 12,
    "names": [
     "go",
     "∬地獄型人間動物園∬",
-    "mikan☆β！",
-    "ミナト",
-    "xXEliteXx"
+    "mikan☆β！"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 20:41",
+ "updated": "2026-12-12 21:00",
  "history": [
   {
    "t": 1796383811,
@@ -4387,6 +4385,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 5
+  },
+  {
+   "t": 1797076843,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 3
   }
  ]
 }
