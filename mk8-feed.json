@@ -1,8 +1,8 @@
 {
- "players": 6,
+ "players": 5,
  "players_dlc": 5,
- "players_nodlc": 1,
- "rooms": 2,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 45689,
@@ -13,23 +13,13 @@
     "(^_^)",
     "",
     "Ben",
-    "juanjo"
+    "Gavin"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 45690,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Bad Dog"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-13 04:41",
+ "updated": "2026-12-13 04:49",
  "history": [
   {
    "t": 1796383811,
@@ -4467,6 +4457,13 @@
    "rooms": 2,
    "players_dlc": 5,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797104985,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 5,
+   "players_nodlc": 0
   }
  ]
 }
