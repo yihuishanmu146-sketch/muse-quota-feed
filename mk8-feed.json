@@ -1,14 +1,15 @@
 {
- "players": 4,
- "players_dlc": 4,
+ "players": 5,
+ "players_dlc": 5,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 45341,
-   "players": 4,
+   "players": 5,
    "max": 12,
    "names": [
+    "Ifman",
     "go",
     "ad ta reke",
     "*mogs u*",
@@ -18,7 +19,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 16:12",
+ "updated": "2026-12-12 16:23",
  "history": [
   {
    "t": 1796383811,
@@ -4301,6 +4302,13 @@
    "players": 4,
    "rooms": 1,
    "players_dlc": 4,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797060181,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 5,
    "players_nodlc": 0
   }
  ]
