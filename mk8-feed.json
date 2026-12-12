@@ -1,32 +1,21 @@
 {
- "players": 3,
- "players_dlc": 2,
- "players_nodlc": 1,
- "rooms": 2,
+ "players": 1,
+ "players_dlc": 1,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 45538,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "QuentinDX",
-    "Kishimoro1"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 45540,
    "players": 1,
    "max": 12,
    "names": [
-    "▼▼▲▲◆●●●"
+    "QuentinDX"
    ],
-   "dlc": "No DLC",
+   "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 23:01",
+ "updated": "2026-12-12 23:10",
  "history": [
   {
    "t": 1796383811,
@@ -4429,6 +4418,13 @@
    "rooms": 2,
    "players_dlc": 2,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797084633,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 1,
+   "players_nodlc": 0
   }
  ]
 }
