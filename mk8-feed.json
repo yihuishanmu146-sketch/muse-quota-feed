@@ -1,27 +1,29 @@
 {
- "players": 15,
- "players_dlc": 6,
- "players_nodlc": 9,
+ "players": 16,
+ "players_dlc": 8,
+ "players_nodlc": 8,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 45341,
-   "players": 6,
+   "players": 8,
    "max": 12,
    "names": [
-    "dc:ytk78fr",
-    "Piggreen",
-    "Yuko",
+    "Lissy",
+    "Seri 2009",
+    "go",
     "Bendr",
     "ad ta reke",
-    "x_x"
+    "juanjo",
+    "x_x",
+    "へへ"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
    "gid": 45375,
-   "players": 9,
+   "players": 8,
    "max": 12,
    "names": [
     "«»",
@@ -29,8 +31,7 @@
     "рзкфжагзт",
     "tristan",
     "Victor J.",
-    "Luis",
-    "Hayden",
+    "JPN☆れんた",
     "Levi",
     "JR"
    ],
@@ -38,7 +39,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 09:55",
+ "updated": "2026-12-12 10:19",
  "history": [
   {
    "t": 1796383811,
@@ -4210,6 +4211,13 @@
    "rooms": 2,
    "players_dlc": 6,
    "players_nodlc": 9
+  },
+  {
+   "t": 1797038372,
+   "players": 16,
+   "rooms": 2,
+   "players_dlc": 8,
+   "players_nodlc": 8
   }
  ]
 }
