@@ -1,50 +1,32 @@
 {
  "players": 12,
- "players_dlc": 8,
- "players_nodlc": 4,
- "rooms": 3,
+ "players_dlc": 12,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 45341,
-   "players": 8,
+   "players": 12,
    "max": 12,
    "names": [
+    "★",
     "★ GΘмΙтØ ★",
+    "justin",
+    "Sebu",
     "DJ Mustard",
     "ad ta reke",
     "miui",
     "lzk7891",
     "VIN_WINS",
     "Gear",
+    "Tio Nino",
     "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 45396,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "«»",
-    "★Fontana♪"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 45415,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Orange4488",
-    "Sujeto"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 13:51",
+ "updated": "2026-12-12 14:01",
  "history": [
   {
    "t": 1796383811,
@@ -4307,6 +4289,13 @@
    "rooms": 3,
    "players_dlc": 8,
    "players_nodlc": 4
+  },
+  {
+   "t": 1797051681,
+   "players": 12,
+   "rooms": 1,
+   "players_dlc": 12,
+   "players_nodlc": 0
   }
  ]
 }
