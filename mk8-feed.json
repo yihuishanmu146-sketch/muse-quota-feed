@@ -1,32 +1,35 @@
 {
- "players": 12,
- "players_dlc": 12,
- "players_nodlc": 0,
- "rooms": 1,
+ "players": 6,
+ "players_dlc": 5,
+ "players_nodlc": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 45341,
-   "players": 12,
+   "players": 5,
    "max": 12,
    "names": [
-    "★",
-    "★ GΘмΙтØ ★",
-    "justin",
-    "Sebu",
-    "DJ Mustard",
+    "go",
     "ad ta reke",
-    "miui",
-    "lzk7891",
-    "VIN_WINS",
-    "Gear",
-    "Tio Nino",
-    "Canelo90"
+    "*mogs u*",
+    "Rocco",
+    "∬地獄型人間動物園∬"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 45446,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Pip"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 14:01",
+ "updated": "2026-12-12 16:03",
  "history": [
   {
    "t": 1796383811,
@@ -4296,6 +4299,13 @@
    "rooms": 1,
    "players_dlc": 12,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797058986,
+   "players": 6,
+   "rooms": 2,
+   "players_dlc": 5,
+   "players_nodlc": 1
   }
  ]
 }
