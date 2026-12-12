@@ -1,15 +1,16 @@
 {
- "players": 15,
- "players_dlc": 7,
- "players_nodlc": 8,
- "rooms": 4,
+ "players": 12,
+ "players_dlc": 8,
+ "players_nodlc": 4,
+ "rooms": 3,
  "rooms_detail": [
   {
    "gid": 45341,
-   "players": 7,
+   "players": 8,
    "max": 12,
    "names": [
     "★ GΘмΙтØ ★",
+    "DJ Mustard",
     "ad ta reke",
     "miui",
     "lzk7891",
@@ -21,31 +22,18 @@
    "region": "Worldwide"
   },
   {
-   "gid": 45375,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "JPN☆れんた"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
    "gid": 45396,
-   "players": 5,
+   "players": 2,
    "max": 12,
    "names": [
     "«»",
-    "★Fontana♪",
-    "рзкфжагзт",
-    "tristan",
-    "Victor J."
+    "★Fontana♪"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   },
   {
-   "gid": 45414,
+   "gid": 45415,
    "players": 2,
    "max": 12,
    "names": [
@@ -56,7 +44,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 13:43",
+ "updated": "2026-12-12 13:51",
  "history": [
   {
    "t": 1796383811,
@@ -4312,6 +4300,13 @@
    "rooms": 4,
    "players_dlc": 7,
    "players_nodlc": 8
+  },
+  {
+   "t": 1797051082,
+   "players": 12,
+   "rooms": 3,
+   "players_dlc": 8,
+   "players_nodlc": 4
   }
  ]
 }
