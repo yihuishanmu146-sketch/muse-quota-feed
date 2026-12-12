@@ -1,44 +1,37 @@
 {
- "players": 6,
- "players_dlc": 4,
- "players_nodlc": 2,
- "rooms": 3,
+ "players": 8,
+ "players_dlc": 7,
+ "players_nodlc": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 45495,
-   "players": 2,
+   "gid": 45512,
+   "players": 7,
    "max": 12,
    "names": [
-    "go",
-    "mikan☆β！"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 45504,
-   "players": 3,
-   "max": 12,
-   "names": [
-    "Koshix",
-    "Circus",
-    "Cooljazz"
+    "juanjo",
+    "bobthe 3",
+    "john2",
+    "まーさん",
+    "Junky",
+    "Isaac",
+    "Marco"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 45505,
+   "gid": 45528,
    "players": 1,
    "max": 12,
    "names": [
-    "JB's mii"
+    "Dominik"
    ],
-   "dlc": "DLC 1+2",
+   "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 21:14",
+ "updated": "2026-12-12 22:22",
  "history": [
   {
    "t": 1796383811,
@@ -4420,6 +4413,13 @@
    "rooms": 3,
    "players_dlc": 4,
    "players_nodlc": 2
+  },
+  {
+   "t": 1797081744,
+   "players": 8,
+   "rooms": 2,
+   "players_dlc": 7,
+   "players_nodlc": 1
   }
  ]
 }
