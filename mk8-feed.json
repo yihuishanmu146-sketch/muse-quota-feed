@@ -14,7 +14,7 @@
     "*mogs u*",
     "Smilo",
     "∬地獄型人間動物園∬",
-    "こけせ"
+    "ilmef12"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -31,7 +31,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-12 17:15",
+ "updated": "2026-12-12 17:24",
  "history": [
   {
    "t": 1796383811,
@@ -4332,6 +4332,13 @@
   },
   {
    "t": 1797063300,
+   "players": 8,
+   "rooms": 2,
+   "players_dlc": 6,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1797063877,
    "players": 8,
    "rooms": 2,
    "players_dlc": 6,
