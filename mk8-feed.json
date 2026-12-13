@@ -1,10 +1,37 @@
 {
- "players": 0,
- "players_dlc": 0,
- "players_nodlc": 0,
- "rooms": 0,
- "rooms_detail": [],
- "updated": "2026-12-13 22:52",
+ "players": 8,
+ "players_dlc": 5,
+ "players_nodlc": 3,
+ "rooms": 2,
+ "rooms_detail": [
+  {
+   "gid": 46062,
+   "players": 5,
+   "max": 12,
+   "names": [
+    "改造駄目よ!わかる?",
+    "ＥａｒｋＺ",
+    "*mogs u*",
+    "まーさん",
+    "Usko"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 46064,
+   "players": 3,
+   "max": 12,
+   "names": [
+    "jojo",
+    "cereal",
+    "Frixion :3"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  }
+ ],
+ "updated": "2026-12-13 23:01",
  "history": [
   {
    "t": 1796383811,
@@ -4806,6 +4833,13 @@
    "rooms": 0,
    "players_dlc": 0,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797170499,
+   "players": 8,
+   "rooms": 2,
+   "players_dlc": 5,
+   "players_nodlc": 3
   }
  ]
 }
