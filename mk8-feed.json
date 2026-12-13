@@ -1,15 +1,16 @@
 {
- "players": 13,
- "players_dlc": 13,
+ "players": 14,
+ "players_dlc": 14,
  "players_nodlc": 0,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 46088,
-   "players": 10,
+   "players": 11,
    "max": 12,
    "names": [
     "Jan",
+    "Emanuel",
     "Bia",
     "1x04",
     "ad ta reke",
@@ -28,15 +29,15 @@
    "players": 3,
    "max": 12,
    "names": [
-    "ReneGamer",
     "doggfotwty",
-    "osman"
+    "SonnyLond1",
+    "☆Queen☆"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 02:56",
+ "updated": "2026-12-14 03:08",
  "history": [
   {
    "t": 1796383811,
@@ -4914,6 +4915,13 @@
    "players": 13,
    "rooms": 2,
    "players_dlc": 13,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797185304,
+   "players": 14,
+   "rooms": 2,
+   "players_dlc": 14,
    "players_nodlc": 0
   }
  ]
