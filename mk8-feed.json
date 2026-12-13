@@ -1,21 +1,23 @@
 {
- "players": 1,
+ "players": 3,
  "players_dlc": 0,
- "players_nodlc": 1,
+ "players_nodlc": 3,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 45773,
-   "players": 1,
+   "gid": 45798,
+   "players": 3,
    "max": 12,
    "names": [
-    "Bad Dog"
+    "Bad Dog",
+    "mikan☆β！",
+    "Lai"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-13 09:13",
+ "updated": "2026-12-13 09:40",
  "history": [
   {
    "t": 1796383811,
@@ -4495,6 +4497,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797122412,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 3
   }
  ]
 }
