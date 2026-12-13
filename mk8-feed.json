@@ -1,24 +1,32 @@
 {
- "players": 4,
- "players_dlc": 4,
- "players_nodlc": 0,
- "rooms": 1,
+ "players": 3,
+ "players_dlc": 2,
+ "players_nodlc": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 45943,
-   "players": 4,
+   "gid": 45995,
+   "players": 2,
    "max": 12,
    "names": [
-    "PelmeniMan",
-    "Adriana",
-    "Pretendo",
-    "DamecioJon"
+    "lzk7891",
+    "Pretendo"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 45996,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "DamecioJon"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-13 19:18",
+ "updated": "2026-12-13 19:28",
  "history": [
   {
    "t": 1796383811,
@@ -4729,6 +4737,13 @@
    "rooms": 1,
    "players_dlc": 4,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797157687,
+   "players": 3,
+   "rooms": 2,
+   "players_dlc": 2,
+   "players_nodlc": 1
   }
  ]
 }
