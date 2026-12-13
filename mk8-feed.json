@@ -5,19 +5,19 @@
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 45917,
+   "gid": 45920,
    "players": 3,
    "max": 12,
    "names": [
-    "Fiin",
-    "lzk7891",
-    "Angel"
+    "1x04",
+    "aierwen",
+    "OILE"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-13 15:17",
+ "updated": "2026-12-13 15:38",
  "history": [
   {
    "t": 1796383811,
@@ -4647,6 +4647,13 @@
   },
   {
    "t": 1797142644,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 3,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797143914,
    "players": 3,
    "rooms": 1,
    "players_dlc": 3,
