@@ -1,22 +1,23 @@
 {
- "players": 2,
- "players_dlc": 0,
- "players_nodlc": 2,
+ "players": 3,
+ "players_dlc": 3,
+ "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 45912,
-   "players": 2,
+   "gid": 45917,
+   "players": 3,
    "max": 12,
    "names": [
-    "しらす",
-    "かぞく"
+    "Fiin",
+    "lzk7891",
+    "Angel"
    ],
-   "dlc": "No DLC",
+   "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-13 15:07",
+ "updated": "2026-12-13 15:17",
  "history": [
   {
    "t": 1796383811,
@@ -4643,6 +4644,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 2
+  },
+  {
+   "t": 1797142644,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 3,
+   "players_nodlc": 0
   }
  ]
 }
