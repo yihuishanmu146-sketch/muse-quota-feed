@@ -1,37 +1,38 @@
 {
- "players": 8,
- "players_dlc": 6,
- "players_nodlc": 2,
+ "players": 9,
+ "players_dlc": 8,
+ "players_nodlc": 1,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 45943,
-   "players": 6,
+   "players": 8,
    "max": 12,
    "names": [
-    "Achim",
-    "すぐる(動く棺桶CK",
-    "go",
+    "DAVIDE",
+    "PelmeniMan",
+    "Albator95",
     "*mogs u*",
-    "Adriana",
-    "Cooljazz"
+    "まーさん",
+    "Cooljazz",
+    "cesar",
+    "D.Slapper"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 45978,
-   "players": 2,
+   "gid": 45990,
+   "players": 1,
    "max": 12,
    "names": [
-    "まーさん",
-    "ミナト"
+    "DamecioJon"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-13 18:12",
+ "updated": "2026-12-13 18:58",
  "history": [
   {
    "t": 1796383811,
@@ -4721,6 +4722,13 @@
    "rooms": 2,
    "players_dlc": 6,
    "players_nodlc": 2
+  },
+  {
+   "t": 1797155887,
+   "players": 9,
+   "rooms": 2,
+   "players_dlc": 8,
+   "players_nodlc": 1
   }
  ]
 }
