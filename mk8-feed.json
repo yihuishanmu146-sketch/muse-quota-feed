@@ -1,26 +1,38 @@
 {
- "players": 6,
- "players_dlc": 6,
- "players_nodlc": 0,
- "rooms": 1,
+ "players": 9,
+ "players_dlc": 8,
+ "players_nodlc": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 46062,
-   "players": 6,
+   "gid": 46088,
+   "players": 8,
    "max": 12,
    "names": [
-    "pastel",
-    "Erzaui",
-    "ＥａｒｋＺ",
-    "*mogs u*",
-    "BANG",
-    "Usko"
+    "QuentinDX",
+    "1x04",
+    "Olavo",
+    "ad ta reke",
+    "Mario",
+    "joshuarizz",
+    "Cooljazz",
+    "Josh42"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 46107,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Joey"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-13 23:32",
+ "updated": "2026-12-14 01:38",
  "history": [
   {
    "t": 1796383811,
@@ -4850,6 +4862,13 @@
    "rooms": 1,
    "players_dlc": 6,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797179912,
+   "players": 9,
+   "rooms": 2,
+   "players_dlc": 8,
+   "players_nodlc": 1
   }
  ]
 }
