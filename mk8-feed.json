@@ -1,22 +1,21 @@
 {
- "players": 2,
- "players_dlc": 2,
+ "players": 1,
+ "players_dlc": 1,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 46220,
-   "players": 2,
+   "gid": 46228,
+   "players": 1,
    "max": 12,
    "names": [
-    "Bowsa!",
-    "Mojtaba"
+    "Dio"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 08:46",
+ "updated": "2026-12-14 08:56",
  "history": [
   {
    "t": 1796383811,
@@ -4978,6 +4977,13 @@
    "players": 2,
    "rooms": 1,
    "players_dlc": 2,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797206210,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 1,
    "players_nodlc": 0
   }
  ]
