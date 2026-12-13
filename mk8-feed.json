@@ -1,26 +1,36 @@
 {
- "players": 6,
- "players_dlc": 6,
+ "players": 7,
+ "players_dlc": 7,
  "players_nodlc": 0,
- "rooms": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 46062,
    "players": 6,
    "max": 12,
    "names": [
-    "改造駄目よ!わかる?",
+    "pastel",
+    "Erzaui",
     "ＥａｒｋＺ",
     "*mogs u*",
     "Mario",
-    "Stroffel",
-    "Usko"
+    "BANG"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 46069,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Cesar"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-13 23:13",
+ "updated": "2026-12-13 23:22",
  "history": [
   {
    "t": 1796383811,
@@ -4835,6 +4845,13 @@
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797171730,
+   "players": 7,
+   "rooms": 2,
+   "players_dlc": 7,
    "players_nodlc": 0
   }
  ]
