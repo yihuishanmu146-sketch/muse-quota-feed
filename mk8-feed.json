@@ -1,8 +1,8 @@
 {
- "players": 11,
- "players_dlc": 11,
+ "players": 10,
+ "players_dlc": 10,
  "players_nodlc": 0,
- "rooms": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 46088,
@@ -10,31 +10,21 @@
    "max": 12,
    "names": [
     "Jan",
-    "Malotru™",
+    "Bia",
     "1x04",
     "ad ta reke",
-    "Coloo",
+    "Dmi",
     "Adriana",
     "paul",
-    "Goomby",
+    "★R33C3ツ★",
     "Cooljazz",
     "Papulince"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 46125,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Heath,Jr."
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 02:26",
+ "updated": "2026-12-14 02:48",
  "history": [
   {
    "t": 1796383811,
@@ -4898,6 +4888,13 @@
    "players": 11,
    "rooms": 2,
    "players_dlc": 11,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797184104,
+   "players": 10,
+   "rooms": 1,
+   "players_dlc": 10,
    "players_nodlc": 0
   }
  ]
