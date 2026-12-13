@@ -1,38 +1,36 @@
 {
- "players": 9,
- "players_dlc": 8,
+ "players": 7,
+ "players_dlc": 6,
  "players_nodlc": 1,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 46088,
-   "players": 8,
+   "players": 6,
    "max": 12,
    "names": [
-    "QuentinDX",
     "1x04",
     "Olavo",
     "ad ta reke",
-    "Mario",
     "joshuarizz",
     "Cooljazz",
-    "Josh42"
+    "varo"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 46107,
+   "gid": 46112,
    "players": 1,
    "max": 12,
    "names": [
-    "Joey"
+    "Aadithya"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 01:38",
+ "updated": "2026-12-14 01:48",
  "history": [
   {
    "t": 1796383811,
@@ -4868,6 +4866,13 @@
    "players": 9,
    "rooms": 2,
    "players_dlc": 8,
+   "players_nodlc": 1
+  },
+  {
+   "t": 1797180504,
+   "players": 7,
+   "rooms": 2,
+   "players_dlc": 6,
    "players_nodlc": 1
   }
  ]
