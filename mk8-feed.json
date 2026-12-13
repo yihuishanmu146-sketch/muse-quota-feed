@@ -1,36 +1,22 @@
 {
- "players": 7,
- "players_dlc": 4,
- "players_nodlc": 3,
- "rooms": 2,
+ "players": 2,
+ "players_dlc": 0,
+ "players_nodlc": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 45895,
-   "players": 4,
+   "gid": 45912,
+   "players": 2,
    "max": 12,
    "names": [
-    "★",
-    "はるお",
-    "Jimbo",
-    "lzk7891"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 45902,
-   "players": 3,
-   "max": 12,
-   "names": [
-    "まーさん",
     "しらす",
     "かぞく"
    ],
    "dlc": "No DLC",
-   "region": "Japan"
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-13 14:57",
+ "updated": "2026-12-13 15:07",
  "history": [
   {
    "t": 1796383811,
@@ -4650,6 +4636,13 @@
    "rooms": 2,
    "players_dlc": 4,
    "players_nodlc": 3
+  },
+  {
+   "t": 1797142044,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 2
   }
  ]
 }
