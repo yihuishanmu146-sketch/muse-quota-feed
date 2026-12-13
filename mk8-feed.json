@@ -1,6 +1,6 @@
 {
- "players": 12,
- "players_dlc": 11,
+ "players": 16,
+ "players_dlc": 15,
  "players_nodlc": 1,
  "rooms": 3,
  "rooms_detail": [
@@ -35,16 +35,20 @@
   },
   {
    "gid": 46146,
-   "players": 1,
+   "players": 5,
    "max": 12,
    "names": [
+    "Klaus",
+    "JordiiPop",
+    "Bendr",
+    "neverswitc",
     "PEDRONE"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 03:18",
+ "updated": "2026-12-14 03:26",
  "history": [
   {
    "t": 1796383811,
@@ -4936,6 +4940,13 @@
    "players": 12,
    "rooms": 3,
    "players_dlc": 11,
+   "players_nodlc": 1
+  },
+  {
+   "t": 1797186414,
+   "players": 16,
+   "rooms": 3,
+   "players_dlc": 15,
    "players_nodlc": 1
   }
  ]
