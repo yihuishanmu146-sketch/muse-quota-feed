@@ -5,7 +5,7 @@
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 46037,
+   "gid": 46040,
    "players": 1,
    "max": 12,
    "names": [
@@ -15,7 +15,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-13 22:21",
+ "updated": "2026-12-13 22:32",
  "history": [
   {
    "t": 1796383811,
@@ -4792,6 +4792,13 @@
   },
   {
    "t": 1797168099,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 1,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797168730,
    "players": 1,
    "rooms": 1,
    "players_dlc": 1,
