@@ -1,6 +1,6 @@
 {
- "players": 15,
- "players_dlc": 11,
+ "players": 12,
+ "players_dlc": 8,
  "players_nodlc": 4,
  "rooms": 2,
  "rooms_detail": [
@@ -19,26 +19,23 @@
   },
   {
    "gid": 45819,
-   "players": 11,
+   "players": 8,
    "max": 12,
    "names": [
-    "Bruno",
     "go",
-    "Jesell",
-    "Greg",
     "Dmi",
     "MCD78",
     "*mogs u*",
+    "りらり",
     "lzk7891",
     "Junky",
-    "Ladr_>.<",
     "Abdulla"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-13 11:41",
+ "updated": "2026-12-13 11:49",
  "history": [
   {
    "t": 1796383811,
@@ -4580,6 +4577,13 @@
    "players": 15,
    "rooms": 2,
    "players_dlc": 11,
+   "players_nodlc": 4
+  },
+  {
+   "t": 1797130183,
+   "players": 12,
+   "rooms": 2,
+   "players_dlc": 8,
    "players_nodlc": 4
   }
  ]
