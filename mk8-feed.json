@@ -1,23 +1,22 @@
 {
- "players": 14,
- "players_dlc": 14,
- "players_nodlc": 0,
- "rooms": 2,
+ "players": 12,
+ "players_dlc": 11,
+ "players_nodlc": 1,
+ "rooms": 3,
  "rooms_detail": [
   {
    "gid": 46088,
-   "players": 11,
+   "players": 10,
    "max": 12,
    "names": [
-    "Jan",
     "Emanuel",
+    "Mayorto",
     "Bia",
     "1x04",
+    "SonnyLond1",
     "ad ta reke",
     "Dmi",
     "Felipe",
-    "Adriana",
-    "paul",
     "★R33C3ツ★",
     "Cooljazz"
    ],
@@ -25,19 +24,27 @@
    "region": "Worldwide"
   },
   {
-   "gid": 46141,
-   "players": 3,
+   "gid": 46145,
+   "players": 1,
    "max": 12,
    "names": [
-    "doggfotwty",
-    "SonnyLond1",
-    "☆Queen☆"
+    "miles"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 46146,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "PEDRONE"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 03:08",
+ "updated": "2026-12-14 03:18",
  "history": [
   {
    "t": 1796383811,
@@ -4923,6 +4930,13 @@
    "rooms": 2,
    "players_dlc": 14,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797185904,
+   "players": 12,
+   "rooms": 3,
+   "players_dlc": 11,
+   "players_nodlc": 1
   }
  ]
 }
