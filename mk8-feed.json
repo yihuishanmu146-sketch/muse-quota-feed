@@ -1,22 +1,31 @@
 {
  "players": 2,
- "players_dlc": 0,
- "players_nodlc": 2,
- "rooms": 1,
+ "players_dlc": 1,
+ "players_nodlc": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 46309,
-   "players": 2,
+   "gid": 46313,
+   "players": 1,
    "max": 12,
    "names": [
-    "Jerry",
+    "Xiong"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 46315,
+   "players": 1,
+   "max": 12,
+   "names": [
     "mikan☆β！"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 17:10",
+ "updated": "2026-12-14 17:59",
  "history": [
   {
    "t": 1796383811,
@@ -5238,6 +5247,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 2
+  },
+  {
+   "t": 1797238758,
+   "players": 2,
+   "rooms": 2,
+   "players_dlc": 1,
+   "players_nodlc": 1
   }
  ]
 }
