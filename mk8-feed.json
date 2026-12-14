@@ -1,8 +1,8 @@
 {
- "players": 1,
- "players_dlc": 0,
+ "players": 2,
+ "players_dlc": 1,
  "players_nodlc": 1,
- "rooms": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 46347,
@@ -13,9 +13,19 @@
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 46352,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "blaster"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 19:24",
+ "updated": "2026-12-14 19:34",
  "history": [
   {
    "t": 1796383811,
@@ -5278,6 +5288,13 @@
    "players": 1,
    "rooms": 1,
    "players_dlc": 0,
+   "players_nodlc": 1
+  },
+  {
+   "t": 1797244472,
+   "players": 2,
+   "rooms": 2,
+   "players_dlc": 1,
    "players_nodlc": 1
   }
  ]
