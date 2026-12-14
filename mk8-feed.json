@@ -1,25 +1,37 @@
 {
- "players": 5,
- "players_dlc": 5,
- "players_nodlc": 0,
- "rooms": 1,
+ "players": 8,
+ "players_dlc": 4,
+ "players_nodlc": 4,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 46237,
-   "players": 5,
+   "players": 4,
    "max": 12,
    "names": [
-    "Fiin",
+    "Jimmy 2.0",
     "DJ Mustard",
-    "Why",
-    "Aiden",
-    "Dayner"
+    "fran",
+    "x_x"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 46263,
+   "players": 4,
+   "max": 12,
+   "names": [
+    "«»",
+    "★Fontana♪",
+    "Poe",
+    "あ"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 10:41",
+ "updated": "2026-12-14 10:55",
  "history": [
   {
    "t": 1796383811,
@@ -5024,6 +5036,13 @@
    "rooms": 1,
    "players_dlc": 5,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797213307,
+   "players": 8,
+   "rooms": 2,
+   "players_dlc": 4,
+   "players_nodlc": 4
   }
  ]
 }
