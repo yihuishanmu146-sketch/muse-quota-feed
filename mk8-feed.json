@@ -1,23 +1,26 @@
 {
- "players": 3,
- "players_dlc": 3,
+ "players": 6,
+ "players_dlc": 6,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 46237,
-   "players": 3,
+   "players": 6,
    "max": 12,
    "names": [
     "Sion",
-    "Ganondorf",
-    "Mojtaba"
+    "Bendr",
+    "Destiny",
+    "ag",
+    "ROBERTO",
+    "Ganondorf"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 09:06",
+ "updated": "2026-12-14 09:20",
  "history": [
   {
    "t": 1796383811,
@@ -4993,6 +4996,13 @@
    "players": 3,
    "rooms": 1,
    "players_dlc": 3,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797207613,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
    "players_nodlc": 0
   }
  ]
