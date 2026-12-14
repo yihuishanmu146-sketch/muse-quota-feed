@@ -1,21 +1,22 @@
 {
- "players": 1,
+ "players": 2,
  "players_dlc": 0,
- "players_nodlc": 1,
+ "players_nodlc": 2,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 46303,
-   "players": 1,
+   "gid": 46309,
+   "players": 2,
    "max": 12,
    "names": [
-    "Jerry"
+    "Jerry",
+    "mikan☆β！"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 16:50",
+ "updated": "2026-12-14 17:10",
  "history": [
   {
    "t": 1796383811,
@@ -5230,6 +5231,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797235803,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 2
   }
  ]
 }
