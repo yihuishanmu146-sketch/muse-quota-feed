@@ -1,25 +1,26 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 6,
+ "players_dlc": 6,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 46365,
-   "players": 5,
+   "players": 6,
    "max": 12,
    "names": [
-    "Leonardo",
     "(pain) SPY",
     "NV",
+    "Cadira",
     "lukie",
+    "jhoampier",
     "Cooljazz"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 21:33",
+ "updated": "2026-12-14 21:49",
  "history": [
   {
    "t": 1796383811,
@@ -5338,6 +5339,13 @@
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797252584,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
    "players_nodlc": 0
   }
  ]
