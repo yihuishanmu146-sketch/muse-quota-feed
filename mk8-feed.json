@@ -1,38 +1,37 @@
 {
- "players": 9,
- "players_dlc": 4,
- "players_nodlc": 5,
+ "players": 8,
+ "players_dlc": 2,
+ "players_nodlc": 6,
  "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 46237,
-   "players": 4,
-   "max": 12,
-   "names": [
-    "Estrellita",
-    "blaster",
-    "Konnitiwa",
-    "e"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
    "gid": 46270,
-   "players": 5,
+   "players": 6,
    "max": 12,
    "names": [
     "«»",
     "★Fontana♪",
     "рзкфжагзт",
-    "tristan",
-    "Victor J."
+    "Estrellita",
+    "Victor J.",
+    "wander"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 46282,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Gavin",
+    "blaster"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 14:29",
+ "updated": "2026-12-14 14:39",
  "history": [
   {
    "t": 1796383811,
@@ -5163,6 +5162,13 @@
    "rooms": 2,
    "players_dlc": 4,
    "players_nodlc": 5
+  },
+  {
+   "t": 1797226785,
+   "players": 8,
+   "rooms": 2,
+   "players_dlc": 2,
+   "players_nodlc": 6
   }
  ]
 }
