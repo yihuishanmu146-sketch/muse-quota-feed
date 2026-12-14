@@ -1,33 +1,25 @@
 {
- "players": 4,
- "players_dlc": 3,
- "players_nodlc": 1,
- "rooms": 2,
+ "players": 5,
+ "players_dlc": 5,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 46491,
-   "players": 3,
+   "players": 5,
    "max": 12,
    "names": [
+    "(^_^)",
     "WhiteShark",
-    "Canelo90",
-    "PEDRONE"
+    "itsnotmii",
+    "PEDRONE",
+    "Pikachu"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 46535,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Goombario"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-15 06:39",
+ "updated": "2026-12-15 06:50",
  "history": [
   {
    "t": 1796383811,
@@ -5396,6 +5388,13 @@
    "rooms": 2,
    "players_dlc": 3,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797285016,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 5,
+   "players_nodlc": 0
   }
  ]
 }
