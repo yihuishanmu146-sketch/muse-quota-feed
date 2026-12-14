@@ -1,22 +1,22 @@
 {
  "players": 2,
- "players_dlc": 0,
- "players_nodlc": 2,
+ "players_dlc": 2,
+ "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 46362,
+   "gid": 46365,
    "players": 2,
    "max": 12,
    "names": [
-    "Fiin",
-    "Pip"
+    "(pain) SPY",
+    "Cooljazz"
    ],
-   "dlc": "No DLC",
+   "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 20:53",
+ "updated": "2026-12-14 21:24",
  "history": [
   {
    "t": 1796383811,
@@ -5322,6 +5322,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 2
+  },
+  {
+   "t": 1797251056,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 2,
+   "players_nodlc": 0
   }
  ]
 }
