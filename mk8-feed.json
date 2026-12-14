@@ -1,39 +1,27 @@
 {
- "players": 10,
- "players_dlc": 4,
- "players_nodlc": 6,
- "rooms": 2,
+ "players": 7,
+ "players_dlc": 7,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 46541,
-   "players": 6,
-   "max": 12,
-   "names": [
-    "Fiin",
-    "Bendr",
-    "Santi",
-    "popo",
-    "W4xOnline",
-    "Galou"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
    "gid": 46549,
-   "players": 4,
+   "players": 7,
    "max": 12,
    "names": [
-    "$ÍÁH",
+    "Alexander",
     "Müna kochi",
-    "juanjo",
-    "Tio Nino"
+    "LinGwin",
+    "★R33C3ツ★",
+    "Kepatza",
+    "Papulince",
+    " ◇Wiimmfi◇"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-15 07:53",
+ "updated": "2026-12-15 08:40",
  "history": [
   {
    "t": 1796383811,
@@ -5437,6 +5425,13 @@
    "rooms": 2,
    "players_dlc": 4,
    "players_nodlc": 6
+  },
+  {
+   "t": 1797291622,
+   "players": 7,
+   "rooms": 1,
+   "players_dlc": 7,
+   "players_nodlc": 0
   }
  ]
 }
