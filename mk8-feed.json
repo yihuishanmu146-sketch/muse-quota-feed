@@ -1,6 +1,6 @@
 {
- "players": 8,
- "players_dlc": 2,
+ "players": 10,
+ "players_dlc": 4,
  "players_nodlc": 6,
  "rooms": 2,
  "rooms_detail": [
@@ -9,11 +9,11 @@
    "players": 6,
    "max": 12,
    "names": [
-    "Jacob",
-    "Dominik",
+    "Fiin",
+    "Bendr",
     "Santi",
     "popo",
-    "Danny",
+    "W4xOnline",
     "Galou"
    ],
    "dlc": "No DLC",
@@ -21,17 +21,19 @@
   },
   {
    "gid": 46549,
-   "players": 2,
+   "players": 4,
    "max": 12,
    "names": [
-    "www2",
-    "$ÍÁH"
+    "$ÍÁH",
+    "Müna kochi",
+    "juanjo",
+    "Tio Nino"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-15 07:36",
+ "updated": "2026-12-15 07:53",
  "history": [
   {
    "t": 1796383811,
@@ -5427,6 +5429,13 @@
    "players": 8,
    "rooms": 2,
    "players_dlc": 2,
+   "players_nodlc": 6
+  },
+  {
+   "t": 1797288809,
+   "players": 10,
+   "rooms": 2,
+   "players_dlc": 4,
    "players_nodlc": 6
   }
  ]
