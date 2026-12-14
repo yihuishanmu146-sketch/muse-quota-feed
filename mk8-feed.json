@@ -1,10 +1,24 @@
 {
- "players": 0,
- "players_dlc": 0,
+ "players": 4,
+ "players_dlc": 4,
  "players_nodlc": 0,
- "rooms": 0,
- "rooms_detail": [],
- "updated": "2026-12-14 22:39",
+ "rooms": 1,
+ "rooms_detail": [
+  {
+   "gid": 46385,
+   "players": 4,
+   "max": 12,
+   "names": [
+    "hanashrimp",
+    "Mario",
+    "*mogs u*",
+    "Javier.U"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  }
+ ],
+ "updated": "2026-12-14 23:28",
  "history": [
   {
    "t": 1796383811,
@@ -5351,6 +5365,13 @@
    "players": 0,
    "rooms": 0,
    "players_dlc": 0,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797258533,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 4,
    "players_nodlc": 0
   }
  ]
