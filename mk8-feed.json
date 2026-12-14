@@ -1,17 +1,19 @@
 {
- "players": 9,
- "players_dlc": 5,
- "players_nodlc": 4,
+ "players": 15,
+ "players_dlc": 7,
+ "players_nodlc": 8,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 46237,
-   "players": 5,
+   "players": 7,
    "max": 12,
    "names": [
-    "wut",
+    "manu",
+    "★ GΘмΙтØ ★",
+    "Estrellita",
+    "Dane",
     "Jesell",
-    "Spectrhcks",
     "lil pun",
     "Diegopro"
    ],
@@ -20,19 +22,23 @@
   },
   {
    "gid": 46263,
-   "players": 4,
+   "players": 8,
    "max": 12,
    "names": [
     "«»",
-    "Pip",
+    "Bad Dog",
+    "★Fontana♪",
+    "рзкфжагзт",
     "tristan",
-    "Lemonade"
+    "Victor J.",
+    "Lemonade",
+    "W4xOnline"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 11:56",
+ "updated": "2026-12-14 12:06",
  "history": [
   {
    "t": 1796383811,
@@ -5072,6 +5078,13 @@
    "rooms": 2,
    "players_dlc": 5,
    "players_nodlc": 4
+  },
+  {
+   "t": 1797217574,
+   "players": 15,
+   "rooms": 2,
+   "players_dlc": 7,
+   "players_nodlc": 8
   }
  ]
 }
