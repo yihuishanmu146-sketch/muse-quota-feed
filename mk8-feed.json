@@ -1,23 +1,24 @@
 {
- "players": 3,
+ "players": 4,
  "players_dlc": 0,
- "players_nodlc": 3,
+ "players_nodlc": 4,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 46356,
-   "players": 3,
+   "gid": 46362,
+   "players": 4,
    "max": 12,
    "names": [
     "Fiin",
     "Pip",
-    "パパちゃん"
+    "パパちゃん",
+    "エビちゃん"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-14 19:55",
+ "updated": "2026-12-14 20:32",
  "history": [
   {
    "t": 1796383811,
@@ -5302,6 +5303,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 3
+  },
+  {
+   "t": 1797247928,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 4
   }
  ]
 }
