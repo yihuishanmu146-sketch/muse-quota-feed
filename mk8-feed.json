@@ -9,10 +9,10 @@
    "players": 6,
    "max": 12,
    "names": [
+    "Didou",
     "Luxca",
     "Ville",
     "DanielUwU",
-    "Fawzi",
     "Kuba P",
     "scullyboo"
    ],
@@ -20,7 +20,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 01:58",
+ "updated": "2026-12-16 02:06",
  "history": [
   {
    "t": 1796383811,
@@ -5707,6 +5707,13 @@
   },
   {
    "t": 1797353911,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797354390,
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
