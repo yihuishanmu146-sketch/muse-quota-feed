@@ -1,34 +1,22 @@
 {
- "players": 5,
- "players_dlc": 3,
- "players_nodlc": 2,
- "rooms": 2,
+ "players": 2,
+ "players_dlc": 2,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 46583,
-   "players": 3,
-   "max": 12,
-   "names": [
-    "MarLisonja",
-    "LL881",
-    "x_x"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 46591,
+   "gid": 46601,
    "players": 2,
    "max": 12,
    "names": [
-    "Pip",
-    "beforeit"
+    "Jerry",
+    "KOKINOVJ"
    ],
-   "dlc": "No DLC",
+   "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-15 12:14",
+ "updated": "2026-12-15 12:50",
  "history": [
   {
    "t": 1796383811,
@@ -5523,6 +5511,13 @@
    "rooms": 2,
    "players_dlc": 3,
    "players_nodlc": 2
+  },
+  {
+   "t": 1797306616,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 2,
+   "players_nodlc": 0
   }
  ]
 }
