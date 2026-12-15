@@ -1,26 +1,24 @@
 {
- "players": 6,
- "players_dlc": 6,
+ "players": 4,
+ "players_dlc": 4,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 46730,
-   "players": 6,
+   "players": 4,
    "max": 12,
    "names": [
-    "Bendr",
-    "Mar",
-    "Yoylecake",
-    "Fawzi",
-    "Kuba P",
-    "つづく"
+    "$ÍÁH",
+    "Luigi",
+    "Diegopro",
+    "Fawzi"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 02:27",
+ "updated": "2026-12-16 02:36",
  "history": [
   {
    "t": 1796383811,
@@ -5731,6 +5729,13 @@
    "players": 6,
    "rooms": 1,
    "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797356191,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 4,
    "players_nodlc": 0
   }
  ]
