@@ -1,18 +1,17 @@
 {
- "players": 9,
- "players_dlc": 8,
+ "players": 8,
+ "players_dlc": 7,
  "players_nodlc": 1,
  "rooms": 3,
  "rooms_detail": [
   {
    "gid": 46730,
-   "players": 6,
+   "players": 5,
    "max": 12,
    "names": [
-    "Garcez",
     "Lissy",
     "リコツァン",
-    "Digital",
+    "Sid",
     "Luis",
     "Canelo90"
    ],
@@ -20,17 +19,7 @@
    "region": "Worldwide"
   },
   {
-   "gid": 46867,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Bad Dog"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 46868,
+   "gid": 46869,
    "players": 2,
    "max": 12,
    "names": [
@@ -39,9 +28,19 @@
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 46870,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Bad Dog"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 08:46",
+ "updated": "2026-12-16 08:58",
  "history": [
   {
    "t": 1796383811,
@@ -5871,6 +5870,13 @@
    "players": 9,
    "rooms": 3,
    "players_dlc": 8,
+   "players_nodlc": 1
+  },
+  {
+   "t": 1797379108,
+   "players": 8,
+   "rooms": 3,
+   "players_dlc": 7,
    "players_nodlc": 1
   }
  ]
