@@ -1,29 +1,40 @@
 {
- "players": 9,
- "players_dlc": 9,
- "players_nodlc": 0,
- "rooms": 1,
+ "players": 11,
+ "players_dlc": 10,
+ "players_nodlc": 1,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 46730,
-   "players": 9,
+   "players": 10,
    "max": 12,
    "names": [
     "Nearluigi",
     "$ÍÁH",
     "StoneyHawk",
     "Ifman",
+    "1x04",
     "Cadira",
-    "joojie",
     "Jon",
     "lori",
-    "camargojf"
+    "jeffers",
+    "Fawzi"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
+  },
+  {
+   "gid": 46796,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "RYoGA"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 03:56",
+ "updated": "2026-12-16 04:08",
  "history": [
   {
    "t": 1796383811,
@@ -5777,6 +5788,13 @@
    "rooms": 1,
    "players_dlc": 9,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797361711,
+   "players": 11,
+   "rooms": 2,
+   "players_dlc": 10,
+   "players_nodlc": 1
   }
  ]
 }
