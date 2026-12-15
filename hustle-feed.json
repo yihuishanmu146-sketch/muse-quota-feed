@@ -1,7 +1,12 @@
 {
  "sweep_total": 266,
+ "sweep_today": 0,
+ "sweep_week": 63,
  "sweep_month": 241,
  "cw_total": 110,
+ "cw_today": 2,
+ "cw_week": 2,
+ "cw_month": 0,
  "total": 376,
- "updated": "2026-12-15 10:48"
+ "updated": "2026-12-15 10:58"
 }
