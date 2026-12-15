@@ -1,12 +1,12 @@
 {
- "players": 8,
- "players_dlc": 8,
+ "players": 6,
+ "players_dlc": 6,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 46730,
-   "players": 8,
+   "players": 6,
    "max": 12,
    "names": [
     "Carlos",
@@ -14,15 +14,13 @@
     "Mayorto",
     "JOLLY αlву",
     "WhiteShark",
-    "Joseph",
-    "RAMB0VA",
-    "MeNeZeS"
+    "Adriana"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 03:06",
+ "updated": "2026-12-16 03:16",
  "history": [
   {
    "t": 1796383811,
@@ -5754,6 +5752,13 @@
    "players": 8,
    "rooms": 1,
    "players_dlc": 8,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797358590,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
    "players_nodlc": 0
   }
  ]
