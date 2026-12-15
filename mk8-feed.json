@@ -1,20 +1,18 @@
 {
- "players": 8,
- "players_dlc": 8,
+ "players": 6,
+ "players_dlc": 6,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 46583,
-   "players": 8,
+   "players": 6,
    "max": 12,
    "names": [
     "2.7KHofMK8",
-    "wut",
     "Mayorto",
     "LL881",
     "Dmi",
-    "Battronic",
     "x_x",
     "Canelo90"
    ],
@@ -22,7 +20,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-15 11:43",
+ "updated": "2026-12-15 11:53",
  "history": [
   {
    "t": 1796383811,
@@ -5502,6 +5500,13 @@
    "players": 8,
    "rooms": 1,
    "players_dlc": 8,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797303183,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
    "players_nodlc": 0
   }
  ]
