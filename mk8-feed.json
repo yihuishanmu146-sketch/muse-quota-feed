@@ -1,22 +1,10 @@
 {
- "players": 2,
+ "players": 0,
  "players_dlc": 0,
- "players_nodlc": 2,
- "rooms": 1,
- "rooms_detail": [
-  {
-   "gid": 46906,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "dimentio",
-    "あ"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-16 12:40",
+ "players_nodlc": 0,
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-16 13:02",
  "history": [
   {
    "t": 1796383811,
@@ -5917,6 +5905,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 2
+  },
+  {
+   "t": 1797393776,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
+   "players_nodlc": 0
   }
  ]
 }
