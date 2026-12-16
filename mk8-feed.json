@@ -1,21 +1,23 @@
 {
- "players": 1,
- "players_dlc": 1,
+ "players": 3,
+ "players_dlc": 3,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 47037,
-   "players": 1,
+   "gid": 47038,
+   "players": 3,
    "max": 12,
    "names": [
-    "Erzaui"
+    "れな　",
+    "Erzaui",
+    "cc"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 21:10",
+ "updated": "2026-12-16 21:20",
  "history": [
   {
    "t": 1796383811,
@@ -6069,6 +6071,13 @@
    "players": 1,
    "rooms": 1,
    "players_dlc": 1,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797423617,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 3,
    "players_nodlc": 0
   }
  ]
