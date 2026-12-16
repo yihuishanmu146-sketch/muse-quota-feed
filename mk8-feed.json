@@ -1,35 +1,10 @@
 {
- "players": 6,
- "players_dlc": 4,
- "players_nodlc": 2,
- "rooms": 2,
- "rooms_detail": [
-  {
-   "gid": 46974,
-   "players": 4,
-   "max": 12,
-   "names": [
-    "Sion",
-    "えびふらぃ",
-    "ゴキブりこ",
-    "lil pun"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 46977,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "あ",
-    "W4xOnline"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  }
- ],
- "updated": "2026-12-16 15:55",
+ "players": 0,
+ "players_dlc": 0,
+ "players_nodlc": 0,
+ "rooms": 0,
+ "rooms_detail": [],
+ "updated": "2026-12-16 16:10",
  "history": [
   {
    "t": 1796383811,
@@ -5965,6 +5940,13 @@
    "rooms": 2,
    "players_dlc": 4,
    "players_nodlc": 2
+  },
+  {
+   "t": 1797405040,
+   "players": 0,
+   "rooms": 0,
+   "players_dlc": 0,
+   "players_nodlc": 0
   }
  ]
 }
