@@ -1,24 +1,23 @@
 {
- "players": 13,
- "players_dlc": 10,
+ "players": 12,
+ "players_dlc": 9,
  "players_nodlc": 3,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 47104,
-   "players": 10,
+   "players": 9,
    "max": 12,
    "names": [
-    "(^_^)",
     "NinAJZPreN",
     "badweatha!",
     "1x04",
     "Müna kochi",
     "Lusha",
+    "eeeliudd",
+    "ciro",
     "Canelo90",
-    "Huupim",
-    "dragilee",
-    "Violet "
+    "dragilee"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -36,7 +35,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 06:39",
+ "updated": "2026-12-17 06:48",
  "history": [
   {
    "t": 1796383811,
@@ -6181,6 +6180,13 @@
    "players": 13,
    "rooms": 2,
    "players_dlc": 10,
+   "players_nodlc": 3
+  },
+  {
+   "t": 1797457706,
+   "players": 12,
+   "rooms": 2,
+   "players_dlc": 9,
    "players_nodlc": 3
   }
  ]
