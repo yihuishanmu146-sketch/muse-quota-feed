@@ -1,42 +1,38 @@
 {
- "players": 13,
- "players_dlc": 13,
+ "players": 9,
+ "players_dlc": 9,
  "players_nodlc": 0,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 47104,
-   "players": 11,
+   "players": 8,
    "max": 12,
    "names": [
     "Sion10000!",
-    "NinAJZPreN",
     "badweatha!",
     "1x04",
     "Müna kochi",
-    "Lusha",
     "moco",
-    "BODNIK",
-    "Pera92",
     "x_x",
-    "GoldZayden"
+    "GoldZayden",
+    "Miguel"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
    "gid": 47184,
-   "players": 2,
+   "players": 1,
    "max": 12,
    "names": [
-    "Wii※∴ヨトエコ",
     "Angel"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 07:38",
+ "updated": "2026-12-17 07:48",
  "history": [
   {
    "t": 1796383811,
@@ -6223,6 +6219,13 @@
    "players": 13,
    "rooms": 2,
    "players_dlc": 13,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797461303,
+   "players": 9,
+   "rooms": 2,
+   "players_dlc": 9,
    "players_nodlc": 0
   }
  ]
