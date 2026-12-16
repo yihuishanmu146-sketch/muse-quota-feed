@@ -1,21 +1,23 @@
 {
- "players": 1,
- "players_dlc": 0,
- "players_nodlc": 1,
+ "players": 3,
+ "players_dlc": 3,
+ "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 47018,
-   "players": 1,
+   "gid": 47020,
+   "players": 3,
    "max": 12,
    "names": [
-    "Jerry"
+    "Jerry",
+    "Рома Джи",
+    "Naujzenitr"
    ],
-   "dlc": "No DLC",
+   "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 18:41",
+ "updated": "2026-12-16 18:50",
  "history": [
   {
    "t": 1796383811,
@@ -6007,6 +6009,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797414659,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 3,
+   "players_nodlc": 0
   }
  ]
 }
