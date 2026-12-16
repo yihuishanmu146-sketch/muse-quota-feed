@@ -1,34 +1,22 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 2,
+ "players_dlc": 2,
  "players_nodlc": 0,
- "rooms": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47038,
-   "players": 4,
+   "players": 2,
    "max": 12,
    "names": [
     "れな　",
-    "YT_あまけーとうく",
-    "*Remioron*",
     "Erzaui"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 47041,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "cc"
-   ],
-   "dlc": "DLC 1",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 21:30",
+ "updated": "2026-12-16 21:40",
  "history": [
   {
    "t": 1796383811,
@@ -6096,6 +6084,13 @@
    "players": 5,
    "rooms": 2,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797424831,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 2,
    "players_nodlc": 0
   }
  ]
