@@ -1,38 +1,27 @@
 {
- "players": 9,
- "players_dlc": 9,
+ "players": 7,
+ "players_dlc": 7,
  "players_nodlc": 0,
- "rooms": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47104,
-   "players": 8,
+   "players": 7,
    "max": 12,
    "names": [
     "Sion10000!",
     "badweatha!",
-    "1x04",
     "Müna kochi",
-    "moco",
+    "Ediz",
     "x_x",
     "GoldZayden",
-    "Miguel"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 47184,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Angel"
+    "Cooljazz"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 07:48",
+ "updated": "2026-12-17 07:58",
  "history": [
   {
    "t": 1796383811,
@@ -6226,6 +6215,13 @@
    "players": 9,
    "rooms": 2,
    "players_dlc": 9,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797461905,
+   "players": 7,
+   "rooms": 1,
+   "players_dlc": 7,
    "players_nodlc": 0
   }
  ]
