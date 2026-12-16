@@ -1,37 +1,41 @@
 {
- "players": 8,
- "players_dlc": 8,
- "players_nodlc": 0,
+ "players": 12,
+ "players_dlc": 10,
+ "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 47052,
-   "players": 7,
+   "gid": 47104,
+   "players": 10,
    "max": 12,
    "names": [
-    "Vanessa",
-    "Doctor",
-    "Junior",
+    "★βετυΚΛ★",
+    "(^_^)",
+    "Ifman",
+    "BodhiGamez",
+    "1x04",
+    "MarLisonja",
     "Müna kochi",
-    "BANG",
-    "x_x",
-    "Canelo90"
+    "Miisa ",
+    "djbedave",
+    "x_x"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 47094,
-   "players": 1,
+   "gid": 47120,
+   "players": 2,
    "max": 12,
    "names": [
-    "ＶＮＩＫＳ"
+    "Bad Dog",
+    "Edward"
    ],
-   "dlc": "DLC 1+2",
+   "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 02:40",
+ "updated": "2026-12-17 04:39",
  "history": [
   {
    "t": 1796383811,
@@ -6163,6 +6167,13 @@
    "rooms": 2,
    "players_dlc": 8,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797449942,
+   "players": 12,
+   "rooms": 2,
+   "players_dlc": 10,
+   "players_nodlc": 2
   }
  ]
 }
