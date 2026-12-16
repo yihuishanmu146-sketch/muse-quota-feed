@@ -15,7 +15,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 20:50",
+ "updated": "2026-12-16 21:00",
  "history": [
   {
    "t": 1796383811,
@@ -6052,6 +6052,13 @@
   },
   {
    "t": 1797421800,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 1,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797422402,
    "players": 1,
    "rooms": 1,
    "players_dlc": 1,
