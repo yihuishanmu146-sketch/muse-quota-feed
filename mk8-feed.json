@@ -1,18 +1,24 @@
 {
- "players": 6,
- "players_dlc": 4,
+ "players": 13,
+ "players_dlc": 11,
  "players_nodlc": 2,
- "rooms": 2,
+ "rooms": 3,
  "rooms_detail": [
   {
    "gid": 46730,
-   "players": 4,
+   "players": 10,
    "max": 12,
    "names": [
     "★βετυΚΛ★",
     "sora",
+    "ＶＮＩＫＳ",
     "リコツァン",
-    "Mojtaba"
+    "Bendr",
+    "★SamPlayz☆",
+    "carestvill",
+    "Thomas®",
+    "Mojtaba",
+    "DrakiZC"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -27,9 +33,19 @@
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 46881,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "e"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 09:25",
+ "updated": "2026-12-16 09:35",
  "history": [
   {
    "t": 1796383811,
@@ -5880,6 +5896,13 @@
    "players": 6,
    "rooms": 2,
    "players_dlc": 4,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1797381357,
+   "players": 13,
+   "rooms": 3,
+   "players_dlc": 11,
    "players_nodlc": 2
   }
  ]
