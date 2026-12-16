@@ -29,13 +29,13 @@
    "names": [
     "λρ◆Carlos™",
     "Wesley",
-    "λρ★Grace♪"
+    "jose123"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 06:48",
+ "updated": "2026-12-17 06:58",
  "history": [
   {
    "t": 1796383811,
@@ -6184,6 +6184,13 @@
   },
   {
    "t": 1797457706,
+   "players": 12,
+   "rooms": 2,
+   "players_dlc": 9,
+   "players_nodlc": 3
+  },
+  {
+   "t": 1797458303,
    "players": 12,
    "rooms": 2,
    "players_dlc": 9,
