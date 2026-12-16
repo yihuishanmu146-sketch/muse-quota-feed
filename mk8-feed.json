@@ -1,17 +1,18 @@
 {
- "players": 5,
- "players_dlc": 3,
+ "players": 6,
+ "players_dlc": 4,
  "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 46730,
-   "players": 3,
+   "players": 4,
    "max": 12,
    "names": [
-    "Lissy",
+    "★βετυΚΛ★",
     "sora",
-    "リコツァン"
+    "リコツァン",
+    "Mojtaba"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
@@ -28,7 +29,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 09:14",
+ "updated": "2026-12-16 09:25",
  "history": [
   {
    "t": 1796383811,
@@ -5872,6 +5873,13 @@
    "players": 5,
    "rooms": 2,
    "players_dlc": 3,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1797380757,
+   "players": 6,
+   "rooms": 2,
+   "players_dlc": 4,
    "players_nodlc": 2
   }
  ]
