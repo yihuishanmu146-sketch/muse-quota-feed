@@ -1,46 +1,34 @@
 {
- "players": 8,
- "players_dlc": 7,
- "players_nodlc": 1,
- "rooms": 3,
+ "players": 5,
+ "players_dlc": 3,
+ "players_nodlc": 2,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 46730,
-   "players": 5,
+   "players": 3,
    "max": 12,
    "names": [
     "Lissy",
-    "リコツァン",
-    "Sid",
-    "Luis",
-    "Canelo90"
+    "sora",
+    "リコツァン"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 46869,
+   "gid": 46874,
    "players": 2,
    "max": 12,
    "names": [
-    "cris",
-    "Manzi"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 46870,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Bad Dog"
+    "Bad Dog",
+    "Myles hill"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-16 08:58",
+ "updated": "2026-12-16 09:14",
  "history": [
   {
    "t": 1796383811,
@@ -5878,6 +5866,13 @@
    "rooms": 3,
    "players_dlc": 7,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797380047,
+   "players": 5,
+   "rooms": 2,
+   "players_dlc": 3,
+   "players_nodlc": 2
   }
  ]
 }
