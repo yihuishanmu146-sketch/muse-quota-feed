@@ -1,36 +1,25 @@
 {
- "players": 7,
- "players_dlc": 7,
+ "players": 5,
+ "players_dlc": 5,
  "players_nodlc": 0,
- "rooms": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47540,
-   "players": 6,
+   "players": 5,
    "max": 12,
    "names": [
+    "1x04",
     "Fabio",
-    "ciro",
-    "juanjo",
     "alex_rf",
     "klausdito",
-    "Rostropovi"
+    "x_x"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 47547,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Mar307$"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Europe"
   }
  ],
- "updated": "2026-12-18 01:46",
+ "updated": "2026-12-18 01:56",
  "history": [
   {
    "t": 1796383811,
@@ -6574,6 +6563,13 @@
    "players": 7,
    "rooms": 2,
    "players_dlc": 7,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797526583,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 5,
    "players_nodlc": 0
   }
  ]
