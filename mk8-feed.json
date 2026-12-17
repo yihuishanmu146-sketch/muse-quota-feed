@@ -1,15 +1,17 @@
 {
- "players": 3,
+ "players": 5,
  "players_dlc": 0,
- "players_nodlc": 3,
+ "players_nodlc": 5,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47347,
-   "players": 3,
+   "players": 5,
    "max": 12,
    "names": [
+    "Fiin",
     "Pip",
+    "　",
     "zoey",
     "Trusk"
    ],
@@ -17,7 +19,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 16:39",
+ "updated": "2026-12-17 16:49",
  "history": [
   {
    "t": 1796383811,
@@ -6429,6 +6431,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 3
+  },
+  {
+   "t": 1797493742,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 5
   }
  ]
 }
