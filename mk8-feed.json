@@ -1,36 +1,48 @@
 {
- "players": 7,
- "players_dlc": 4,
- "players_nodlc": 3,
- "rooms": 2,
+ "players": 10,
+ "players_dlc": 8,
+ "players_nodlc": 2,
+ "rooms": 3,
  "rooms_detail": [
   {
    "gid": 47569,
-   "players": 4,
+   "players": 6,
    "max": 12,
    "names": [
     "(^_^)",
     "NinAJZPreN",
-    "Luxca",
-    "Cooljazz"
+    "Micha",
+    "Olavo",
+    "Cooljazz",
+    "james cat"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
    "gid": 47579,
-   "players": 3,
+   "players": 2,
    "max": 12,
    "names": [
     "ArcDev",
-    "DamecioJon",
-    "wiiu"
+    "DamecioJon"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
+  },
+  {
+   "gid": 47583,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Luis",
+    "Norwiii"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-18 04:26",
+ "updated": "2026-12-18 04:36",
  "history": [
   {
    "t": 1796383811,
@@ -6659,6 +6671,13 @@
    "rooms": 2,
    "players_dlc": 4,
    "players_nodlc": 3
+  },
+  {
+   "t": 1797536184,
+   "players": 10,
+   "rooms": 3,
+   "players_dlc": 8,
+   "players_nodlc": 2
   }
  ]
 }
