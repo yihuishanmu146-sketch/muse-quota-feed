@@ -1,16 +1,18 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 7,
+ "players_dlc": 7,
  "players_nodlc": 0,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 47540,
-   "players": 4,
+   "players": 6,
    "max": 12,
    "names": [
     "Fabio",
     "ciro",
+    "juanjo",
+    "alex_rf",
     "klausdito",
     "Rostropovi"
    ],
@@ -18,17 +20,17 @@
    "region": "Worldwide"
   },
   {
-   "gid": 47542,
+   "gid": 47547,
    "players": 1,
    "max": 12,
    "names": [
     "Mar307$"
    ],
    "dlc": "DLC 1+2",
-   "region": "Worldwide"
+   "region": "Europe"
   }
  ],
- "updated": "2026-12-18 01:36",
+ "updated": "2026-12-18 01:46",
  "history": [
   {
    "t": 1796383811,
@@ -6565,6 +6567,13 @@
    "players": 5,
    "rooms": 2,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797525984,
+   "players": 7,
+   "rooms": 2,
+   "players_dlc": 7,
    "players_nodlc": 0
   }
  ]
