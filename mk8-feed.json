@@ -1,37 +1,37 @@
 {
  "players": 8,
- "players_dlc": 6,
- "players_nodlc": 2,
+ "players_dlc": 7,
+ "players_nodlc": 1,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 47608,
-   "players": 2,
+   "players": 1,
    "max": 12,
    "names": [
-    "Joe",
-    "jake"
+    "Joe"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   },
   {
    "gid": 47609,
-   "players": 6,
+   "players": 7,
    "max": 12,
    "names": [
     "badweatha!",
     "1x04",
-    "Sv ☆ xD™",
+    "bertie",
     "Luis",
     "Midna",
-    "x_x"
+    "x_x",
+    "Papulince"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-18 07:18",
+ "updated": "2026-12-18 07:30",
  "history": [
   {
    "t": 1796383811,
@@ -6723,6 +6723,13 @@
    "rooms": 2,
    "players_dlc": 6,
    "players_nodlc": 2
+  },
+  {
+   "t": 1797546656,
+   "players": 8,
+   "rooms": 2,
+   "players_dlc": 7,
+   "players_nodlc": 1
   }
  ]
 }
