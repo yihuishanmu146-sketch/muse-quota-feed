@@ -1,25 +1,27 @@
 {
- "players": 5,
- "players_dlc": 5,
+ "players": 7,
+ "players_dlc": 7,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47540,
-   "players": 5,
+   "players": 7,
    "max": 12,
    "names": [
     "1x04",
-    "Fabio",
+    "DJ Mustard",
+    "GRAVENATOR",
+    "D7oomy_27",
     "alex_rf",
-    "klausdito",
-    "x_x"
+    "Ethan",
+    "scullyboo"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-18 01:56",
+ "updated": "2026-12-18 02:16",
  "history": [
   {
    "t": 1796383811,
@@ -6570,6 +6572,13 @@
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797527784,
+   "players": 7,
+   "rooms": 1,
+   "players_dlc": 7,
    "players_nodlc": 0
   }
  ]
