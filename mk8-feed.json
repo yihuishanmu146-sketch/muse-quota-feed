@@ -1,22 +1,20 @@
 {
- "players": 11,
- "players_dlc": 11,
+ "players": 9,
+ "players_dlc": 9,
  "players_nodlc": 0,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 47104,
-   "players": 9,
+   "players": 7,
    "max": 12,
    "names": [
     "Sion10000!",
-    "MAR8",
     "1x04",
     "dolan",
     "Jesell",
+    "Battronic",
     "kazuchang",
-    "Cardassian",
-    "Boe Jiden",
     "Jazumes22"
    ],
    "dlc": "DLC 1+2",
@@ -34,7 +32,7 @@
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 10:57",
+ "updated": "2026-12-17 11:09",
  "history": [
   {
    "t": 1796383811,
@@ -6270,6 +6268,13 @@
    "players": 11,
    "rooms": 2,
    "players_dlc": 11,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797473343,
+   "players": 9,
+   "rooms": 2,
+   "players_dlc": 9,
    "players_nodlc": 0
   }
  ]
