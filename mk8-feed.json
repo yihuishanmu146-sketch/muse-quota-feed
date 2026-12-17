@@ -1,44 +1,40 @@
 {
- "players": 6,
- "players_dlc": 4,
+ "players": 11,
+ "players_dlc": 9,
  "players_nodlc": 2,
- "rooms": 3,
+ "rooms": 2,
  "rooms_detail": [
   {
    "gid": 47503,
-   "players": 4,
+   "players": 9,
    "max": 12,
    "names": [
-    "Hank Hill",
-    "Alastor",
-    "Peppers",
-    "Gabriel"
+    "PelmeniMan",
+    "Xavi ",
+    "1x04",
+    "Fabio",
+    "Pau",
+    "BANG",
+    "Xeroxd",
+    "hector",
+    "kio☆oeste"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 47505,
-   "players": 1,
+   "gid": 47525,
+   "players": 2,
    "max": 12,
    "names": [
-    "Xavi "
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 47507,
-   "players": 1,
-   "max": 12,
-   "names": [
+    "leon",
     "Hidde"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 23:27",
+ "updated": "2026-12-18 00:30",
  "history": [
   {
    "t": 1796383811,
@@ -6554,6 +6550,13 @@
    "players": 6,
    "rooms": 3,
    "players_dlc": 4,
+   "players_nodlc": 2
+  },
+  {
+   "t": 1797521433,
+   "players": 11,
+   "rooms": 2,
+   "players_dlc": 9,
    "players_nodlc": 2
   }
  ]
