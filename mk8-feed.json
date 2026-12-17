@@ -1,32 +1,22 @@
 {
- "players": 3,
+ "players": 2,
  "players_dlc": 2,
- "players_nodlc": 1,
- "rooms": 2,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47322,
    "players": 2,
    "max": 12,
    "names": [
-    "Bosk12",
-    "Luis"
+    "2.7KHofMK8",
+    "Bosk12"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 47323,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "W4xOnline"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 15:09",
+ "updated": "2026-12-17 15:17",
  "history": [
   {
    "t": 1796383811,
@@ -6389,6 +6379,13 @@
    "rooms": 2,
    "players_dlc": 2,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797488221,
+   "players": 2,
+   "rooms": 1,
+   "players_dlc": 2,
+   "players_nodlc": 0
   }
  ]
 }
