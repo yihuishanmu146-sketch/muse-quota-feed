@@ -1,22 +1,23 @@
 {
- "players": 2,
- "players_dlc": 2,
+ "players": 3,
+ "players_dlc": 3,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 47296,
-   "players": 2,
+   "gid": 47297,
+   "players": 3,
    "max": 12,
    "names": [
-    "crimsonpan",
-    "gilary"
+    "Vellveт",
+    "1x04",
+    "ratman"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 13:17",
+ "updated": "2026-12-17 13:29",
  "history": [
   {
    "t": 1796383811,
@@ -6322,6 +6323,13 @@
    "players": 2,
    "rooms": 1,
    "players_dlc": 2,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797481742,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 3,
    "players_nodlc": 0
   }
  ]
