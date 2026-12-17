@@ -1,10 +1,31 @@
 {
- "players": 0,
- "players_dlc": 0,
- "players_nodlc": 0,
- "rooms": 0,
- "rooms_detail": [],
- "updated": "2026-12-17 20:33",
+ "players": 2,
+ "players_dlc": 1,
+ "players_nodlc": 1,
+ "rooms": 2,
+ "rooms_detail": [
+  {
+   "gid": 47446,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "VTS"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 47447,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "ともきんぐ"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  }
+ ],
+ "updated": "2026-12-17 20:45",
  "history": [
   {
    "t": 1796383811,
@@ -6479,6 +6500,13 @@
    "rooms": 0,
    "players_dlc": 0,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797507932,
+   "players": 2,
+   "rooms": 2,
+   "players_dlc": 1,
+   "players_nodlc": 1
   }
  ]
 }
