@@ -1,33 +1,44 @@
 {
- "players": 4,
- "players_dlc": 3,
- "players_nodlc": 1,
- "rooms": 2,
+ "players": 6,
+ "players_dlc": 4,
+ "players_nodlc": 2,
+ "rooms": 3,
  "rooms_detail": [
   {
-   "gid": 47480,
-   "players": 3,
+   "gid": 47503,
+   "players": 4,
    "max": 12,
    "names": [
-    "PelmeniMan",
-    "Xavi ",
-    "Who am I?"
+    "Hank Hill",
+    "Alastor",
+    "Peppers",
+    "Gabriel"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 47482,
+   "gid": 47505,
    "players": 1,
    "max": 12,
    "names": [
-    "leon"
+    "Xavi "
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 47507,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Hidde"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 22:38",
+ "updated": "2026-12-17 23:27",
  "history": [
   {
    "t": 1796383811,
@@ -6537,6 +6548,13 @@
    "rooms": 2,
    "players_dlc": 3,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797517636,
+   "players": 6,
+   "rooms": 3,
+   "players_dlc": 4,
+   "players_nodlc": 2
   }
  ]
 }
