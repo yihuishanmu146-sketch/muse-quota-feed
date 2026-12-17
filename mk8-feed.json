@@ -9,17 +9,17 @@
    "players": 5,
    "max": 12,
    "names": [
-    "DJ Mustard",
     "User",
-    "juanjo",
+    "Adriana",
     "alex_rf",
-    "x_x"
+    "x_x",
+    "Kamilo"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-18 02:56",
+ "updated": "2026-12-18 03:06",
  "history": [
   {
    "t": 1796383811,
@@ -6602,6 +6602,13 @@
   },
   {
    "t": 1797530216,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 5,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797530784,
    "players": 5,
    "rooms": 1,
    "players_dlc": 5,
