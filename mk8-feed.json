@@ -1,12 +1,12 @@
 {
- "players": 7,
- "players_dlc": 7,
+ "players": 6,
+ "players_dlc": 6,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47540,
-   "players": 7,
+   "players": 6,
    "max": 12,
    "names": [
     "1x04",
@@ -14,14 +14,13 @@
     "GRAVENATOR",
     "D7oomy_27",
     "alex_rf",
-    "Ethan",
     "scullyboo"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-18 02:16",
+ "updated": "2026-12-18 02:26",
  "history": [
   {
    "t": 1796383811,
@@ -6579,6 +6578,13 @@
    "players": 7,
    "rooms": 1,
    "players_dlc": 7,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797528383,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
    "players_nodlc": 0
   }
  ]
