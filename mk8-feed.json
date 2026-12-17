@@ -1,37 +1,26 @@
 {
- "players": 8,
- "players_dlc": 8,
+ "players": 6,
+ "players_dlc": 6,
  "players_nodlc": 0,
- "rooms": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47297,
-   "players": 7,
+   "players": 6,
    "max": 12,
    "names": [
-    "改造駄目よ!わかる?",
-    "SSJ3 Goku",
-    "Vellveт",
+    "UwUs",
     "1x04",
     "Alpontius",
-    "ratman",
-    "Von"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 47298,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "crimsonpan"
+    "village",
+    "x_x",
+    "nanisbb"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 13:47",
+ "updated": "2026-12-17 14:09",
  "history": [
   {
    "t": 1796383811,
@@ -6358,6 +6347,13 @@
    "players": 8,
    "rooms": 2,
    "players_dlc": 8,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797484142,
+   "players": 6,
+   "rooms": 1,
+   "players_dlc": 6,
    "players_nodlc": 0
   }
  ]
