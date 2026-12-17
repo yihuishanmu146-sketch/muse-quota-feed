@@ -1,8 +1,8 @@
 {
- "players": 5,
+ "players": 4,
  "players_dlc": 4,
- "players_nodlc": 1,
- "rooms": 2,
+ "players_nodlc": 0,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47104,
@@ -11,24 +11,14 @@
    "names": [
     "François<3",
     "wut",
-    "emi",
-    "x_x"
+    "x_x",
+    "Canelo90"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
-  },
-  {
-   "gid": 47263,
-   "players": 1,
-   "max": 12,
-   "names": [
-    "Joe"
-   ],
-   "dlc": "No DLC",
-   "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 11:37",
+ "updated": "2026-12-17 11:49",
  "history": [
   {
    "t": 1796383811,
@@ -6279,6 +6269,13 @@
    "rooms": 2,
    "players_dlc": 4,
    "players_nodlc": 1
+  },
+  {
+   "t": 1797475742,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 4,
+   "players_nodlc": 0
   }
  ]
 }
