@@ -1,22 +1,21 @@
 {
- "players": 2,
- "players_dlc": 2,
- "players_nodlc": 0,
+ "players": 1,
+ "players_dlc": 0,
+ "players_nodlc": 1,
  "rooms": 1,
  "rooms_detail": [
   {
-   "gid": 47322,
-   "players": 2,
+   "gid": 47329,
+   "players": 1,
    "max": 12,
    "names": [
-    "2.7KHofMK8",
-    "Bosk12"
+    "とみおかぎゆう"
    ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
+   "dlc": "No DLC",
+   "region": "Japan"
   }
  ],
- "updated": "2026-12-17 15:17",
+ "updated": "2026-12-17 15:27",
  "history": [
   {
    "t": 1796383811,
@@ -6386,6 +6385,13 @@
    "rooms": 1,
    "players_dlc": 2,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797488821,
+   "players": 1,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 1
   }
  ]
 }
