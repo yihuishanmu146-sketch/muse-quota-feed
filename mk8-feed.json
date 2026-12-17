@@ -1,38 +1,34 @@
 {
- "players": 9,
- "players_dlc": 9,
- "players_nodlc": 0,
+ "players": 5,
+ "players_dlc": 4,
+ "players_nodlc": 1,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 47104,
-   "players": 7,
+   "players": 4,
    "max": 12,
    "names": [
-    "Sion10000!",
-    "1x04",
-    "dolan",
-    "Jesell",
-    "Battronic",
-    "kazuchang",
-    "Jazumes22"
+    "François<3",
+    "wut",
+    "emi",
+    "x_x"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   },
   {
-   "gid": 47244,
-   "players": 2,
+   "gid": 47263,
+   "players": 1,
    "max": 12,
    "names": [
-    "wut",
-    "Yisus"
+    "Joe"
    ],
-   "dlc": "DLC 1+2",
+   "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 11:09",
+ "updated": "2026-12-17 11:37",
  "history": [
   {
    "t": 1796383811,
@@ -6276,6 +6272,13 @@
    "rooms": 2,
    "players_dlc": 9,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797475052,
+   "players": 5,
+   "rooms": 2,
+   "players_dlc": 4,
+   "players_nodlc": 1
   }
  ]
 }
