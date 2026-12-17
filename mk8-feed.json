@@ -1,27 +1,25 @@
 {
- "players": 7,
- "players_dlc": 7,
+ "players": 5,
+ "players_dlc": 5,
  "players_nodlc": 0,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47540,
-   "players": 7,
+   "players": 5,
    "max": 12,
    "names": [
-    "1x04",
     "DJ Mustard",
     "User",
+    "juanjo",
     "alex_rf",
-    "john2",
-    "Paul",
     "x_x"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-18 02:46",
+ "updated": "2026-12-18 02:56",
  "history": [
   {
    "t": 1796383811,
@@ -6600,6 +6598,13 @@
    "players": 7,
    "rooms": 1,
    "players_dlc": 7,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797530216,
+   "players": 5,
+   "rooms": 1,
+   "players_dlc": 5,
    "players_nodlc": 0
   }
  ]
