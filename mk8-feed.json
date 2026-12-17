@@ -1,33 +1,36 @@
 {
- "players": 4,
- "players_dlc": 2,
- "players_nodlc": 2,
+ "players": 7,
+ "players_dlc": 3,
+ "players_nodlc": 4,
  "rooms": 2,
  "rooms_detail": [
   {
    "gid": 47632,
-   "players": 2,
+   "players": 4,
    "max": 12,
    "names": [
     "Joe",
-    "Vinchu"
+    "Vinchu",
+    "DamecioJon",
+    "lucky"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   },
   {
    "gid": 47639,
-   "players": 2,
+   "players": 3,
    "max": 12,
    "names": [
+    "Puma",
     "juanjo",
-    "eve"
+    "Tio Nino"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-18 08:36",
+ "updated": "2026-12-18 08:47",
  "history": [
   {
    "t": 1796383811,
@@ -6740,6 +6743,13 @@
    "rooms": 2,
    "players_dlc": 2,
    "players_nodlc": 2
+  },
+  {
+   "t": 1797551245,
+   "players": 7,
+   "rooms": 2,
+   "players_dlc": 3,
+   "players_nodlc": 4
   }
  ]
 }
