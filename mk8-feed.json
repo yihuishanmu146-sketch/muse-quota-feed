@@ -1,24 +1,43 @@
 {
- "players": 4,
- "players_dlc": 4,
- "players_nodlc": 0,
- "rooms": 1,
+ "players": 5,
+ "players_dlc": 3,
+ "players_nodlc": 2,
+ "rooms": 3,
  "rooms_detail": [
   {
-   "gid": 47104,
-   "players": 4,
+   "gid": 47278,
+   "players": 2,
    "max": 12,
    "names": [
-    "☆»Eriκ«☆™¨",
-    "François<3",
-    "1x04",
-    "DamecioJon"
+    "Joe",
+    "W4xOnline"
+   ],
+   "dlc": "No DLC",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 47279,
+   "players": 2,
+   "max": 12,
+   "names": [
+    "Orange4488",
+    "Sunshine48"
+   ],
+   "dlc": "DLC 1+2",
+   "region": "Worldwide"
+  },
+  {
+   "gid": 47282,
+   "players": 1,
+   "max": 12,
+   "names": [
+    "Pepe"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 12:29",
+ "updated": "2026-12-17 12:47",
  "history": [
   {
    "t": 1796383811,
@@ -6297,6 +6316,13 @@
    "rooms": 1,
    "players_dlc": 4,
    "players_nodlc": 0
+  },
+  {
+   "t": 1797479252,
+   "players": 5,
+   "rooms": 3,
+   "players_dlc": 3,
+   "players_nodlc": 2
   }
  ]
 }
