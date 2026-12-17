@@ -1,22 +1,23 @@
 {
- "players": 2,
+ "players": 3,
  "players_dlc": 0,
- "players_nodlc": 2,
+ "players_nodlc": 3,
  "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47278,
-   "players": 2,
+   "players": 3,
    "max": 12,
    "names": [
     "Joe",
-    "Blacker!"
+    "Blacker!",
+    "babus"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 12:57",
+ "updated": "2026-12-17 13:07",
  "history": [
   {
    "t": 1796383811,
@@ -6309,6 +6310,13 @@
    "rooms": 1,
    "players_dlc": 0,
    "players_nodlc": 2
+  },
+  {
+   "t": 1797480453,
+   "players": 3,
+   "rooms": 1,
+   "players_dlc": 0,
+   "players_nodlc": 3
   }
  ]
 }
