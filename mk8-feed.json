@@ -1,33 +1,33 @@
 {
  "players": 4,
- "players_dlc": 1,
- "players_nodlc": 3,
+ "players_dlc": 2,
+ "players_nodlc": 2,
  "rooms": 2,
  "rooms_detail": [
   {
-   "gid": 47627,
-   "players": 3,
+   "gid": 47632,
+   "players": 2,
    "max": 12,
    "names": [
-    "Lissy",
     "Joe",
-    "あ"
+    "Vinchu"
    ],
    "dlc": "No DLC",
    "region": "Worldwide"
   },
   {
-   "gid": 47629,
-   "players": 1,
+   "gid": 47639,
+   "players": 2,
    "max": 12,
    "names": [
-    "Vinchu"
+    "juanjo",
+    "eve"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-18 08:28",
+ "updated": "2026-12-18 08:36",
  "history": [
   {
    "t": 1796383811,
@@ -6733,6 +6733,13 @@
    "rooms": 2,
    "players_dlc": 1,
    "players_nodlc": 3
+  },
+  {
+   "t": 1797550614,
+   "players": 4,
+   "rooms": 2,
+   "players_dlc": 2,
+   "players_nodlc": 2
   }
  ]
 }
