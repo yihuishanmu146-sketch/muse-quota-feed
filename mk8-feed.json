@@ -1,8 +1,8 @@
 {
- "players": 6,
- "players_dlc": 6,
+ "players": 4,
+ "players_dlc": 4,
  "players_nodlc": 0,
- "rooms": 2,
+ "rooms": 1,
  "rooms_detail": [
   {
    "gid": 47104,
@@ -11,25 +11,14 @@
    "names": [
     "☆»Eriκ«☆™¨",
     "François<3",
-    "Angel",
-    "natsuey<3"
-   ],
-   "dlc": "DLC 1+2",
-   "region": "Worldwide"
-  },
-  {
-   "gid": 47272,
-   "players": 2,
-   "max": 12,
-   "names": [
-    "Orange4488",
-    "Sunshine48"
+    "1x04",
+    "DamecioJon"
    ],
    "dlc": "DLC 1+2",
    "region": "Worldwide"
   }
  ],
- "updated": "2026-12-17 12:09",
+ "updated": "2026-12-17 12:29",
  "history": [
   {
    "t": 1796383811,
@@ -6300,6 +6289,13 @@
    "players": 6,
    "rooms": 2,
    "players_dlc": 6,
+   "players_nodlc": 0
+  },
+  {
+   "t": 1797478143,
+   "players": 4,
+   "rooms": 1,
+   "players_dlc": 4,
    "players_nodlc": 0
   }
  ]
