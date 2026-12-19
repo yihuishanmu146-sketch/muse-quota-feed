@@ -1,8 +1,8 @@
 {
- "used_pct": 88,
- "remaining_pct": 12,
- "reset": "Dec 20 at 7:14 AM JST",
- "status": "caution",
- "level": 1,
- "updated": "2026-12-20 07:08"
+ "used_pct": 0,
+ "remaining_pct": 100,
+ "reset": "Dec 27 at 7:14 AM JST",
+ "status": "normal",
+ "level": 0,
+ "updated": "2026-12-20 07:38"
 }
